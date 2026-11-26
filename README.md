@@ -2,9 +2,9 @@
 
 《007 初露锋芒》（IO Interactive，Glacier 2 引擎）简体中文本地化修正项目（字体替换仍在开发中）。
 
-基于游戏版本 1.3.2（Steam BuildID 10870473，2026-11-24）。**游戏更新后密钥、偏移和 packagedefinition 都可能变化**，见文末“游戏更新后”。
+基于游戏版本 1.3.2（Steam BuildID 26430236，2026-11-05）。**游戏更新后密钥、偏移和 packagedefinition 都可能变化**，见文末“游戏更新后”。
 
-**只想安装补丁**：到 [Releases](https://github.com/JackerGamer/007-FL-Localization/releases/latest) 下载压缩包，解压后按 `安装说明.txt` 操作，不需要下面的工具。
+**只想安装补丁**：到 [Releases](https://github.com/JackerGamer/007FL-Localization/releases/latest) 下载压缩包，按 Release 页面上的说明安装，不需要下面的工具。
 
 ## 快速使用
 
@@ -17,7 +17,7 @@
 | `python -I tools\fix.py ...` | 登记一条修改或确认到 `text\fixes.json` |
 | `python -I tools\patch.py install` | 打包补丁并安装到游戏 |
 | `python -I tools\patch.py uninstall` | 卸载补丁，还原游戏 |
-| `python -I tools\patch.py package` | 打包给玩家的 `build\007FL-zhCN-Fix-<游戏版本>.zip`：补丁包、改好 patchlevel 的 `packagedefinition.txt` 和安装说明，解压复制即可安装，发到 Release |
+| `python -I tools\patch.py package` | 打包给玩家的 `build\007FL-zhCN-Fix-<版本>.zip`（版本号是 `patch.py` 的 `RELEASE`）：补丁包和改好 patchlevel 的 `packagedefinition.txt`，解压复制即可安装，发到 Release |
 | `python -I tools\report.py` | 生成勘误表 `Errata.csv`（见下文“勘误表”） |
 
 登记示例：
@@ -54,7 +54,7 @@ python -I tools\fix.py ui 01FF8FD1D37DB622 6262E0D0 --ok --note "各语言都只
 - 列：`ID`、`类别`、`说话人`、`英文原文`、`现有译文`、`建议译文`、`说明`。说话人名的更正单独一行，译文两列填的是说话人名。
 - `ID`：`LOCR <资源> / <字符串 hash>` 是界面文本，`DLGE <资源> / <元素序号>` 是字幕。
 - 分段字幕每段一行（单元格内换行）。
-- 省略号统一为“……”、问叹号统一为“？！”（GB/T 15834-2011），只差这两项的归入“标点”。
+- 省略号统一为“……”、问叹号统一为“？！”（GB/T 15834-2011）。只差这两项的属于写法问题，单独归为“省略号和问叹号”，不计入其他类别。
 
 ## 判断原则与当前结果
 
@@ -69,12 +69,12 @@ check.py 的规则：原文已变（`was` 与当前原文不符，或原文里�
 
 - **一词多义译错**：armed（已激活，不是有枪）、handler（联络员 / 上线）、commander（中校）、Tank（重装兵）、recruit（学员）、Roger（人名）、门罗对邦德的称呼（机组成员，邦德是海军不是空军）、dump（泄露，不是清空）等。
 - **标签与按键**：EULA 粗体标签不配对、按键占位符错误、显示内部字符串 ID。
-- **漏译**：光敏癫痫警告漏句，以及少数只翻了半句的台词。
+- **漏译**：光敏癫痫警告漏句，少数只翻了半句的台词，以及教学提示漏了“按住”（重击、手刹）。
 - **缺上下文**：邦德自言自语被译成对别人说（“建议你去找钱班霓”）、车内 Hold on 译成“等等”、菜单 Back 译成“后退”、Campaign 译成“活动”、界面标题串成别条说明（Keypads）等。
-- **挑战**：条件说明和挑战名逐条对过英文，主要是照抄上一条（庭院写成“安保室”）、“或”译成“和”、挑战名重名（两个“寂静之夜”）和双关丢失。
+- **挑战**：条件说明和挑战名逐条对过英文，主要是照抄上一条（庭院写成“安保室”）、“或”译成“和”、挑战名重名（两个“寂静之夜”）、双关丢失，以及把敌人扑下 / 推下边缘译成“越过边缘对付敌人”“冲向边缘”。
 - **统一**：Takedown（击倒，原译“处决”，44 条）、Agency（特工能力，原混用特工局能力 / 情报机构 / 专注）、说话人 “MI6 Handler” 由“军情六处指挥官”改为“军情六处联络员”（117 条）；人名加里、布莱特等。
-- 其他：克蕾西达的“他”→“她”、练拳对手的“她”→“他”、未翻译的音效标注、错别字（畜力、帐号、曝露、電梯、“又”→“有”）、带质问语气的 Excuse me!? 被译成“请原谅”“借过”、行动代号 Knightfall 生造成“骑陨”（改为“骑士陨落”，与繁中一致）。
-- **标点**（同样以国标为准）：半角引号和括号、多余空格、句末逗号、缺冒号等 17 处。界面标签末尾的冒号、型号里的连字符（祖科夫斯基-21）、EULA 的 (1) 属正常写法。
+- 其他：克蕾西达的“他”→“她”、练拳对手的“她”→“他”、未翻译的音效标注、错别字（畜力、帐号、曝露、電梯、“又”→“有”）、带质问语气的 Excuse me!? 被译成“请原谅”“借过”、行动代号 Knightfall 生造成“骑陨”（改为“骑士陨落”，与繁中一致）、收集品里的 Bernese mountain dog 译成“缅甸山犬”（改为“伯恩山犬”）、邦德的 It's a gift 译成“我是天煞孤星”（改为“这是我的天赋”）、拍卖会入场费十万美元在任务简介里写成“一百万”。
+- **标点**（同样以国标为准）：半角引号和括号、多余空格、句末逗号、缺冒号、缺逗号等 17 处。界面标签末尾的冒号、型号里的连字符（祖科夫斯基-21）、EULA 的 (1) 属正常写法。
 
 注意**分段字幕**（见“格式参考”）：判断是否漏译要看全部段落。简中常把英文的几段合成一段，或者分段位置不同，这都不是漏译。
 
@@ -155,7 +155,7 @@ BIN1 头包裹的 Scaleform GFX v15（未压缩，GFX 数据从偏移 0x54 开�
    - 调用这个函数前的 `lea r8, [rip+X]` 指向 16 字节密钥。当前文本密钥在 `0x2b9f1d0`，`0x8026d` 处的调用指向配置密钥。
    - 填进 `tools\glacier.py` 的 `TEXT_KEY` / `CONFIG_KEY` 后重跑导出。
 3. `fixes.json` 按资源 hash 和序号定位，导出后先跑 `check.py`：“原文已变”列出官方改过或删掉的条目，逐条重新确认（改好了就删掉那条修改，否则按新原文重新登记），再 `patch.py install`。
-4. 改 `tools\glacier.py` 的 `GAME_VERSION` / `BUILD_ID` / `BUILD_DATE`（玩家压缩包用它），重新 `report.py`、`patch.py package`，发新的 Release。
+4. 改 `tools\glacier.py` 的 `GAME_VERSION` / `BUILD_ID` / `BUILD_DATE` 和本文开头的版本，`tools\patch.py` 的 `RELEASE` 改成新版本号，重新 `report.py`、`patch.py package`，发新的 Release。
 
 ## 进度
 
