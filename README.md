@@ -2,7 +2,7 @@
 
 《007 初露锋芒》（IO Interactive，Glacier 2 引擎）简体中文本地化修正项目（字体替换仍在开发中）。
 
-基于游戏版本 1.4.0（Steam BuildID 27254960，2026-12-10）。**游戏更新后密钥、偏移和 packagedefinition 都可能变化**，见文末“游戏更新后”。
+基于游戏版本 1.4.0（Steam BuildID 27297822，2026-12-11）。**游戏更新后密钥、偏移和 packagedefinition 都可能变化**，见文末“游戏更新后”。
 
 **只想安装补丁**：到 [Releases](https://github.com/JackerGamer/007FL-Localization/releases/latest) 下载压缩包，按 Release 页面上的说明安装，不需要下面的工具。
 
@@ -110,7 +110,7 @@ chunk0 约 21.2 GB，对应分区 `super`；chunk1 约 35.9 GB，对应 `base`�
 
 XTEA，32 轮，delta `0x9E3779B9`，按 8 字节分块，明文 UTF-8 末尾补 `\0`。
 
-- 文本密钥（LOCR / DLGE / RTLV）：`61 33 ac 68 a0 4a 2b 56 1f 77 f2 b9 e7 3c eb 28`，exe 文件偏移 `0x2c44b00`（1.4.0）。
+- 文本密钥（LOCR / DLGE / RTLV）：`61 33 ac 68 a0 4a 2b 56 1f 77 f2 b9 e7 3c eb 28`，exe 文件偏移 `0x2c45150`（BuildID 27297822）。
 - 配置密钥（`packagedefinition.txt` / `thumbs.dat`）：`f0 2c 48 71 9f 4b dc 5f 9d 56 ce 86 1e fc 09 05`。这两个文件的结构是 16 字节固定头 `B7E2EA00545B6B8711BD6FE84D6AD4BF` + 明文 CRC32 + 密文。
 
 语言槽位共 16 个：1 英、2 法、4 德、**10 简中**、11 日、12 繁中（完整顺序：0 英文变体、1 en、2 fr、3 it、4 de、5 es、6 ru、7 mx、8 br、9 pl、10 cn、11 jp、12 tc、13 ko、14 tr、15 uk）。
@@ -154,11 +154,11 @@ BIN1 头包裹的 Scaleform GFX v15（未压缩，GFX 数据从偏移 0x54 开�
 
 1. 先 `python -I tools\patch.py uninstall`，再更新游戏。
 2. `python -I tools\export.py` 重新导出；如果报错，可能是密钥变了：
-   - 在 exe 中搜索 XTEA 解密的初始 sum `0xC6EF3720`（字节 `20 37 EF C6`），定位解密函数（1.4.0 在文件偏移 `0x81bb0`）。注意 `0x9E3779B9` 多数属于哈希函数。
-   - 调用这个函数前的 `lea r8, [rip+X]` 指向 16 字节密钥。1.4.0 的文本密钥在 `0x2c44b00`，`0x81a6d` 处的调用指向配置密钥。
+   - 在 exe 中搜索 XTEA 解密的初始 sum `0xC6EF3720`（字节 `20 37 EF C6`），定位解密函数（BuildID 27297822 在文件偏移 `0x81b90`）。注意 `0x9E3779B9` 多数属于哈希函数。
+   - 调用这个函数前的 `lea r8, [rip+X]` 指向 16 字节密钥。BuildID 27297822 的文本密钥在 `0x2c45150`，`0x81a4d` 处的调用指向配置密钥。
    - 填进 `tools\glacier.py` 的 `TEXT_KEY` / `CONFIG_KEY` 后重跑导出。
 3. `fixes.json` 按资源 hash 和序号定位，导出后先跑 `check.py`：“原文已变”列出官方改过或删掉的条目，逐条重新确认（改好了就删掉那条修改，否则按新原文重新登记），再 `patch.py install`。
-4. 改 `tools\glacier.py` 的 `GAME_VERSION` / `BUILD_ID` / `BUILD_DATE` 和本文开头的版本，`tools\patch.py` 的 `RELEASE` 改成新版本号，重新 `report.py`、`patch.py package`，发新的 Release。
+4. 改 `tools\glacier.py` 的 `GAME_VERSION` / `BUILD_ID` / `BUILD_DATE` 和本文开头的版本，`tools\patch.py` 的 `RELEASE` 改成新版本号，重新 `report.py`、`patch.py package`，发新的 Release。只换了 BuildID 的小更新，如果原文没变、`patch.py build` 出的补丁和上一版 Release 逐字节相同，`packagedefinition` 也没变，就只改 `BUILD_ID` / `BUILD_DATE`，不用发新版。
 
 ## 进度
 
