@@ -3,7 +3,7 @@
 用法（项目根目录）:  python -I tools/export.py
 输出:
   text/original/ui.json         界面文本（LOCR）  {资源: {字符串id: {en, cn}}}
-  text/original/dialogue.json   对白与字幕（DLGE）{资源: {元素序号: {en, cn, speaker, cat, unused?}}}
+  text/original/dialogue.json   对白与字幕（DLGE）{资源: {元素序号: {en, cn, speaker, unused?}}}
                                 按时间轴分段的字幕，各段正文用换行连接；
                                 unused: 只有英文有字幕（简中、法、德、日、繁中都为空），应是未使用的台词
 original/ 是游戏原文，只读；修改写在 text/fixes.json（见 README）。
@@ -52,8 +52,7 @@ def export_dialogue():
             en, (meta, cn) = texts[LANG_EN][1], texts[LANG_CN]
             if en or cn:
                 r = res[str(i)] = {'en': en, 'cn': cn,
-                                   'speaker': dlge.meta_field(meta, '{', '}'),
-                                   'cat': dlge.meta_field(meta, '%', '%')}
+                                   'speaker': dlge.meta_field(meta, '{', '}')}
                 if not cn.strip() and not any(texts[lang][1].strip() for lang in OTHER_LANGS):
                     r['unused'] = True  # 只有英文有字幕：应是未使用的台词，简中为空不算缺失
         if res:

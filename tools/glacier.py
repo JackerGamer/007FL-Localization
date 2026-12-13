@@ -1,11 +1,10 @@
-"""Glacier 2 通用部分：rpkg 读取、XOR、LZ4、XTEA、密钥与游戏路径。格式说明见 README。"""
+"""Glacier 2 通用部分：rpkg 读取、XOR、LZ4、XTEA、密钥与游戏路径。格式说明见 docs/TECHNICAL.md。"""
 import os, struct, zlib
 
 GAME = os.environ.get('FL_GAME_DIR', r'D:\SteamLibrary\steamapps\common\007 First Light')
-GAME_VERSION, BUILD_ID, BUILD_DATE = '1.4.0', 27254960, '2026-12-10'  # 本项目对应的游戏版本（Steam），游戏更新后同步修改
 CHUNKS = [os.path.join(GAME, 'Runtime', f'chunk{i}.rpkg') for i in (0, 1)]
 
-# LOCR / DLGE 中的语言槽位（共 16 个，见 README）
+# LOCR / DLGE 中的语言槽位（共 16 个，见 docs/TECHNICAL.md）
 LANG_EN, LANG_FR, LANG_DE, LANG_CN, LANG_JP, LANG_TC = 1, 2, 4, 10, 11, 12
 
 # ---------------------------------------------------------------- rpkg

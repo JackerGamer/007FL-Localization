@@ -1,6 +1,5 @@
 # 本机生成，可随时重建
 build/
-backup/
 __pycache__/
 *.pyc
 check.txt

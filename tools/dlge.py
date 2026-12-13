@@ -1,4 +1,4 @@
-"""DLGE（对白 / 剧情字幕）解析与重建。格式见 README。"""
+"""DLGE（对白 / 剧情字幕）解析与重建。格式见 docs/TECHNICAL.md。"""
 import struct, re
 from glacier import decode_str, encode_str
 

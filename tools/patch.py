@@ -3,11 +3,11 @@
 用法（项目根目录）:
   python -I tools/patch.py build       生成 build/chunk0patch1.rpkg、build/chunk1patch1.rpkg 并回读校验
   python -I tools/patch.py install     build + 复制到游戏 Runtime + 提高 packagedefinition 的 patchlevel
-  python -I tools/patch.py uninstall   删除补丁文件，还原 packagedefinition.txt
-  python -I tools/patch.py package     build + 打包给玩家的 build/007FL-zhCN-Fix-<RELEASE>.zip（解压后复制即可安装）
+  python -I tools/patch.py uninstall   删除补丁文件，把 patchlevel 改回 0
+  python -I tools/patch.py package     build + 打包给玩家的 build/007FL-zh-Hans-Fix-<RELEASE>.zip（解压后复制即可安装）
 
-原版 chunk0.rpkg / chunk1.rpkg 不会被修改。packagedefinition.txt 是原版（patchlevel 都为 0）时先备份到 backup/，
-游戏更新或验证文件后重新安装会刷新备份，卸载时也不会用旧备份覆盖新版。
+原版 chunk0.rpkg / chunk1.rpkg 不会被修改。packagedefinition.txt 只改 patchlevel（原版都是 0），卸载时改回 0，
+与原版逐字节相同。
 """
 import os, sys, re, shutil, struct, collections
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -18,7 +18,6 @@ from glacier import LANG_CN
 
 ROOT = os.path.normpath(os.path.join(HERE, '..'))
 BUILD = os.path.join(ROOT, 'build')
-BACKUP = os.path.join(ROOT, 'backup', 'packagedefinition.txt')
 RUNTIME = os.path.join(glacier.GAME, 'Runtime')
 PKGDEF = os.path.join(RUNTIME, 'packagedefinition.txt')
 PARTITION = {0: 'super', 1: 'base'}  # chunk 编号 → packagedefinition 中的分区名
@@ -143,12 +142,6 @@ def set_patchlevels(levels):
         f.write(data)
 
 
-def patched():
-    """游戏的 packagedefinition.txt 是否改过 patchlevel（原版都是 0）。"""
-    with open(PKGDEF, 'rb') as f:
-        return re.search(r'patchlevel=[1-9]', glacier.decrypt_config(f.read()).decode('utf-8')) is not None
-
-
 def print_partitions(data):
     """打印加密的 packagedefinition 内容里的分区行。"""
     for line in glacier.decrypt_config(data).decode('utf-8').splitlines():
@@ -158,10 +151,6 @@ def print_partitions(data):
 
 def install():
     made = build()
-    if not patched():  # 原版：首次安装，或被游戏更新、验证文件还原（旧备份已过时）
-        os.makedirs(os.path.dirname(BACKUP), exist_ok=True)
-        shutil.copy2(PKGDEF, BACKUP)
-        print(f'已备份 packagedefinition.txt -> {BACKUP}')
     for ci, src in made.items():
         shutil.copy2(src, os.path.join(RUNTIME, os.path.basename(src)))
     set_patchlevels({PARTITION[ci]: PATCH_LEVEL for ci in made})
@@ -176,18 +165,12 @@ def uninstall():
         if os.path.exists(p):
             os.remove(p)
             print(f'已删除 {p}')
-    if not patched():  # 已被游戏更新或验证文件还原，备份可能是旧版
-        print('packagedefinition.txt 已是原版，不用还原')
-    elif os.path.exists(BACKUP):
-        shutil.copy2(BACKUP, PKGDEF)
-        print('已还原 packagedefinition.txt')
-    else:
-        set_patchlevels({name: 0 for name in PARTITION.values()})
-        print('没有备份，已把 patchlevel 改回 0')
+    set_patchlevels({name: 0 for name in PARTITION.values()})
+    print('已把 packagedefinition 的 patchlevel 改回 0')
 
 
 RELEASE = 'v1.6'  # 发布版本号，发新 Release 前改
-PACKAGE = f'007FL-zhCN-Fix-{RELEASE}.zip'  # 发布给玩家的压缩包，放在 build/；安装说明写在 Release 页面
+PACKAGE = f'007FL-zh-Hans-Fix-{RELEASE}.zip'  # 发布给玩家的压缩包，放在 build/；安装说明写在 Release 页面
 
 
 def package():

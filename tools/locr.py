@@ -1,4 +1,4 @@
-"""LOCR（界面文本）解析与重建。格式见 README。"""
+"""LOCR（界面文本）解析与重建。格式见 docs/TECHNICAL.md。"""
 import struct
 from glacier import decode_str, encode_str
 
