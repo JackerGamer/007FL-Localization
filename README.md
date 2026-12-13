@@ -5,7 +5,7 @@
 - **安装补丁**：到 [Releases](https://github.com/JackerGamer/007FL-Localization/releases/latest) 下载压缩包，按页面上的说明安装。
 - **查看更正**：[`Errata.csv`](Errata.csv)（译文错误）和 [`Errata-Style.csv`](Errata-Style.csv)（省略号和问叹号写法）。
 
-当前对应游戏 1.4.0（Steam BuildID 27297822，2026-12-11）。补丁已在游戏中确认生效：启动时的光敏癫痫警告比原版多一句“即使是从未有过癫痫发作史或癫痫病史的人，这些效果也可能引发癫痫发作。”
+当前对应游戏 1.4.0（Steam BuildID 27297822，2026-12-11）。补丁已在游戏中确认生效：启动时的光敏癫痫警告比原版多出“即使是……”一句。
 
 ## 勘误表
 
