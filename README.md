@@ -12,7 +12,7 @@
 - [`Errata.csv`](Errata.csv)：566 处错误。2026 年 11 月已把本文件链接发给官方，1.4.0 已改正其中 22 处（已从表中移除）。
 - [`Errata-Style.csv`](Errata-Style.csv)：1,931 条只差省略号、问叹号写法的译文，按 GB/T 15834-2011 统一为“……”和“？！”。译文另有错误的只列在 `Errata.csv`；说话人名的更正单独算，同一条台词可能两张表都有。
 
-两张表都是 UTF-8 带 BOM，Excel 可直接打开；由 `report.py` 整个重写，不要手改。`ID` 中 `LOCR <资源> / <字符串 hash>` 是界面文本，`DLGE <资源> / <元素序号>` 是字幕。分段字幕每段一行（单元格内换行）。说话人名的更正单独一行，译文两列填的是说话人名。
+两张表的列相同，按类别排序；都是 UTF-8 带 BOM，Excel 可直接打开；由 `report.py` 整个重写，不要手改。`ID` 中 `LOCR <资源> / <字符串 hash>` 是界面文本，`DLGE <资源> / <元素序号>` 是字幕。分段字幕每段一行（单元格内换行）。说话人名的更正单独一行，译文两列填的是说话人名。
 
 主要的错误类型：
 
@@ -46,7 +46,7 @@
 登记示例：
 
 ```powershell
-python -I tools\fix.py dialogue 011BD9B549AE1B87 0 --cn "你根本就不该在这儿！" --note "原译与原文无关"
+python -I tools\fix.py dialogue 011BD9B549AE1B87 0 --cn "你根本就不该在这儿！" --type 错译 --note "译文与原文无关"
 ```
 
 ```powershell
@@ -55,6 +55,7 @@ python -I tools\fix.py ui 01FF8FD1D37DB622 6262E0D0 --ok --note "各语言都只
 
 改动只写在 [`text/fixes.json`](text/fixes.json)：
 
+- `type` 是类别，改译文时必填（取值见 `fix.py` 的 `TYPES`）；`note` 只写为什么改。
 - `was` / `was_speaker` 自动记下原译和原说话人名；`ok` 表示确认原译无误，检查时跳过。
 - 省略号和问叹号不逐条登记，由 `fix.py` 的 `BULK` 规则统一套用；检查、打包、勘误表用的都是“原文 + 更正 + 批量规则”后的文本。
 - 分段字幕的 `cn` 也按行写，段数必须和原文一致。
