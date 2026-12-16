@@ -1152,7 +1152,7 @@ LOCR 01F6FDFCC3CA799A / A4448FE5,错译,,"- Niko Murto (NM) intercepts Rhineston
 
 - 009逃离时被邦德和自称隶属法国情报局、名叫夏洛特·罗斯的身份不明的女子追击。
 
-- 邦德在私人机场与009的佣兵交火，虽未能截获乘包机逃脱的009，但他机智地留下了自己的Q博士腕表，使军情六处得以追踪腕表的去向。",原译与现在的英文不符：被杀的保安主任是科瓦奇而非瓦尔加斯，邦德是留下Q博士腕表供追踪，不是黑入飞机应答器；补上偷古书一页、放行卡车等内容并按原文顺序调整
+- 邦德在私人机场与009的佣兵交火，虽未能截获乘包机逃脱的009，但他机智地留下了自己的Q博士腕表，使军情六处得以追踪腕表的去向。",原译据旧版台本：保安主任是科瓦奇不是瓦尔加斯，邦德留下的是Q博士腕表，不是黑入应答器
 LOCR 01FAB37E89190CAE / 14A57E01,错译,,Quick throw,情境物品投掷,快速投掷,与 Contextual item throw（情境物品投掷）是两个不同的键位
 LOCR 01FAB37E89190CAE / 2AB95706,错译,,Camera look back,后视摄像头,向后看,Camera look back 是回头看
 LOCR 01FAB37E89190CAE / 620D6FF7,错译,,Fire weapon 2,火力武器2,发射武器2,Fire 是动词“发射”
@@ -1263,27 +1263,27 @@ Dare say we'll save a pretty penny on all those subscriptions.","其实，我越
 我们还省下了一大笔订阅费",听有声书的是说话人自己，骑车的才是奈杰尔
 DLGE 01F35FB0E2308EF4 / 1,人称性别,雇佣兵,Are they okay? What happened?,你还好吗？出什么事了？,那人还好吗？出什么事了？,they 指倒地的人，不是对方
 DLGE 01FEBF261430FF73 / 0,人称性别,门罗,Cressida's our top driver. She'll take you through the drill.,克蕾西达是我们的顶级司机，他会带着你通过训练,克蕾西达是我们的顶级司机，她会带你完成训练,克蕾西达是女性，他→她
-DLGE 01012637522233C4 / 0,不统一,邦德,"That's St. John Smythe, my dear.",是辛金·史密斯，亲爱的,是辛金·斯迈思，亲爱的,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
+DLGE 01012637522233C4 / 0,不统一,邦德,"That's St. John Smythe, my dear.",是辛金·史密斯，亲爱的,是辛金·斯迈思，亲爱的,化名 St. John Smythe 统一为“辛金·斯迈思”
 DLGE 010279F0677BF081 / 0,不统一,客人,I can't even imagine how you must feel.,我都无法想象你有多痛心，部长,我都无法想象你有多痛心，大臣,外交大臣不称“部长”
 DLGE 0102E431C21DEA47 / 0,不统一,琼蒂,"Hey, I know him!
 Run, Smythe, run!","嘿，我认识他！
 快跑，史密斯，快跑！","嘿，我认识他！
-快跑，斯迈思，快跑！",化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
+快跑，斯迈思，快跑！",化名 St. John Smythe 统一为“辛金·斯迈思”
 DLGE 01059FFAB533757B / 0,不统一,格林威,Second!,二档！,二挡！,车的挡位用“挡”，与“换挡”统一
-DLGE 01078DEB2D4C50C9 / 0,不统一,客人,"Up the Smythe! You absolute legend, mate!",为史密斯干杯！你真是个传奇，老兄！,为斯迈思干杯！你真是个传奇，老兄！,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
+DLGE 01078DEB2D4C50C9 / 0,不统一,客人,"Up the Smythe! You absolute legend, mate!",为史密斯干杯！你真是个传奇，老兄！,为斯迈思干杯！你真是个传奇，老兄！,化名 St. John Smythe 统一为“辛金·斯迈思”
 DLGE 0107A58EF9A314C5 / 0,不统一,邦德,"This all looks very expensive.
 Best not touch anything,
 or Basil from accounting will have my head.","这些看着都价值连城
 最好什么也别碰，否则财务部的巴兹尔会杀了我","这些看着都价值连城
 最好什么也别碰，否则财务部的巴西尔会杀了我",Basil 统一为“巴西尔”
-DLGE 010B516DB9B1D0B6 / 0,不统一,员工,Mr Smythe. Please do let us know if there's anything we can do for you.,史密斯先生有任何需要请随时告知我们,斯迈思先生有任何需要请随时告知我们,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
-DLGE 010F0CCC1AAE9A1D / 0,不统一,钱班霓,"Attractive Mystery Woman one, St. John Smythe, nil.",迷人神秘女郎得一分，“辛金·史密斯”零分,迷人神秘女郎得一分，“辛金·斯迈思”零分,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
+DLGE 010B516DB9B1D0B6 / 0,不统一,员工,Mr Smythe. Please do let us know if there's anything we can do for you.,史密斯先生有任何需要请随时告知我们,斯迈思先生有任何需要请随时告知我们,化名 St. John Smythe 统一为“辛金·斯迈思”
+DLGE 010F0CCC1AAE9A1D / 0,不统一,钱班霓,"Attractive Mystery Woman one, St. John Smythe, nil.",迷人神秘女郎得一分，“辛金·史密斯”零分,迷人神秘女郎得一分，“辛金·斯迈思”零分,化名 St. John Smythe 统一为“辛金·斯迈思”
 DLGE 010FD599D67FB72D / 0,不统一,邦德,"Cressida and the other recruits, dead or maimed. Monroe...",克蕾西达和其他新人，死的死，伤的伤。而门罗......,克蕾西达和其他学员，死的死，伤的伤。而门罗……,recruit 统一为“学员”
 DLGE 01100A00A4850C08 / 0,不统一,客人{0},"Smythe? He's not my friend. And he's not coming back. Besides, that lad's got all the attention span of a goldfish if you ask me. You're wasting your time there.","史密斯？他可不是我朋友
 而且他也不会回来了，
 再说了，要我说，那小子注意力跟金鱼差不多，你在他身上浪费时间","斯迈思？他可不是我朋友
 而且他也不会回来了，
-再说了，要我说，那小子注意力跟金鱼差不多，你在他身上浪费时间",化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
+再说了，要我说，那小子注意力跟金鱼差不多，你在他身上浪费时间",化名 St. John Smythe 统一为“辛金·斯迈思”
 DLGE 011069BB87BB7C5C / 0,不统一,韦伯员工{0},"It's amazing tech, that's for sure.
 My husband's grandfather was a miner at Chernobyl.
 He dug a tunnel below the exposed core. Saved millions and got cancer for his trouble.
@@ -1295,16 +1295,16 @@ He sure could have done with one of these androids as his wingman.","这技术�
 他在暴露堆芯下方挖掘隧道，拯救了数百万人，却因此患上癌症
 他当时要是有个这样的仿生人当帮手就好了",android 与敌人名称“仿生人”统一
 DLGE 0110A39EEC478979 / 0,不统一,邦德,"That's Mr. Smythe to you, my dear.
-I'm just getting started.",你得叫我史密斯先生，亲爱的。好戏才刚开始,你得叫我斯迈思先生，亲爱的。好戏才刚开始,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
+I'm just getting started.",你得叫我史密斯先生，亲爱的。好戏才刚开始,你得叫我斯迈思先生，亲爱的。好戏才刚开始,化名 St. John Smythe 统一为“辛金·斯迈思”
 DLGE 0111E23FE230002B / 0,不统一,邦德,"Oi, you! Safety Inspector! We have a potential gas leak. You may need to clear the area.",喂！我是安全检查员，可能有燃气泄漏，你们可能需要疏散这片区域,喂！我是安全监察员，可能有燃气泄漏，你们可能需要疏散这片区域,Safety Inspector 与说话人名“安全监察员”统一
 DLGE 011773A552D976F8 / 0,不统一,邦德,"Sorry, Bas.",对不起，巴兹,对不起，巴西尔,Bas 是巴西尔（Basil）的昵称
-DLGE 0118D9D838930A0F / 0,不统一,邦德,St. John Smythe. Wellness Division.,圣约翰·史密斯，健康事业部的,辛金·斯迈思，健康事业部的,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
+DLGE 0118D9D838930A0F / 0,不统一,邦德,St. John Smythe. Wellness Division.,圣约翰·史密斯，健康事业部的,辛金·斯迈思，健康事业部的,化名 St. John Smythe 统一为“辛金·斯迈思”
 DLGE 0120DA2FB8D137BB / 0,不统一,员工,"I'm sorry, Mr. Smythe, but the Serenity Space
 is full at the moment.
 I can have someone fetch you
-as soon as a spot becomes available?",抱歉，史密斯先生，静心空间目前满员了。等有空位的时候，我让人来告知您？,抱歉，斯迈思先生，静心空间目前满员了。等有空位的时候，我让人来告知您？,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
-DLGE 0129ACBFA3551B90 / 2,不统一,平民,"I think we should take you to your villa, Mr. Smythe.",史密斯先生，我想我们该送您去别墅了,斯迈思先生，我想我们该送您去别墅了,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
-DLGE 0129D92E8C41B120 / 0,不统一,客人,"To Smythe! And, just an observation here, those shorts are very kind to you.",敬史密斯！顺便说一句，你穿这条短裤挺好看,敬斯迈思！顺便说一句，你穿这条短裤挺好看,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
+as soon as a spot becomes available?",抱歉，史密斯先生，静心空间目前满员了。等有空位的时候，我让人来告知您？,抱歉，斯迈思先生，静心空间目前满员了。等有空位的时候，我让人来告知您？,化名 St. John Smythe 统一为“辛金·斯迈思”
+DLGE 0129ACBFA3551B90 / 2,不统一,平民,"I think we should take you to your villa, Mr. Smythe.",史密斯先生，我想我们该送您去别墅了,斯迈思先生，我想我们该送您去别墅了,化名 St. John Smythe 统一为“辛金·斯迈思”
+DLGE 0129D92E8C41B120 / 0,不统一,客人,"To Smythe! And, just an observation here, those shorts are very kind to you.",敬史密斯！顺便说一句，你穿这条短裤挺好看,敬斯迈思！顺便说一句，你穿这条短裤挺好看,化名 St. John Smythe 统一为“辛金·斯迈思”
 DLGE 013433AFC5B8AE3B / 0,不统一,钱班霓,"Well done, recruits. Extraction in two minutes.
 I've marked the location in your lenses.
 First to arrive gets extra credit.","干得好，新兵们。
@@ -1321,11 +1321,11 @@ He and his friends were causing quite the racket over by the Velvet Lantern bar.
 但这次我很乐意破例
 他和朋友在天鹅绒灯笼酒吧那边闹得正欢，先去那儿找找看吧","珍珠酒店最重隐私，斯迈思先生，按规定我们不能透露客人行踪，
 但这次我很乐意破例
-他和朋友在天鹅绒灯笼酒吧那边闹得正欢，先去那儿找找看吧",化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
+他和朋友在天鹅绒灯笼酒吧那边闹得正欢，先去那儿找找看吧",化名 St. John Smythe 统一为“辛金·斯迈思”
 DLGE 013CA30B4B5C3C85 / 0,不统一,礼宾人员,"One more thing.
 There's a package waiting for you inside your villa.
 It arrived this morning.
-Enjoy your time at The Pearl, Mr. Smythe.",还有件事——您别墅里有件包裹，今早刚送到。祝您在珍珠酒店愉快，史密斯先生,还有件事——您别墅里有件包裹，今早刚送到。祝您在珍珠酒店愉快，斯迈思先生,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
+Enjoy your time at The Pearl, Mr. Smythe.",还有件事——您别墅里有件包裹，今早刚送到。祝您在珍珠酒店愉快，史密斯先生,还有件事——您别墅里有件包裹，今早刚送到。祝您在珍珠酒店愉快，斯迈思先生,化名 St. John Smythe 统一为“辛金·斯迈思”
 DLGE 013F3DBD51062578 / 0,不统一,安全监察员,"Oh, you wouldn't have heard of me.
 I'm only the Perch Safety Inspector.
 I'm everyone's guardian angel,
@@ -1351,10 +1351,10 @@ Break a leg, James.","他是训练教官，对他来说，任务和命令比人�
 照你的档案来看，你们应该会相处得很“愉快”
 总之，我会送你去马耳他的军情六处训练设施，和其他学员一起受训
 你的航班正在等你，你最好搞快点。祝你好运，詹姆斯",recruit 统一为“学员”
-DLGE 014700DEB4AAF1E1 / 2,不统一,平民,"We should get going, Mr. Smythe.",史密斯先生，我们该出发了,斯迈思先生，我们该出发了,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
-DLGE 014700DEB4AAF1E1 / 4,不统一,平民,"We really should get you signed in, Mr. Smythe.",史密斯先生，我们真的需要为您办理登记手续,斯迈思先生，我们真的需要为您办理登记手续,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
+DLGE 014700DEB4AAF1E1 / 2,不统一,平民,"We should get going, Mr. Smythe.",史密斯先生，我们该出发了,斯迈思先生，我们该出发了,化名 St. John Smythe 统一为“辛金·斯迈思”
+DLGE 014700DEB4AAF1E1 / 4,不统一,平民,"We really should get you signed in, Mr. Smythe.",史密斯先生，我们真的需要为您办理登记手续,斯迈思先生，我们真的需要为您办理登记手续,化名 St. John Smythe 统一为“辛金·斯迈思”
 DLGE 01479FE8ABDAF994 / 0,不统一,清洁工,It sticks in second!,卡在二档了！,卡在二挡了！,车的挡位用“挡”，与“换挡”统一
-DLGE 01486148DD56059C / 0,不统一,钱班霓,There he is: Snyde Smythe.,他在那儿——斯奈德·史密斯,他在那儿——斯奈德·斯迈思,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
+DLGE 01486148DD56059C / 0,不统一,钱班霓,There he is: Snyde Smythe.,他在那儿——斯奈德·史密斯,他在那儿——斯奈德·斯迈思,化名 St. John Smythe 统一为“辛金·斯迈思”
 DLGE 0148F2D025FD4048 / 0,不统一,庞森比,Why don't you join the other recruits downstairs.,不如你去楼下加入其他的新人吧,不如你去楼下加入其他的学员吧,recruit 统一为“学员”
 DLGE 0149A3FB4E23CEA8 / 0,不统一,客人,"With all due respect, Foreign Secretary,
 00 agents saved the realm plenty of times in the past.",恕我直言，部长，00特工们曾经无数次拯救了英国,恕我直言，外交大臣，00特工们曾经无数次拯救了英国,Foreign Secretary 统一为“外交大臣”
@@ -1365,8 +1365,8 @@ DLGE 014E2D13DE9A731A / 0,不统一,钱班霓,"Meanwhile: You, Mr. St. John Smyt
 do what billionaire playboys do best:
 go to a luxury resort.","与此同时：你——圣·约翰·史密斯先生，
 就去做亿万富翁花花公子最擅长的事：去豪华度假村","与此同时：你——辛金·斯迈思先生，
-就去做亿万富翁花花公子最擅长的事：去豪华度假村",化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
-DLGE 0154A2E41F7AE3C5 / 0,不统一,客人,"You're all right, Smythe. You're all right.",你人挺不错的，史密斯，真的不错,你人挺不错的，斯迈思，真的不错,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
+就去做亿万富翁花花公子最擅长的事：去豪华度假村",化名 St. John Smythe 统一为“辛金·斯迈思”
+DLGE 0154A2E41F7AE3C5 / 0,不统一,客人,"You're all right, Smythe. You're all right.",你人挺不错的，史密斯，真的不错,你人挺不错的，斯迈思，真的不错,化名 St. John Smythe 统一为“辛金·斯迈思”
 DLGE 01593A1BD263FC65 / 0,不统一,钱班霓,"Well, the other recruits have been at it for six months,
 so you have some catching up to do.",嗯，其他新人已经训练了6个月——所以你得赶上进度,嗯，其他学员已经训练了6个月——所以你得赶上进度,recruit 统一为“学员”
 DLGE 015D801405F18085 / 0,不统一,M,"'Bond is immature and reckless,
@@ -1402,17 +1402,17 @@ to clear up this misunderstanding.","我们知道达米安正前往越南，
 但不幸的是，他跟你长得像极了
 而且他私人飞机的许可证出了一点奇怪的差错，
 现在正耽搁他起飞的行程
-我敢说，他会一直被困在地面，直到你决定出面澄清这起误会为止",化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
-DLGE 0165720202235A71 / 0,不统一,平民,"Please don’t be too long, Mr. Smythe. We need to get you officially checked in.",史密斯先生，请不要耽搁太久。我们需要为您办理正式入住手续,斯迈思先生，请不要耽搁太久。我们需要为您办理正式入住手续,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
-DLGE 0165720202235A71 / 1,不统一,平民,"Don’t be too long, Mr. Smythe. We do need you to sign the ledger to confirm your stay.",史密斯先生，请不要耽搁太久。我们需要您在登记簿上签名以确认入住,斯迈思先生，请不要耽搁太久。我们需要您在登记簿上签名以确认入住,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
+我敢说，他会一直被困在地面，直到你决定出面澄清这起误会为止",化名 St. John Smythe 统一为“辛金·斯迈思”
+DLGE 0165720202235A71 / 0,不统一,平民,"Please don’t be too long, Mr. Smythe. We need to get you officially checked in.",史密斯先生，请不要耽搁太久。我们需要为您办理正式入住手续,斯迈思先生，请不要耽搁太久。我们需要为您办理正式入住手续,化名 St. John Smythe 统一为“辛金·斯迈思”
+DLGE 0165720202235A71 / 1,不统一,平民,"Don’t be too long, Mr. Smythe. We do need you to sign the ledger to confirm your stay.",史密斯先生，请不要耽搁太久。我们需要您在登记簿上签名以确认入住,斯迈思先生，请不要耽搁太久。我们需要您在登记簿上签名以确认入住,化名 St. John Smythe 统一为“辛金·斯迈思”
 DLGE 016A2DE3C0EA9649 / 0,不统一,邦德,Safety Inspector. We've received word that the dry cleaning chemicals you’re using cause brain damage.,我是安全检查员，我们接到消息，你们用的干洗化学品会导致脑损伤,我是安全监察员，我们接到消息，你们用的干洗化学品会导致脑损伤,Safety Inspector 与说话人名“安全监察员”统一
-DLGE 016E8B0E187B09AE / 3,不统一,埃利斯,"Forget something, Smythe?",忘了什么东西吗，史密斯？,忘了什么东西吗，斯迈思？,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
-DLGE 016E8B0E187B09AE / 4,不统一,埃利斯,"Need something else, Smythe?",还要点什么吗，史密斯？,还要点什么吗，斯迈思？,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
+DLGE 016E8B0E187B09AE / 3,不统一,埃利斯,"Forget something, Smythe?",忘了什么东西吗，史密斯？,忘了什么东西吗，斯迈思？,化名 St. John Smythe 统一为“辛金·斯迈思”
+DLGE 016E8B0E187B09AE / 4,不统一,埃利斯,"Need something else, Smythe?",还要点什么吗，史密斯？,还要点什么吗，斯迈思？,化名 St. John Smythe 统一为“辛金·斯迈思”
 DLGE 016F540090EE68BD / 0,不统一,建筑AI,"Scanning... Nora St. Vincent, Nanomechanics Department. Security Level: One. Please proceed.",扫描中......诺拉·圣文森特，纳米机械部门，安全等级：1，请通行,扫描中……诺拉·圣文森特，纳米力学部门，安全等级：1，请通行,Nanomechanics 统一为“纳米力学部”
 DLGE 0173C553BFC53266 / 0,不统一,邦德,"Ssh!Buds for the Serenity Space.
 Sweet and expensive silence.",嘘！静心空间专用耳塞，用昂贵代价换来的甜美寂静,静心空间专用的嘘嘘耳塞，用昂贵代价换来的甜美寂静,Ssh!Buds 统一为“嘘嘘耳塞”
-DLGE 01741D34B8319E16 / 0,不统一,员工,"Mr. Smythe, we've been expecting you.",史密斯先生，我们一直在等您,斯迈思先生，我们一直在等您,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
-DLGE 0176924E59094D44 / 1,不统一,平民,"Please follow me to your villa, Mr. Smythe.",史密斯先生，请随我去您的别墅,斯迈思先生，请随我去您的别墅,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
+DLGE 01741D34B8319E16 / 0,不统一,员工,"Mr. Smythe, we've been expecting you.",史密斯先生，我们一直在等您,斯迈思先生，我们一直在等您,化名 St. John Smythe 统一为“辛金·斯迈思”
+DLGE 0176924E59094D44 / 1,不统一,平民,"Please follow me to your villa, Mr. Smythe.",史密斯先生，请随我去您的别墅,斯迈思先生，请随我去您的别墅,化名 St. John Smythe 统一为“辛金·斯迈思”
 DLGE 0177966B3196C302 / 0,不统一,格林威,And third!,三档！,三挡！,车的挡位用“挡”，与“换挡”统一
 DLGE 01782E2C93BE1DE2 / 0,不统一,班克罗夫特,"Hello again. This is one of the new recruits I believe.
 This is Whitlock, and I'm Bancroft.","你好，又见面了
@@ -1425,7 +1425,7 @@ Maybe she and Somerset are having a fling. Check the bathrooms.","诺拉·圣文
 也许她和萨默塞特在搞暧昧，去洗手间看看","诺拉·圣文森特有下落吗？
 纳米力学部你们搜了吗？
 也许她和萨默塞特在搞暧昧，去洗手间看看",Nanomechanics 统一为“纳米力学部”
-DLGE 017DC6B123AC9914 / 0,不统一,员工,"Mr Smythe, good afternoon. How may I be of assistance?",史密斯先生，下午好，有什么能为您效劳？,斯迈思先生，下午好，有什么能为您效劳？,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
+DLGE 017DC6B123AC9914 / 0,不统一,员工,"Mr Smythe, good afternoon. How may I be of assistance?",史密斯先生，下午好，有什么能为您效劳？,斯迈思先生，下午好，有什么能为您效劳？,化名 St. John Smythe 统一为“辛金·斯迈思”
 DLGE 017E5D61CD27B6E8 / 0,不统一,军情六处员工{0},"Sir Nicholas.
 Yeah, the Foreign Secretary gave him the grand tour.
 Q didn't seem overly excited.",尼古拉斯爵士。就是他，外交部长带他参观了一番，Q似乎不太高兴,尼古拉斯爵士。就是他，外交大臣带他参观了一番，Q似乎不太高兴,Foreign Secretary 统一为“外交大臣”
@@ -1452,7 +1452,7 @@ the power surge, 009. Somehow it's all connected.","门罗，听我说，那个�
 失踪的保安主任、电涌，还有009——这一切肯定有联系",power surge 在前文译作“电涌”
 DLGE 018C96EC6C53B361 / 1,不统一,门罗,"Hey, Cres... I think we broke James.
 Mate! You're going the wrong way.",嘿，克雷斯......我觉得詹姆斯有点不大正常。伙伴！你走错方向了,嘿，克蕾西……我觉得詹姆斯有点不大正常。伙伴！你走错方向了,其他台词都把 Cress 译作“克蕾西”
-DLGE 018CE0062F001D53 / 0,不统一,埃利斯,Smythe? You're with them?!,史密斯？你跟对方是一伙的？！,斯迈思？你跟对方是一伙的？！,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
+DLGE 018CE0062F001D53 / 0,不统一,埃利斯,Smythe? You're with them?!,史密斯？你跟对方是一伙的？！,斯迈思？你跟对方是一伙的？！,化名 St. John Smythe 统一为“辛金·斯迈思”
 DLGE 018DA84FD0748A8D / 0,不统一,格林威,I said fourth!,我说的是四档！,我说的是四挡！,车的挡位用“挡”，与“换挡”统一
 DLGE 01902CDD4798FC0F / 0,不统一,韦伯员工,"This android's outer shell is constructed from our new smart composite nano-fibre material.
 Ultra-light and shock absorbing, damn near indestructible.
@@ -1467,10 +1467,10 @@ DLGE 0191A5C4362675D0 / 0,不统一,邦德,Recruit ranking. You have a widget fo
 DLGE 01931AF78040F0A0 / 0,不统一,邦德,"St. John Smythe. Big fan.
 Sounds like you've got yourself a drink problem.","圣约翰·史密斯，久仰大名
 听说你遇上了酒水难题","辛金·斯迈思，久仰大名
-听说你遇上了酒水难题",化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
-DLGE 019575685D462429 / 0,不统一,邦德,Smythe. St. John Smythe.,史密斯，辛金·史密斯,斯迈思，辛金·斯迈思,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
-DLGE 0197A472C0D46FD8 / 3,不统一,平民,"Don’t be too long, Mr. Smythe. Your villa is ready.",史密斯先生，请不要耽搁太久。您的别墅准备好了,斯迈思先生，请不要耽搁太久。您的别墅准备好了,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
-DLGE 0199C6BEC7B87EA8 / 0,不统一,员工,"Mr Smythe. Lovely to see you, sir.",史密斯先生很高兴见到您,斯迈思先生很高兴见到您,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
+听说你遇上了酒水难题",化名 St. John Smythe 统一为“辛金·斯迈思”
+DLGE 019575685D462429 / 0,不统一,邦德,Smythe. St. John Smythe.,史密斯，辛金·史密斯,斯迈思，辛金·斯迈思,化名 St. John Smythe 统一为“辛金·斯迈思”
+DLGE 0197A472C0D46FD8 / 3,不统一,平民,"Don’t be too long, Mr. Smythe. Your villa is ready.",史密斯先生，请不要耽搁太久。您的别墅准备好了,斯迈思先生，请不要耽搁太久。您的别墅准备好了,化名 St. John Smythe 统一为“辛金·斯迈思”
+DLGE 0199C6BEC7B87EA8 / 0,不统一,员工,"Mr Smythe. Lovely to see you, sir.",史密斯先生很高兴见到您,斯迈思先生很高兴见到您,化名 St. John Smythe 统一为“辛金·斯迈思”
 DLGE 01A38A8A5A73DA51 / 0,不统一,邦德,"I was right about HYPERION. Webb's dead.
 I stopped the leak, but Isola has escaped with the core.
 You need to send in the cavalry.","关于亥伯龙，我是对的
@@ -1485,11 +1485,11 @@ DLGE 01A96B32A0725525 / 0,不统一,埃利斯,"To my new friend, Smythe.
 It is true what they say:
 Not all heroes wear capes.","敬我的新朋友史密斯
 俗话说得好——不是所有英雄都穿斗篷","敬我的新朋友斯迈思
-俗话说得好——不是所有英雄都穿斗篷",化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
+俗话说得好——不是所有英雄都穿斗篷",化名 St. John Smythe 统一为“辛金·斯迈思”
 DLGE 01AA088E1507062D / 0,不统一,邦德,Excuse me! I’m with Robotics. I’m looking for a rogue android. Have you seen it walking about?,你好！我是机器人部门的，我在找一个失控的机器人，你看见它到处走动吗？,你好！我是机器人部门的，我在找一个失控的仿生人，你看见它到处走动吗？,android 与敌人名称“仿生人”统一
 DLGE 01AAAE19805115F8 / 0,不统一,邦德,You! Safety inspector. We've received word that the dry cleaning chemicals you’re using cause brain damage.,喂！我是安全检查员，我们接到消息，你们用的干洗化学品会导致脑损伤,喂！我是安全监察员，我们接到消息，你们用的干洗化学品会导致脑损伤,Safety Inspector 与说话人名“安全监察员”统一
 DLGE 01B11BBE17BF0082 / 0,不统一,邦德,Safety Inspector. We have a potential gas leak. You may need to clear the area.,我是安全检查员，可能有燃气泄漏，你们可能需要疏散这片区域,我是安全监察员，可能有燃气泄漏，你们可能需要疏散这片区域,Safety Inspector 与说话人名“安全监察员”统一
-DLGE 01B5EE8067699830 / 0,不统一,礼宾人员,"If you'd like to follow me, Mr. Smythe, reception is this way.",史密斯先生，请跟我来，前台在这边,斯迈思先生，请跟我来，前台在这边,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
+DLGE 01B5EE8067699830 / 0,不统一,礼宾人员,"If you'd like to follow me, Mr. Smythe, reception is this way.",史密斯先生，请跟我来，前台在这边,斯迈思先生，请跟我来，前台在这边,化名 St. John Smythe 统一为“辛金·斯迈思”
 DLGE 01B6F305B018AF3C / 0,不统一,军情六处员工{0},"So, Bliss investigates the extinctionists' mystery client,
 and the trail leads to the titular Quasar;
 a Canadian oil conglomerate, suspected of employing troll farms, alt right media
@@ -1510,8 +1510,8 @@ The machine they stole from the geoengineering company was a prototype carbon em
 “类星体”通过非法收购或破坏绿色能源公司，来积极压制气候变化技术，
 同时秘密地将技术据为己有
 他们从地球工程公司偷来的那台机器，就是碳排放吸收器的原型机",extinctionist 统一为“灭绝主义者”，geo-engineering 统一为“地球工程”
-DLGE 01B7C019EBF7DE9C / 3,不统一,平民,"Reception is this way, Mr. Smythe.",史密斯先生，前台在这边,斯迈思先生，前台在这边,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
-DLGE 01B7C019EBF7DE9C / 4,不统一,平民,"If you’ll follow me to reception, Mr. Smythe.",史密斯先生，请跟我去前台,斯迈思先生，请跟我去前台,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
+DLGE 01B7C019EBF7DE9C / 3,不统一,平民,"Reception is this way, Mr. Smythe.",史密斯先生，前台在这边,斯迈思先生，前台在这边,化名 St. John Smythe 统一为“辛金·斯迈思”
+DLGE 01B7C019EBF7DE9C / 4,不统一,平民,"If you’ll follow me to reception, Mr. Smythe.",史密斯先生，请跟我去前台,斯迈思先生，请跟我去前台,化名 St. John Smythe 统一为“辛金·斯迈思”
 DLGE 01BCF3E8CB43D3A2 / 0,不统一,布里奇特,Recruit Bond if I'm not mistaken. I hear you like to blow things up.,我没记错的话，你就是新人邦德，听说你喜欢炸东西,我没记错的话，你就是学员邦德，听说你喜欢炸东西,recruit 统一为“学员”
 DLGE 01C4AD17219F5453 / 0,不统一,邦德,00 recruit. James Bond.,我是00新人，詹姆斯·邦德,我是00学员，詹姆斯·邦德,recruit 统一为“学员”
 DLGE 01C6F2B8F8BB3BD1 / 0,不统一,尼古拉斯爵士,"Whatever happens... stop her.
@@ -1537,20 +1537,20 @@ This unit can master virtually any function or skill through mimetic machine lea
 Caretaker, paramedic, teacher. The sky's the limit.","我们最杰出的创造——“白板”通用型机器人，
 能通过模仿学习掌握任何技能，护理员、医护、教师，潜力无限","我们最杰出的创造——“白板”通用型仿生人，
 能通过模仿学习掌握任何技能，护理员、医护、教师，潜力无限",android 与敌人名称“仿生人”统一
-DLGE 01E4FB0D3AF303A4 / 3,不统一,埃利斯,"Standing right here, Smythe! Jesus!",我就站在这儿呢，史密斯！天啊！,我就站在这儿呢，斯迈思！天啊！,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
+DLGE 01E4FB0D3AF303A4 / 3,不统一,埃利斯,"Standing right here, Smythe! Jesus!",我就站在这儿呢，史密斯！天啊！,我就站在这儿呢，斯迈思！天啊！,化名 St. John Smythe 统一为“辛金·斯迈思”
 DLGE 01E7DAF265C5F9EA / 0,不统一,钱班霓,"I do.
 Let's get the other recruits in here and I'll show you.",是的，等其他新人进来就开始,是的，等其他学员进来就开始,recruit 统一为“学员”
-DLGE 01E97A0C5CE435F1 / 0,不统一,员工,"Ah, Mr Smythe. What can I do for you on this beautiful day, sir?",啊，史密斯先生，在这美好的日子里有什么能为您效劳？,啊，斯迈思先生，在这美好的日子里有什么能为您效劳？,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
+DLGE 01E97A0C5CE435F1 / 0,不统一,员工,"Ah, Mr Smythe. What can I do for you on this beautiful day, sir?",啊，史密斯先生，在这美好的日子里有什么能为您效劳？,啊，斯迈思先生，在这美好的日子里有什么能为您效劳？,化名 St. John Smythe 统一为“辛金·斯迈思”
 DLGE 01EA105487C9046A / 0,不统一,员工,"Ah, Ms Lorca. We've met. A real lady, and a very pleasant guest.
 I'm afraid I can't help you though, Mr Smythe.","啊，洛尔卡女士，我们见过，真正的淑女，非常友善的客人，
 但恐怕我帮不了您，史密斯先生","啊，洛尔卡女士，我们见过，真正的淑女，非常友善的客人，
-但恐怕我帮不了您，斯迈思先生",化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
-DLGE 01EA1CE1718AF2C0 / 0,不统一,员工,"Mr Smythe. We do hope you're enjoying your stay with us, sir.",史密斯先生希望您住得愉快,斯迈思先生希望您住得愉快,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
-DLGE 01F786CFA80A6DAF / 0,不统一,平民,"Reception is this way, Mr. Smythe.",史密斯先生，前台在这边,斯迈思先生，前台在这边,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
-DLGE 01F786CFA80A6DAF / 1,不统一,平民,"I’ll wait here for you, Mr. Smythe.",史密斯先生，我会在这里等您,斯迈思先生，我会在这里等您,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
-DLGE 01F786CFA80A6DAF / 2,不统一,平民,"I’ll be waiting for you, Mr. Smythe.",史密斯先生，我会等候您的,斯迈思先生，我会等候您的,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
-DLGE 01F786CFA80A6DAF / 3,不统一,平民,"Whenever you’re ready to go to reception, I’ll be here waiting for you, Mr. Smythe.",史密斯先生，只要您准备好去前台，我就在这儿等您,斯迈思先生，只要您准备好去前台，我就在这儿等您,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
-DLGE 01F786CFA80A6DAF / 4,不统一,平民,"Reception is over this way, Mr. Smythe.",史密斯先生，前台往这边走,斯迈思先生，前台往这边走,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
+但恐怕我帮不了您，斯迈思先生",化名 St. John Smythe 统一为“辛金·斯迈思”
+DLGE 01EA1CE1718AF2C0 / 0,不统一,员工,"Mr Smythe. We do hope you're enjoying your stay with us, sir.",史密斯先生希望您住得愉快,斯迈思先生希望您住得愉快,化名 St. John Smythe 统一为“辛金·斯迈思”
+DLGE 01F786CFA80A6DAF / 0,不统一,平民,"Reception is this way, Mr. Smythe.",史密斯先生，前台在这边,斯迈思先生，前台在这边,化名 St. John Smythe 统一为“辛金·斯迈思”
+DLGE 01F786CFA80A6DAF / 1,不统一,平民,"I’ll wait here for you, Mr. Smythe.",史密斯先生，我会在这里等您,斯迈思先生，我会在这里等您,化名 St. John Smythe 统一为“辛金·斯迈思”
+DLGE 01F786CFA80A6DAF / 2,不统一,平民,"I’ll be waiting for you, Mr. Smythe.",史密斯先生，我会等候您的,斯迈思先生，我会等候您的,化名 St. John Smythe 统一为“辛金·斯迈思”
+DLGE 01F786CFA80A6DAF / 3,不统一,平民,"Whenever you’re ready to go to reception, I’ll be here waiting for you, Mr. Smythe.",史密斯先生，只要您准备好去前台，我就在这儿等您,斯迈思先生，只要您准备好去前台，我就在这儿等您,化名 St. John Smythe 统一为“辛金·斯迈思”
+DLGE 01F786CFA80A6DAF / 4,不统一,平民,"Reception is over this way, Mr. Smythe.",史密斯先生，前台往这边走,斯迈思先生，前台往这边走,化名 St. John Smythe 统一为“辛金·斯迈思”
 DLGE 01F894F802946AB5 / 0,不统一,韦伯员工{0},"Oh, Fiona... Have you met Bertie, our safety inspector?
 The man just ordered round desks for everyone
 because he doesn't trust sharp corners.
@@ -1586,8 +1586,8 @@ and blow up the facility to cover their tracks.","我昨晚一口气看了第二
 他被那个狂热的头目兼导师之类的人折磨了
 反正，第三集结尾有个反转，原来灭绝主义者组织并非单独行动
 他们是背后有一位雇主，任务是去地球工程公司偷一台机密机器，然后炸掉那地方以掩盖痕迹",extinctionist 统一为“灭绝主义者”，geo-engineering 统一为“地球工程”
-DLGE 01FBD3FC71FD9D6A / 0,不统一,埃利斯,"Damn Smythe, you hit hard harder than leg day.",该死的史密斯，你撞得比练腿日还狠,该死的斯迈思，你撞得比练腿日还狠,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
-DLGE 01FEE94246B5D97F / 0,不统一,员工,Mr. Smythe... Afternoon.,史密斯先生......下午好,斯迈思先生……下午好,化名 St. John Smythe 统一为“辛金·斯迈思”；礼宾念错的 St. John Smith 仍作“圣约翰·史密斯”
+DLGE 01FBD3FC71FD9D6A / 0,不统一,埃利斯,"Damn Smythe, you hit hard harder than leg day.",该死的史密斯，你撞得比练腿日还狠,该死的斯迈思，你撞得比练腿日还狠,化名 St. John Smythe 统一为“辛金·斯迈思”
+DLGE 01FEE94246B5D97F / 0,不统一,员工,Mr. Smythe... Afternoon.,史密斯先生......下午好,斯迈思先生……下午好,化名 St. John Smythe 统一为“辛金·斯迈思”
 LOCR 0102E49C3D7707C6 / 35460926,不统一,,Perform a silent takedown inside a camera's field of view while it is hacked.,趁摄像头被入侵时，在其监控范围内完成一次无声处决。,趁摄像头被入侵时，在其监控范围内完成一次无声击倒。,Takedown 统一为“击倒”，“处决”意为杀死
 LOCR 0102E49C3D7707C6 / 4FC4463E,不统一,,"Take out a guard during ""The workshop"", by performing a silent takedown from an elevated position.",在“工作间”任务中，于制高点无声处决一名守卫。,在“工作间”任务中，于制高点无声击倒一名守卫。,Takedown 统一为“击倒”，“处决”意为杀死
 LOCR 0102E49C3D7707C6 / 6AB2FB50,不统一,,"Complete ""The workshop"" escalation.",完成“工作间”系列升级挑战。,完成“工作间”事态升级。,Escalation 统一为“事态升级”
