@@ -1,14 +1,14 @@
-"""检查 原文 + fixes.json 后的简中，问题逐条打印，最后一行是各规则条数。
+"""检查 原文 + fixes.json 后的简中和繁中，问题逐条打印，最后两行是各规则条数。
 
 用法（项目根目录）:  python -I tools/check.py [> check.txt]
 规则:
   原文已变  登记时的原译（was / was_speaker）与当前原文不同或条目已消失：游戏更新后要重新确认
-  缺失      英文有内容、简中为空（未使用的台词除外）
+  缺失      英文有内容、中文为空（未使用的台词除外）
   占位符    {0}、<br/>、%s 等标记与英文不一致
   乱码      替换符、控制字符
   未翻译    没有中文且与英文相同，或带英文方括号标注
-  异体字    繁体字、日文假名、韩文
-  标点      半角标点或引号、重复标点、括号引号不配对
+  异体字    简中里的繁体字、繁中里的简体字、日文假名、韩文
+  标点      半角标点或引号、另一种语言的引号、汉字间空格、标点连用、括号引号不配对
   长度      与英文长度差异悬殊（可能错位或截断）
 """
 import os, sys, re, collections
@@ -21,28 +21,30 @@ RE_CJK = re.compile(f'[{CJK}]')
 RE_PH = re.compile(r'\{[^{}\s]{0,60}\}|<[^<>]{1,80}>|%[0-9]*[sdif]|\$[A-Za-z_]\w*|\\n')
 RE_KANA = re.compile(r'[぀-ヿㇰ-ㇿ]')
 RE_HANGUL = re.compile(r'[가-힯ᄀ-ᇿ]')
-RE_HALF_PUNCT = re.compile(f'(?<=[{CJK}])[,?!:;]|[,?!:;](?=[{CJK}])')
-RE_DUP = re.compile(r'([，、。；：])\1+')
+RE_HALF_PUNCT = re.compile(f'(?<=[{CJK}])[,.?!:;]|[,?!:;](?=[{CJK}])')
+RE_CJK_SPACE = re.compile(f'(?<=[{CJK}])[ \u3000]+(?=[{CJK}])')
+QUOTES = {'cn': '「」『』', 'tc': '“”'}  # 简中用“”‘’，繁中用「」『』
+RE_ADJ = re.compile('[，。、；：！？…][，。、；：]|[，、；：][。！？]')  # “？！”“……”不算
 RE_EN_TAG = re.compile(r"\[[A-Za-z][A-Za-z ,'\-]*\]")
 RE_BAD = re.compile(r'[�\x00-\x08\x0b\x0c\x0e-\x1f]')
-# 常见繁体字（与简体字形不同、简中里不应出现的）
-TRAD = set('這個們說過來時對會還與為從後發國問現點應進動種開關當經長門頭電話聽讓認識體機標務氣樣東車邊軍隊員聯網營處將準確實際義讀書買賣錢錯誤殺號碼記錄設計劃請謝裡麼嗎麗愛學習結選擇慣歡幫歲歷響變顯戰鬥護衛擊傷險槍彈藥導艦飛場廳樓層鑰鎖證據報權級較隱廣頻訊資檔環節顏')
+# 常见的、两种字形不同的字：简中里不应出现繁体，繁中里不应出现简体
+VARIANT = {'cn': ('繁体', set('這個們說過來時對會還與為從後發國問現點應進動種開關當經長門頭電話聽讓認識體機標務氣樣東車邊軍隊員聯網營處將準確實際義讀書買賣錢錯誤殺號碼記錄設計劃請謝裡麼嗎麗愛學習結選擇慣歡幫歲歷響變顯戰鬥護衛擊傷險槍彈藥導艦飛場廳樓層鑰鎖證據報權級較隱廣頻訊資檔環節顏')),
+           'tc': ('简体', set('这个们说过来时对会还与为从发国问现点应进动种开关当经长门头电话听让认识机标务气样东车边军队员联网营处将确实际义读书买卖钱错误杀号码记录设计请谢吗丽爱学习结选择惯欢帮岁历响变显战护卫击伤险枪弹药导舰飞场厅楼层钥锁证报权级较隐广频讯资档环节颜'))}
 
 PAIRS = [('（', '）'), ('(', ')'), ('《', '》'), ('“', '”'), ('「', '」'), ('【', '】'), ('[', ']')]
 
 
-def effective(fixes=None):
+def effective(lang='cn', fixes=None):
     """产出 (类别, 资源, 序号, 条目, 修改记录或 None)；条目已套用修改和批量规则。"""
-    if fixes is None:
-        fixes = fix.load()
+    sec = fix.section(fixes or fix.load(), lang)
     for kind in ('ui', 'dialogue'):
-        fx = fixes.get(kind, {})
-        for rid, items in fix.original(kind).items():
+        fx = sec.get(kind, {})
+        for rid, items in fix.original(kind, lang).items():
             for k, v in items.items():
                 f = fx.get(rid, {}).get(k)
-                e = dict(v, cn=fix.normalize(f['cn'] if f and 'cn' in f else v['cn']))
-                if f and 'speaker' in f:
-                    e['speaker'] = f['speaker']
+                e = dict(v, cn=fix.normalize(f['cn'] if f and 'cn' in f else v['cn'], lang))
+                if 'speaker' in v:
+                    e['speaker'] = fix.normalize(f['speaker'] if f and 'speaker' in f else v['speaker'], lang)
                 yield kind, rid, k, e, f
 
 
@@ -56,7 +58,7 @@ def norm_ph(t):
     return t.replace('/NoGesture', '').replace('<br/>', '<br>').replace('<br />', '<br>')
 
 
-def problems(e):
+def problems(e, lang='cn'):
     """返回条目 e 的 [(规则, 说明), ...]。"""
     en, cn = e['en'], e['cn']
     out = []
@@ -76,9 +78,10 @@ def problems(e):
     tags = RE_EN_TAG.findall(cn)
     if tags:
         out.append(('未翻译', '英文标注 ' + ' '.join(tags)))
-    t = sorted(set(cn) & TRAD)
+    name, chars = VARIANT[lang]
+    t = sorted(set(cn) & chars)
     if t:
-        out.append(('异体字', '繁体 ' + ''.join(t)))
+        out.append(('异体字', f'{name} ' + ''.join(t)))
     if RE_KANA.search(cn):
         out.append(('异体字', '假名 ' + ''.join(sorted(set(RE_KANA.findall(cn))))))
     if RE_HANGUL.search(cn):
@@ -89,8 +92,13 @@ def problems(e):
         p.append('半角 ' + ''.join(sorted(set(RE_HALF_PUNCT.findall(cn)))))
     if '"' in body and RE_CJK.search(cn):
         p.append('半角引号')
-    if RE_DUP.search(cn):
-        p.append('重复 ' + ''.join(m.group() for m in RE_DUP.finditer(cn)))
+    q = sorted(set(body) & set(QUOTES[lang]))
+    if q:
+        p.append('引号 ' + ''.join(q))
+    if RE_CJK_SPACE.search(cn):
+        p.append('汉字间空格')
+    if RE_ADJ.search(cn):
+        p.append('连用 ' + ' '.join(m.group() for m in RE_ADJ.finditer(cn)))
     for l, r in PAIRS:
         if body.count(l) != body.count(r):
             p.append(f'不配对 {l}{r}')
@@ -112,27 +120,31 @@ ORDER = ['原文已变', '缺失', '占位符', '乱码', '未翻译', '异体�
 def main():
     if not sys.stdout.isatty():  # 重定向到文件时用 UTF-8，避免 GBK 编不了的字符
         sys.stdout.reconfigure(encoding='utf-8')
-    found = collections.defaultdict(list)
-    total = 0
     fixes = fix.load()
-    for kind, rid, k, e, f in effective(fixes):
-        total += 1
-        if stale(fix.original(kind)[rid][k], f):
-            found['原文已变'].append((kind, rid, k, e, f"登记时原译为 {f.get('was', f.get('was_speaker'))!r}"))
-        if f and f.get('ok'):  # 人工确认无需修改
-            continue
-        for rule, info in problems(e):
-            found[rule].append((kind, rid, k, e, info))
-    for kind, items in fixes.items():  # 游戏更新后资源或元素没了，这些修改不会再生效
-        for rid, ks in items.items():
-            for k, f in ks.items():
-                if k not in fix.original(kind).get(rid, {}):
-                    found['原文已变'].append((kind, rid, k, {'en': '', 'cn': f.get('cn', '')}, '原文里已没有这一条'))
-    for r in ORDER:
-        for kind, rid, k, e, info in found[r]:
-            sp = f" [{e.get('speaker')}]" if e.get('speaker') else ''
-            print(f"[{r}] {kind} {rid} {k}{sp} {info}\n  EN: {e['en']!r}\n  CN: {e['cn']!r}")
-    print(f'检查 {total} 条：' + '，'.join(f'{r} {len(found[r])}' for r in ORDER))
+    summary = []
+    for lang, name in fix.LANGS.items():
+        found = collections.defaultdict(list)
+        total = 0
+        sec = fix.section(fixes, lang)
+        for kind, rid, k, e, f in effective(lang, fixes):
+            total += 1
+            if stale(fix.original(kind, lang)[rid][k], f):
+                found['原文已变'].append((kind, rid, k, e, f"登记时原译为 {f.get('was', f.get('was_speaker'))!r}"))
+            if f and f.get('ok'):  # 人工确认无需修改
+                continue
+            for rule, info in problems(e, lang):
+                found[rule].append((kind, rid, k, e, info))
+        for kind in ('ui', 'dialogue'):  # 游戏更新后资源或元素没了，这些修改不会再生效
+            for rid, ks in sec.get(kind, {}).items():
+                for k, f in ks.items():
+                    if k not in fix.original(kind).get(rid, {}):
+                        found['原文已变'].append((kind, rid, k, {'en': '', 'cn': f.get('cn', '')}, '原文里已没有这一条'))
+        for r in ORDER:
+            for kind, rid, k, e, info in found[r]:
+                sp = f" [{e.get('speaker')}]" if e.get('speaker') else ''
+                print(f"[{name}·{r}] {kind} {rid} {k}{sp} {info}\n  EN: {e['en']!r}\n  {lang.upper()}: {e['cn']!r}")
+        summary.append(f'{name}中 {total} 条：' + '，'.join(f'{r} {len(found[r])}' for r in ORDER))
+    print('\n'.join(summary))
 
 
 if __name__ == '__main__':

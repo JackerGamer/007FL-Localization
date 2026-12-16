@@ -6,7 +6,7 @@
 
 `tools\patch.py install` 不动原版 `chunk0.rpkg` / `chunk1.rpkg`：
 
-1. 从原包读出被修改的 LOCR / DLGE，套用 `fixes.json` 和批量规则，按资源原来所在的 chunk 写成 `chunk0patch1.rpkg`、`chunk1patch1.rpkg`，保留资源 hash 和引用表，并回读校验。
+1. 从原包读出被修改的 LOCR / DLGE，套用 `fixes.json` 和批量规则（同一资源的简中、繁中槽位一起写），按资源原来所在的 chunk 写成 `chunk0patch1.rpkg`、`chunk1patch1.rpkg`，保留资源 hash 和引用表，并回读校验。
 2. 复制到 `Runtime\`，把 `packagedefinition.txt` 中 `super`、`base` 分区的 `patchlevel` 从 0 改为 1。
 
 `uninstall` 删除补丁、把 `patchlevel` 改回 0，结果与原版逐字节相同。Steam 验证文件完整性或游戏更新会还原 `packagedefinition.txt`，补丁随之失效，重新 `install` 即可。
@@ -15,8 +15,8 @@
 
 1. 先 `patch.py uninstall`，再更新游戏。
 2. `export.py` 重新导出。报错多半是密钥变了：
-   - 在 exe 中搜索 XTEA 解密的初始 sum `0xC6EF3720`（字节 `20 37 EF C6`）定位解密函数（BuildID 27297822 在文件偏移 `0x81b90`）。`0x9E3779B9` 多数属于哈希函数，不要找它。
-   - 调用前的 `lea r8, [rip+X]` 指向 16 字节密钥（BuildID 27297822：文本密钥在 `0x2c45150`，`0x81a4d` 处的调用指向配置密钥），填进 `glacier.py` 的 `TEXT_KEY` / `CONFIG_KEY`。
+   - 在 exe 中搜索 XTEA 解密的初始 sum `0xC6EF3720`（字节 `20 37 EF C6`）定位解密函数（BuildID 27382578 在文件偏移 `0x81cb0`）。`0x9E3779B9` 多数属于哈希函数，不要找它。
+   - 调用前的 `lea r8, [rip+X]` 指向 16 字节密钥（BuildID 27382578：文本密钥在 `0x2c45bc0`，`0x81b6d` 处的调用指向配置密钥），填进 `glacier.py` 的 `TEXT_KEY` / `CONFIG_KEY`。
 3. 跑 `check.py`：“原文已变”列出官方改过或删掉的条目，逐条确认（已改好就删掉那条修改，否则按新原文重新登记），再 `patch.py install`。
 4. 更新 README 的版本和条数、本文的密钥偏移、`patch.py` 的 `RELEASE`，重新 `report.py` 和 `patch.py package`，发新 Release。如果补丁和 `packagedefinition` 都与上一版逐字节相同，只改版本说明即可。
 
@@ -39,7 +39,7 @@ XTEA，32 轮，delta `0x9E3779B9`，8 字节分块，明文 UTF-8 末尾补 `\0
 - 文本密钥（LOCR / DLGE / RTLV）：`61 33 ac 68 a0 4a 2b 56 1f 77 f2 b9 e7 3c eb 28`。
 - 配置密钥（`packagedefinition.txt` / `thumbs.dat`）：`f0 2c 48 71 9f 4b dc 5f 9d 56 ce 86 1e fc 09 05`。文件结构为固定头 `B7E2EA00545B6B8711BD6FE84D6AD4BF` + 明文 CRC32 + 密文。
 
-语言槽位 16 个：0 英文变体、1 en、2 fr、3 it、4 de、5 es、6 ru、7 mx、8 br、9 pl、**10 简中**、11 jp、12 繁中、13 ko、14 tr、15 uk。
+语言槽位 16 个：0 英文变体、1 en、2 fr、3 it、4 de、5 es、6 ru、7 mx、8 br、9 pl、**10 简中**、11 jp、**12 繁中**、13 ko、14 tr、15 uk。
 
 ### LOCR（界面文本）
 
@@ -64,7 +64,7 @@ XTEA，32 轮，delta `0x9E3779B9`，8 字节分块，明文 UTF-8 末尾补 `\0
   说话人ID      说话人名        颜色          ?    类别              ?      时间轴    正文
 ```
 
-- **分段字幕**：一句台词按时间分几段显示，英文约 11%、简中约 6% 的字幕如此，多为 2～4 段。各语言分段不同，导出时各段用换行连接（`dlge.split_segments` / `join_segments`）。也有只带元数据、没有正文的字幕。
+- **分段字幕**：一句台词按时间分几段显示，英文约 11%、简中约 6% 的字幕如此，多为 2～4 段。各语言分段不同，导出时各段用换行连接（`dlge.split_segments` / `join_segments`）。也有只带元数据、没有正文的字幕，补上的正文不分段。
 - 说话人名里可能嵌有 `{0}`（如 `{安保{0}}`），修改时要保留。
 - 视频字幕也在 DLGE 里（类别 `DX_Cinematic_*`）；RTLV 只是音频语言映射，GFXV 是不带字幕轨的 CRI USM 视频。
 - 全部 42,170 个 DLGE 及其分段都能逐字节往返。

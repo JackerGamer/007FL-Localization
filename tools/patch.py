@@ -4,14 +4,14 @@
   python -I tools/patch.py build       生成 build/chunk{0,1}patch1.rpkg 并回读校验
   python -I tools/patch.py install     build + 复制到游戏 Runtime + patchlevel 设为 1
   python -I tools/patch.py uninstall   删除补丁，patchlevel 改回 0（与原版逐字节相同）
-  python -I tools/patch.py package     build + 打包给玩家的 build/007FL-zh-Hans-Fix-<RELEASE>.zip
+  python -I tools/patch.py package     build + 打包给玩家的 build/007FL-zh-Fix-<RELEASE>.zip
 """
 import os, sys, re, shutil, struct, collections
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 sys.dont_write_bytecode = True  # 不在 tools/ 下生成 __pycache__
 import glacier, locr, dlge, fix, check
-from glacier import LANG_CN
+from glacier import LANG_CN, LANG_TC
 
 ROOT = os.path.normpath(os.path.join(HERE, '..'))
 BUILD = os.path.join(ROOT, 'build')
@@ -19,41 +19,38 @@ RUNTIME = os.path.join(glacier.GAME, 'Runtime')
 PKGDEF = os.path.join(RUNTIME, 'packagedefinition.txt')
 PARTITION = {0: 'super', 1: 'base'}  # chunk 编号 → packagedefinition 中的分区名
 PATCH_LEVEL = 1
+SLOT = {'cn': LANG_CN, 'tc': LANG_TC}  # 简中、繁中在资源里的语言槽位；同一资源两种语言一起写
 
 
 def load_changes():
-    """{资源哈希: (类型, {序号: {cn?, speaker?}})}：fixes.json 的更正加上批量规则，只收与原文不同的条目。"""
+    """{资源哈希: (类型, {(语言, 序号): {cn?, speaker?}})}：fixes.json 的更正加上批量规则，只收与原文不同的条目。"""
     typ = {'ui': 'LOCR', 'dialogue': 'DLGE'}
-    orig = {kind: fix.original(kind) for kind in typ}
     out = {}
-    for kind, rid, k, e, f in check.effective():
-        ch = {}
-        if e['cn'] != orig[kind][rid][k]['cn']:
-            ch['cn'] = e['cn']
-        if f and 'speaker' in f:
-            ch['speaker'] = f['speaker']
-        if ch:
-            out.setdefault(int(rid, 16), (typ[kind], {}))[1][k] = ch
+    for lang in fix.LANGS:
+        for kind, rid, k, e, f in check.effective(lang):
+            o = fix.original(kind, lang)[rid][k]
+            ch = {x: e[x] for x in ('cn', 'speaker') if x in e and e[x] != o.get(x, '')}
+            if ch:
+                out.setdefault(int(rid, 16), (typ[kind], {}))[1][lang, k] = ch
     return out
 
 
 def apply_locr(data, ch):
     ver, langs = locr.parse(data)
-    ents = langs[LANG_CN]
-    idx = {f'{h:08X}': i for i, (h, _) in enumerate(ents)}
-    for k, v in ch.items():
-        i = idx[k]
+    for (lang, k), v in ch.items():
+        ents = langs[SLOT[lang]]
+        i = next(i for i, (h, _) in enumerate(ents) if h == int(k, 16))
         ents[i] = (ents[i][0], v['cn'])
     out = locr.build(ver, langs)
-    got = dict(locr.parse(out)[1][LANG_CN])
-    assert all(got[int(k, 16)] == v['cn'] for k, v in ch.items())
+    back = locr.parse(out)[1]
+    assert all(dict(back[SLOT[lang]])[int(k, 16)] == v['cn'] for (lang, k), v in ch.items())
     return out
 
 
 def apply_dlge(data, ch):
     d = dlge.parse(data)
-    for k, v in ch.items():
-        L = d['elements'][int(k)]['langs'][LANG_CN]
+    for (lang, k), v in ch.items():
+        L = d['elements'][int(k)]['langs'][SLOT[lang]]
         meta, segs = dlge.split_segments(L['text'])
         if 'speaker' in v:
             if not meta:
@@ -67,8 +64,8 @@ def apply_dlge(data, ch):
         L['text'] = dlge.join_segments(meta, segs)
     out = dlge.build(d)
     d2 = dlge.parse(out)
-    for k, v in ch.items():
-        meta, segs = dlge.split_segments(d2['elements'][int(k)]['langs'][LANG_CN]['text'])
+    for (lang, k), v in ch.items():
+        meta, segs = dlge.split_segments(d2['elements'][int(k)]['langs'][SLOT[lang]]['text'])
         body, sp = dlge.subtitle(segs), dlge.meta_field(meta, '{', '}')
         assert body == v.get('cn', body) and sp == v.get('speaker', sp)
     return out
@@ -166,8 +163,8 @@ def uninstall():
     print('已把 packagedefinition 的 patchlevel 改回 0')
 
 
-RELEASE = 'v1.7'  # 发布版本号，发新 Release 前改
-PACKAGE = f'007FL-zh-Hans-Fix-{RELEASE}.zip'  # 发布给玩家的压缩包，放在 build/；安装说明写在 Release 页面
+RELEASE = 'v1.8'  # 发布版本号，发新 Release 前改
+PACKAGE = f'007FL-zh-Fix-{RELEASE}.zip'  # 发布给玩家的压缩包，放在 build/；安装说明写在 Release 页面
 
 
 def package():
