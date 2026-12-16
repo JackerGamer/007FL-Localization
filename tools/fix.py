@@ -1,19 +1,8 @@
-"""登记译文修改到 text/fixes.json。
+"""登记译文修改到 text/fixes.json（字段说明见 README）。省略号和问叹号不逐条登记，由 BULK 统一套用。
 
-fixes.json 结构: { "ui" | "dialogue": { 资源: { 序号: {
-    "cn": 新译文,               （改正时；按时间轴分段的字幕各段用换行分隔，段数不变）
-    "speaker": 新说话人名,       （仅 dialogue，可选）
-    "type": 类别,               （改译文时必填，取值见 TYPES）
-    "ok": true,                （人工确认原译无误，检查时跳过）
-    "was": 原译文,              （自动记录，便于复核）
-    "note": 说明 } } } }
-
-省略号和问叹号不逐条登记，由 BULK 规则统一套用到全部文本（见 normalize）。
-
-命令行用法（项目根目录）:
+用法（项目根目录）:
   python -I tools/fix.py ui <资源> <序号> --cn "新译文" --type 错译 --note "原因"
   python -I tools/fix.py dialogue <资源> <序号> --ok --note "原因"
-也可以 import 后调用 add() 批量登记。
 """
 import os, re, json, argparse
 
@@ -25,19 +14,14 @@ _orig = {}
 TYPES = ['标签或按键', '错译', '漏译', '人称性别', '不统一', '音效标注', '错别字', '说话人名', '标点']
 
 # 批量规则（GB/T 15834-2011）：(名称, 模式, 替换)
-BULK = [('省略号', re.compile(r'\.{3,}|。{2,}|…+'), '……'),   # ...... / ... / 。。。 / 单个或多于两个的 … → ……
-        ('问叹号', re.compile('！？'), '？！')]                  # 问叹号连用时问号在前
+BULK = [('省略号', re.compile(r'\.{3,}|。{2,}|…+'), '……'),
+        ('问叹号', re.compile('！？'), '？！')]
 
 
 def normalize(text):
     for _, pat, rep in BULK:
         text = pat.sub(rep, text)
     return text
-
-
-def effective_cn(o, f):
-    """原文条目 o 套用修改记录 f（可为 None）和批量规则后的简中。"""
-    return normalize(f['cn'] if f and 'cn' in f else o['cn'])
 
 
 def original(kind):

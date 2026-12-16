@@ -1,13 +1,10 @@
-"""把 text/fixes.json 里的修改（及省略号、问叹号批量规则）打包成 patch rpkg，并安装到游戏 / 从游戏卸载。
+"""把修改打包成 patch rpkg，安装到游戏或卸载。原版 rpkg 不动；packagedefinition.txt 只改 patchlevel。
 
 用法（项目根目录）:
-  python -I tools/patch.py build       生成 build/chunk0patch1.rpkg、build/chunk1patch1.rpkg 并回读校验
-  python -I tools/patch.py install     build + 复制到游戏 Runtime + 提高 packagedefinition 的 patchlevel
-  python -I tools/patch.py uninstall   删除补丁文件，把 patchlevel 改回 0
-  python -I tools/patch.py package     build + 打包给玩家的 build/007FL-zh-Hans-Fix-<RELEASE>.zip（解压后复制即可安装）
-
-原版 chunk0.rpkg / chunk1.rpkg 不会被修改。packagedefinition.txt 只改 patchlevel（原版都是 0），卸载时改回 0，
-与原版逐字节相同。
+  python -I tools/patch.py build       生成 build/chunk{0,1}patch1.rpkg 并回读校验
+  python -I tools/patch.py install     build + 复制到游戏 Runtime + patchlevel 设为 1
+  python -I tools/patch.py uninstall   删除补丁，patchlevel 改回 0（与原版逐字节相同）
+  python -I tools/patch.py package     build + 打包给玩家的 build/007FL-zh-Hans-Fix-<RELEASE>.zip
 """
 import os, sys, re, shutil, struct, collections
 HERE = os.path.dirname(os.path.abspath(__file__))

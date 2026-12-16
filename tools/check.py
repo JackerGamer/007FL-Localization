@@ -1,17 +1,15 @@
-"""译文自动检查：对 原文 + text/fixes.json 后的简中做规则检查，问题逐条打印，最后一行是各规则条数。
+"""检查 原文 + fixes.json 后的简中，问题逐条打印，最后一行是各规则条数。
 
-用法（项目根目录）:  python -I tools/check.py
-     python -I tools/check.py > check.txt   （问题多时存到文件再看）
-规则（按严重程度）:
-  原文已变  fixes.json 记下的原译（was / was_speaker）与当前导出的原文不同，或原文里已没有这一条：游戏更新后要逐条重新确认
-  缺失      英文有内容、简中为空（只有英文有字幕的未使用台词除外）
-  占位符    {0}、<br/>、%s 等标记与英文不一致（会导致游戏显示异常）
+用法（项目根目录）:  python -I tools/check.py [> check.txt]
+规则:
+  原文已变  登记时的原译（was / was_speaker）与当前原文不同或条目已消失：游戏更新后要重新确认
+  缺失      英文有内容、简中为空（未使用的台词除外）
+  占位符    {0}、<br/>、%s 等标记与英文不一致
   乱码      替换符、控制字符
-  未翻译    简中里没有中文字符但英文是句子
+  未翻译    没有中文且与英文相同，或带英文方括号标注
   异体字    繁体字、日文假名、韩文
-  标点      中文里夹半角 , ? ! : ; 或半角引号、重复标点、括号引号不配对
+  标点      半角标点或引号、重复标点、括号引号不配对
   长度      与英文长度差异悬殊（可能错位或截断）
-省略号和问叹号由 fix.BULK 统一处理，不在检查之列。
 """
 import os, sys, re, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -34,8 +32,7 @@ PAIRS = [('（', '）'), ('(', ')'), ('《', '》'), ('“', '”'), ('「', '�
 
 
 def effective(fixes=None):
-    """产出 (类别, 资源, 序号, 条目, 修改记录或 None)。条目含 en/cn 及已应用的修改和批量规则。
-    fixes 为 None 时从 text/fixes.json 读取；批量登记时请传入内存中的记录，避免读到旧文件。"""
+    """产出 (类别, 资源, 序号, 条目, 修改记录或 None)；条目已套用修改和批量规则。"""
     if fixes is None:
         fixes = fix.load()
     for kind in ('ui', 'dialogue'):
@@ -43,7 +40,7 @@ def effective(fixes=None):
         for rid, items in fix.original(kind).items():
             for k, v in items.items():
                 f = fx.get(rid, {}).get(k)
-                e = dict(v, cn=fix.effective_cn(v, f))
+                e = dict(v, cn=fix.normalize(f['cn'] if f and 'cn' in f else v['cn']))
                 if f and 'speaker' in f:
                     e['speaker'] = f['speaker']
                 yield kind, rid, k, e, f
