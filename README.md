@@ -2,10 +2,13 @@
 
 本项目旨在提升《007 First Light》（IO Interactive，Glacier 2 引擎）简体中文及繁体中文译本的质量。
 
-- **安装补丁**：到 [Releases](https://github.com/JackerGamer/007FL-Localization/releases/latest) 下载压缩包，按页面上的说明安装。
-- **查看更正**：[Errata.csv](Errata.csv)。
+当前对应游戏版本 1.4.1（Steam BuildID 27382578，2026-12-16）。
 
-当前对应游戏 1.4.1（Steam BuildID 27382578，2026-12-16）。
+## 安装补丁
+
+请前往 [Releases](https://github.com/JackerGamer/007FL-Localization/releases/latest) 下载压缩包，按页面上的说明操作。
+
+欢迎通过 Issue 或 Pull Request 报告和修正问题。
 
 ## 勘误表
 
@@ -38,7 +41,7 @@
 - 各语言字幕的分段位置常常不同，判断有无遗漏要看全部段落。
 - 繁中主要改了与简中相同的错误、检查规则发现的问题和不统一的译名，暂未逐句审查。
 
-2026 年 11 月已把本文件链接发给官方。
+2026 年 11 月已把本文件链接发给官方客服。
 
 ## 工具
 
