@@ -6,7 +6,7 @@
 
 ## 安装补丁
 
-请前往 [Releases](https://github.com/JackerGamer/007FL-Localization/releases/latest) 下载压缩包，按页面上的说明操作。
+请前往 [Releases](https://github.com/JackerGamer/007FL-Localization/releases) 下载压缩包，按页面上的说明操作。
 
 欢迎通过 Issue 或 Pull Request 报告和修正问题。
 
