@@ -47,6 +47,10 @@ DLGE 010DEAB6E2681555 / 0,简,意思错误,邦德,IDs are in the bag.,身份证�
 DLGE 010ECAC45B3AED08 / 0,简,意思错误,海盗{0},"Hey, you wouldn't happen to have spare engine block kicking around?
 Something that won't blow up if we breathe on it would be nice.",嘿，你们这儿有没有多余的发动机组？最好是那种不会一碰就炸的,嘿，你们这儿有没有多余的发动机缸体？最好是那种不会一碰就炸的,engine block 是发动机缸体，不是“发动机组”
 DLGE 010FBF8BA3DA6CC2 / 0,简,意思错误,军情六处员工{0},Good. But put that on slow burn for now and await the results from the diplomacy.,好，我们在斯洛伐克的常驻人员用得上吗？,好。不过这事先缓一缓，等外交那边的结果吧,译文与原文无关
+DLGE 010FC601E9F31BA0 / 0,简,意思错误,韦伯员工{0},"Clocked one myself back in 22.
+I tell you, it was strange to see that screen go dark when THEIA's plug got pulled.","我自己在22年也轮到过一次。
+跟你说，当THEIA被拔掉电源，那块屏幕一下子黑下去，那种感觉真挺奇怪的","22年我自己也查到过一件。
+跟你说，当THEIA被拔掉电源，那块屏幕一下子黑下去，那种感觉真挺奇怪的",clocked one 是“发现、查到一件”，不是“轮到过一次”
 DLGE 01113020711155AC / 0,简,意思错误,加里,That drone nearly gave our new recruit a free haircut. Keep your test flights tighter.,那架无人机差点给新兵免费理发，试飞范围控制得更严格些,那架无人机差点给我们的新学员免费理发，试飞范围控制得更严格些,recruit 指 00 计划学员，不是军队新兵
 DLGE 011271BCB7F2A68E / 0,简,意思错误,雇佣兵,No shit. Have a look around.,别瞎说。四下看看吧,不会吧？四下看看吧,No shit 在这里是吃惊，对方随后就让你去看，不是“别瞎说”
 DLGE 0112DD639CBC8903 / 0,简,意思错误,钱班霓,"Any-who, Ramon's villa's...
@@ -97,12 +101,11 @@ Did you see anything suspicious?","他可能混在末班缆车里，运气好的
 DLGE 0119C15ADA3F0C94 / 0,简,意思错误,安保,No shit. Have a look around.,别瞎说，四下看看吧,不会吧？四下看看吧,No shit 在这里是吃惊，对方随后就让你去看，不是“别瞎说”
 DLGE 011A64F21F301B58 / 0,简,意思错误,平民,We don't have time for this.,我们走吧，先生，你知道理由,我们没时间耗在这上面,原译与英文对不上，应是按旧版台词译的
 DLGE 011A64F21F301B58 / 1,简,意思错误,平民,"Like, mate? What are you doing?",你还真不死心，是吧,我说老兄，你干什么呢？,原译与英文对不上，应是按旧版台词译的
-DLGE 011A9138039800C9 / 10,简,意思错误,雇佣兵,Is anyone home?,有人在吗？,你脑子还在吗？,Is anyone home 是讽刺对方发呆，不是问有没有人
 DLGE 011AE605800900F6 / 2,简,意思错误,格林威,Serious? Serious? Serious? Serious? Serious? No wait... Serious?,当然？,认真的？认真的？认真的？认真的？认真的？不对，等等……认真的？,Serious? 是“认真的？”，不是“当然”
 DLGE 011B23ED6682CE63 / 0,简,意思错误,军情六处员工{0},Have you met your husband?,你见过你老公吗？,你又不是不了解你老公,Have you met your husband? 是反问“你还不了解他吗”，不是问见没见过
 DLGE 011B3F48EE62AC4D / 0,简,意思错误,平民,No -- is it dangerous?,不。很危险吗？,没见过。很危险吗？,No 在这里回答的是“见没见过”
 DLGE 011BD9B549AE1B87 / 0,简,意思错误,门罗,You shouldn't even be here!,你傲慢又自私,你根本就不该在这儿！,译文与原文无关
-DLGE 011C34C78F8EF27F / 0,简,意思错误,伊索拉,"Eggs and omelets, James. I'll meet you up top.",分头行动，詹姆斯，顶上会合,有得必有失，詹姆斯。我们顶上会合,Eggs and omelets 是“有得必有失”的习语，不是“分头行动”
+DLGE 011C34C78F8EF27F / 0,简,意思错误,伊索拉,"Eggs and omelets, James. I'll meet you up top.",分头行动，詹姆斯，顶上会合,成大事必有牺牲，詹姆斯。我们顶上会合,Eggs and omelets 意为成事必有代价，不是“分头行动”；与邦德那句统一
 DLGE 011C6CC36CEB11A7 / 5,简,意思错误,邦德,"What, was that it?",刚才那是什么？,什么，就这样？,"What, was that it? 是嫌太简单（1.4.0 新增）"
 DLGE 011DEC168B8E9E63 / 0,简,意思错误,邦德,Better get that mission briefing from Moneypenny.,建议你去找钱班霓拿任务简报,我最好去找钱班霓拿任务简报,邦德在自言自语，不是建议别人
 DLGE 011ED19AF678B86A / 8,简,意思错误,邦德,Sorry. All the time I've got.,抱歉。我有那么多时间,抱歉，我就只有这么点时间,意思是“我只能给这么多时间”，原译意思相反
@@ -148,7 +151,7 @@ living like a King, smoking cigarettes and knocking back the bourbon.",在二楼
 DLGE 013061EA524F3EA0 / 0,简,意思错误,韦伯安保{0},You got some sort of a problem?,请你配合工作,你有什么意见吗？,原译“请你配合工作”与原文不符
 DLGE 01308B27D281E645 / 0,简,意思错误,安保,Hell no. Is it dangerous?,不是吧，危险吗？,当然没见过。危险吗？,Hell no 在这里回答的是“见没见过”
 DLGE 013136123F6A239C / 0,简,意思错误,韦伯员工,"Look, hey, if you can't cut the mustard,
-don't get on a helicopter in the middle of the Southern Ocean, am I right?",听着，要是受不了噪音，就别在暴风雪天坐直升机，我说得对不对？,听着，要是受不了噪音，就别跑到南大洋中间去坐直升机，我说得对不对？,Southern Ocean 是南大洋，不是“暴风雪天”
+don't get on a helicopter in the middle of the Southern Ocean, am I right?",听着，要是受不了噪音，就别在暴风雪天坐直升机，我说得对不对？,听着，要是没那个本事，就别跑到南大洋中间去坐直升机，我说得对不对？,cut the mustard 是“够格”；Southern Ocean 是南大洋
 DLGE 01320A042883DF8A / 1,简,意思错误,邦德,"Right, Q's waiting.",去吧，Q在等你,对，Q还在等着呢,邦德在自言自语，不是催别人去
 DLGE 0132269CA5191F4D / 0,简,意思错误,Q,Good choice! Just the right side of ostentatious.,选得好！既低调又不失格调,选得好！够气派，又不至于太张扬,原译“低调”与原意相反
 DLGE 013281CC7308704C / 0,简,意思错误,平民,No requests mate. Go back.,没有请求，朋友，回去,不接受点歌，朋友，回去吧,requests 是点歌
@@ -178,7 +181,7 @@ DLGE 0139B4DB12682C5D / 0,简,意思错误,雇佣兵{0},"You should have seen th
 I'm not kidding. It has to be worth a small fortune.
 Aadan's got some minerals waving around like that in his place, I'll tell you that, mate.","你真该看看那块石头有多大，跟我拳头似的，不骗你，肯定值点小钱。
 听我说，老兄，阿丹那家伙店里就放着这种矿石来显摆","你真该看看那块石头有多大，跟我拳头似的，不骗你，肯定值不少钱。
-听我说，老兄，阿丹那家伙店里就放着这种矿石来显摆",a small fortune 是一大笔钱
+跟你说吧老兄，阿丹胆子可真大，在这种地方拿着那玩意到处显摆",a small fortune 是一大笔钱；minerals 是拿 stones（胆量）开玩笑
 DLGE 0139CAE503A84568 / 0,简,意思错误,安保,"Alright, you come with me.",动一下，就有你苦头吃,好了，跟我走,原译是同组另一句台词，顺序错开了
 DLGE 0139CAE503A84568 / 1,简,意思错误,安保,"Smart answer. Follow me, sunshine.",别想逃跑,算你识相。跟我来吧，小子,原译是同组另一句台词，顺序错开了
 DLGE 0139CAE503A84568 / 5,简,意思错误,安保,"Alright, you come with me.",动一下，就有你苦头吃,好了，跟我走,原译是同组另一句台词，顺序错开了
@@ -215,7 +218,6 @@ now you're just trying to get a rise out of me.
 Have it your way.","哈，詹姆斯，你是想故意惹我生气吗？
 你试试看","哈，詹姆斯，你是想故意惹我生气吗？
 那就随你吧",have it your way 是“随你便”
-DLGE 013DAE3CF0B19261 / 0,简,意思错误,平民,Excuse me!?,借过！？,喂？！,“Excuse me!?”表示不满，不是“借过”
 DLGE 013E77BC9DA0AEEE / 0,简,意思错误,钱班霓,Whoa. That's... beautiful.,"哇哦
 挺......帅啊","哇哦
 真是……太美了",beautiful 在此是“美”，不是“帅”
@@ -233,7 +235,7 @@ Ramon's spent millions compensating the families' medical care and expenses over
 拉蒙在过去二十年里花了数百万补偿那些家庭的医疗费用和开销",making a difference 是以为自己在做好事
 DLGE 014332A89A7FDE00 / 0,简,意思错误,邦德,Oi! I need to find Saunders. There's a chance the suspect is dressed as security. That bastard could be hiding right under your noses.,哦！我得找桑德斯，嫌疑人可能打扮成了安保人员，那个混蛋可能就藏在你们眼皮底下,喂！我得找桑德斯，嫌疑人可能打扮成了安保人员，那个混蛋可能就藏在你们眼皮底下,Oi 是招呼人的“喂”
 DLGE 01439DE225FD1A55 / 0,简,意思错误,辛格,"Give her hell, okay?
-We need her to call her handler.",给她点颜色瞧瞧，明白吗？我们得逼她联系指挥官,给她点颜色瞧瞧，明白吗？我们得逼她联系上线,handler 指派克的上线，不是指挥官
+We need her to call her handler.",给她点颜色瞧瞧，明白吗？我们得逼她联系指挥官,给她点颜色瞧瞧，明白吗？我们得逼她联系上线,handler 指线人的上线，不是指挥官
 DLGE 014456EA97EFEF10 / 0,简,意思错误,海盗{0},"Doesn't matter. No taxes. No Aleph.
 He broke the rules, and he paid for it.",无关紧要，坏了规矩就得付出代价，偷税就是对抗阿列夫,这不重要。不交税，就别想在阿列夫立足，他坏了规矩，就得付出代价,原译“偷税就是对抗阿列夫”意思不对
 DLGE 01450F0B1B3250CC / 0,简,意思错误,邦德,I would've handled it my way.,你本可以用我的方式处理,我本可以用自己的方式解决,邦德说的是自己，不是“你”
@@ -288,8 +290,8 @@ and if that's not a reason to celebrate then I don't know what is.","我认识�
 如果这都不值得庆祝，那我真不知道还有什么值得了",Knightfall 是行动代号，“骑陨”生造难懂
 DLGE 01501EE760F7DF2A / 0,简,意思错误,邦德,If life gives you lemons.,一种见招拆招的概念,生活给你柠檬，你就做柠檬水嘛,原文是谚语 If life gives you lemons（顺势而为），不是“见招拆招的概念”
 DLGE 0150D81E466EBE90 / 0,简,意思错误,军情六处员工,"Nine hours engaged, 30 to handover. I need an extension. Let me check. I'll get back to you.",已经开始9小时，30小时后交接。我需要延期。我先确认一下，稍后回复你,已经工作9小时，还有30分钟交接。我需要延期。我先确认一下，稍后回复你,30 to handover 是 30 分钟后交接，不是 30 小时
-DLGE 0150D81EF01DE8A8 / 0,简,意思错误,安保,Is anyone home?,有人在吗？,你脑子还在吗？,Is anyone home 是讽刺对方发呆，不是问有没有人
 DLGE 0150D8BEEEE2C3F8 / 1,简,意思错误,安保,Stop! You're in a secure zone!,站住！这里是安全区域！,站住！这里是警戒区域！,secure zone 是戒严的禁区，“安全区域”意思反了
+DLGE 0151F39AE5465295 / 0,简,意思错误,门罗,Backseat driver...,不要一直命令我......,坐后座还指挥开车……,门罗嘀咕后座的克蕾西达给开车的邦德指路，原译像门罗自己被命令
 DLGE 01522E68148D468B / 0,简,意思错误,邦德,Got an idea. Hunker down.,"我想到个主意
 解决了一个混蛋","我想到个主意
 蹲低别动",Hunker down 是叫对方蹲下隐蔽
@@ -411,7 +413,6 @@ DLGE 0175098341355150 / 0,简,意思错误,平民,"You remember this place, righ
 DLGE 0175098341355150 / 1,简,意思错误,平民,"Right. See you. For good, right?",最后一次了，好吗？,行，再见。这回是永别了吧？,字幕与英文对不上（这组台词错位）
 DLGE 0175098341355150 / 2,简,意思错误,平民,Look. This is an exit.,别让我再在这儿抓到你,听着，这儿是出口,字幕与英文对不上（这组台词错位）
 DLGE 0175098341355150 / 3,简,意思错误,平民,Oh look... the exit.,我不想再跟你废话了,哟，你看……出口在这儿,字幕与英文对不上（这组台词错位）
-DLGE 0175F3C0C4242C8B / 17,简,意思错误,雇佣兵,Is anyone home?,有人在吗？,你脑子还在吗？,Is anyone home 是讽刺对方发呆，不是问有没有人
 DLGE 0176DF0DF5DF084F / 0,简,意思错误,平民,"Damn kids. That's the third time this month.
 Go on, have a look. Better safe than sorry.",行，快点，你不该待在这里,该死的小鬼，这个月都第三次了。去看看吧，小心为上,原译与英文对不上，应是按旧版台词译的
 DLGE 0176F39B44A9D3D7 / 0,简,意思错误,韦伯安保,"Christ!
@@ -490,8 +491,9 @@ If you're flirting with her, you're not watching your post, which means you're p
 这意味着你在拿我老板尼古拉斯·韦伯爵士的安保冒险",singles mixer 是单身联谊会
 DLGE 01A067DA302DD07F / 0,简,意思错误,安保,Hell no. Is it dangerous?,不是吧，危险吗？,当然没见过。危险吗？,Hell no 在这里回答的是“见没见过”
 DLGE 01A08B99B901064F / 0,简,意思错误,邦德,"Came down a bit hard, there.",下来时不太自然,刚才落地有点重,原译“下来时不太自然”意思不对
-DLGE 01A095A38CA32D68 / 1,简,意思错误,安保,"One more time, let's go!",最后一次，我们走！,我再说一次，走！,One more time 是“再说一遍”，不是“最后一次”
 DLGE 01A1BB458D20A96D / 3,简,意思错误,雇佣兵,"Hang on mate! This area is closed, who are you?",等等，哥们！这里是封闭区域，你去哪？,等等，哥们！这里是封闭区域，你是谁？,who are you 是“你是谁”
+DLGE 01A295C90002FD96 / 0,简,意思错误,邦德,"I'm a glorified hood ornament.
+What could I possibly have to pout about?",我只是个摆设的花瓶，有什么好撅嘴的？,说白了我就是个车头立标，有什么好撅嘴的？,hood ornament 是车头立标，邦德扮司机自嘲，原译丢了车的意象
 DLGE 01A42716C9ABC0F7 / 0,简,意思错误,达米安,"Please...
 Now, now you're just trying to get a rise out of me.
 It's very good.
@@ -506,6 +508,22 @@ That thing must be worth a fortune.","不会，他们肯定不会难以置信，
 那东西一定值一大笔钱",多出“难以置信”，原文没有
 DLGE 01A4802FCF96F1BF / 2,简,意思错误,园丁,"Yes, yes. Do you know that convention that just took place?
 The one with all the banners talking about saving the planet and carbon footprints.",是啊是啊，你知道刚结束的那个峰会吗？就是那群学者在会议中心讨论拯救地球和碳足迹的，很多人根本不爱惜这里，我到处都发现烟头，还有那对情侣，唉，只能说事后我不得不冲洗灌木丛，真恶心,是啊是啊，你知道刚结束的那个峰会吗？就是挂满横幅、讨论拯救地球和碳足迹的那个,原译把下一句的内容也重复放进了这一句
+DLGE 01A63395A70801D2 / 0,简,意思错误,钱班霓,"That's the thing. It doesn't.
+Which is probably why he managed to stay invisible for more than a decade.
+However, with the new intel, things are starting to line up.
+And considering the amount put up to facilitate 009's escape,
+we have reason to believe that he is part of Bawma's inner circle.
+Aleph is most likely where he's been hiding all along.","问题就在这里——这些和他毫无关联，或许这正是他能消失十余年不露破绽的原因
+但根据最新情报，部分线索已经对得上了。考虑到有人极力援助009逃亡，
+我们有理由相信：他是巴瓦马的亲信，而阿列夫很可能就是他多年的藏身之所","问题就在这里——这些和他毫无关联，或许这正是他能消失十余年不露破绽的原因
+但根据最新情报，部分线索已经对得上了。考虑到有人为帮009脱逃投入了大笔资金，
+我们有理由相信：他是巴瓦马的亲信，而阿列夫很可能就是他多年的藏身之所",the amount put up 指投入的资金，原译漏了钱的意思
+DLGE 01A74367E9D6664E / 3,简,意思错误,员工,"Ivanka, look at me.
+From left to right: fish fork, dinner fork, salad fork.
+Bread plate above with the butter knife facing eleven o'clock.
+It's not rocket science.","伊万卡，看着我。
+从左到右：鱼叉、餐叉、沙拉叉，面包盘在上方，黄油刀朝11点钟方向，没那么难的","伊万卡，看着我。
+从左到右：鱼餐叉、餐叉、沙拉叉，面包盘在上方，黄油刀朝11点钟方向，没那么难的",fish fork 是吃鱼用的餐叉，鱼叉是捕鱼工具
 DLGE 01A780D0222EDA29 / 0,简,意思错误,平民,No shit. Have a look around.,别瞎说，四下看看吧,不会吧？四下看看吧,No shit 在这里是吃惊，对方随后就让你去看，不是“别瞎说”
 DLGE 01A781F67B9B77E9 / 2,简,意思错误,安保,Can we keep some distance?,我们能跟上节奏吗？,能保持一点距离吗？,keep some distance 是保持距离，不是“跟上节奏”
 DLGE 01A8F5CC340EE338 / 0,简,意思错误,军情六处员工{0},Ah... so it wasn't a terrorist strike. It was a heist. The plot thickens.,"啊......所以是恐怖袭击,是场抢劫案。剧情变复杂了",啊……所以不是恐怖袭击，是场抢劫案。剧情变复杂了,wasn't 漏了否定，意思相反；半角逗号改为全角
@@ -607,7 +625,6 @@ DLGE 01CB1EE064F60E13 / 0,简,意思错误,雇佣兵,No shit. Have a look around
 DLGE 01CB208C44F4D0FE / 0,简,意思错误,海盗{0},"All for what? A thousand dollars, some phones and a few laptops?
 Not good.",就为这点钱？几千美金，几部手机和笔记本？真不值,就为这点钱？一千美金，几部手机和笔记本？真不值,A thousand 是一千，不是“几千”
 DLGE 01CC8412E90756D7 / 3,简,意思错误,安保,Did I tell you I'm going to do that when we get back home?,我说过等回国后要去纹身吗？,我说过等回国后要去处理那个纹身吗？,他是要遮掉旧纹身，不是去纹身，下一句也这样说
-DLGE 01CCFD01EFCCB9A2 / 2,简,意思错误,安保,Is anyone home?,有人在吗？,你脑子还在吗？,Is anyone home 是讽刺对方发呆，不是问有没有人
 DLGE 01CD3419B3690ECB / 0,简,意思错误,米利亚姆,"Right. We need to issue a statement that unequivocally exonerates Bright of any wrongful conduct.
 Check in with the crisis management team. Our long-term strategy depends on it. Next item.","我们需要发布声明彻底澄清布莱特的不当行为
 联系危机管理团队，长期战略依赖于此，下一项","我们需要发布声明明确澄清布莱特没有任何不当行为
@@ -770,14 +787,11 @@ Q追踪器则是一种智能窃听胶囊，内含高黏性凝胶，可通过吞�
 Q追踪器则是一种智能追踪胶囊，内含凝胶，可通过吞服或经皮肤吸收的方式进入目标体内。",Q-Trak 追踪位置和生命体征，不能窃听；原文没有“高黏性”
 LOCR 0102E49C3D7707C6 / 719835A2,简,意思错误,,Watch this,瞧瞧这个,看我的表,挑战名：条件是只带Q博士腕表，Watch 双关“看”和“腕表”
 LOCR 0102E49C3D7707C6 / 74CD176D,简,意思错误,,"Complete ""The garden party"" operation without discharging a firearm.",在不伤害任何人的情况下完成“花园派对”行动。,在不开枪的情况下完成“花园派对”行动。,without discharging a firearm 是不开枪，不是不伤人
-LOCR 0102E49C3D7707C6 / AA0CB2D9,简,意思错误,,Unarmed,徒手搏斗,赤手空拳,挑战名：条件是不开枪，不是“徒手搏斗”
-LOCR 01031B2E6CC6A7E3 / 1FBCF19D,简,意思错误,,Hit a heavily staggered enemy near the rail to slam,在滑轨附近对严重踉跄的敌人进行猛击,在缆绳附近对严重踉跄的敌人进行猛击,擂台的 rail / railing 是围绳，不是“滑轨”；与同组“缆绳”统一
+LOCR 01031B2E6CC6A7E3 / 1FBCF19D,简,意思错误,,Hit a heavily staggered enemy near the rail to slam,在滑轨附近对严重踉跄的敌人进行猛击,在栏杆附近对严重踉跄的敌人进行猛击,rail 是栏杆，不是“滑轨”；与其他关卡统一
 LOCR 01031B2E6CC6A7E3 / A0E12495,简,意思错误,,Rush over an edge,冲向边缘,擒抱冲锋推下边缘,挑战名：指用擒抱冲锋把敌人推下边缘，不是自己冲向边缘
-LOCR 01031B2E6CC6A7E3 / A1CA25B1,简,意思错误,,Throw your opponent over the railing ({ES_Grab/NoGesture}),将对战对手扔过缆绳（{ES_Grab/NoGesture}）,将对战对手扔过栏杆（{ES_Grab/NoGesture}）,railing 是栏杆
-LOCR 01031B2E6CC6A7E3 / E8E22A99,简,意思错误,,Throw an enemy near the railing to slam,将敌人扔到滑轨附近进行猛击,将敌人扔到缆绳附近进行猛击,擂台的 rail / railing 是围绳，不是“滑轨”；与同组“缆绳”统一
-LOCR 0107B7F6E0D15EAB / 349BFC10,简,意思错误,,Fast learner,快速学习者,一点就通,挑战名：直译生硬
+LOCR 01031B2E6CC6A7E3 / E8E22A99,简,意思错误,,Throw an enemy near the railing to slam,将敌人扔到滑轨附近进行猛击,将敌人扔到栏杆附近进行猛击,railing 是栏杆，不是“滑轨”；与其他关卡统一
+LOCR 0107B7F6E0D15EAB / 4EACFC0A,简,意思错误,,Mind the Gap,小心脚下,小心空隙,挑战名：原译与 Watch your step 重名；Mind the gap 意为“小心空隙”
 LOCR 0107B7F6E0D15EAB / 5FCA68A4,简,意思错误,,Every bullet counts,弹无虚发,一匣清场,挑战名：条件是不换弹消灭所有敌人；原译与 Make them count 重名
-LOCR 0107B7F6E0D15EAB / A3D8D8C8,简,意思错误,,Slow learner,慢速学习者,慢工细活,挑战名：条件是只在专注时射击；直译生硬
 LOCR 0107B7F6E0D15EAB / E7D92E22,简,意思错误,,Four your eyes only,双倍高效,仅限四人,挑战名：条件是最多消灭 4 人，化用《最高机密》英文片名 For Your Eyes Only
 LOCR 0109D24F2A447405 / 7ED0FA0A,简,意思错误,,Manually override server 3200,手动解除3200号服务器,手动覆写3200号服务器,同上
 LOCR 0109D24F2A447405 / 875FD545,简,意思错误,,Override and activate server 1100.,解除并激活1100号服务器,覆写并启动1100号服务器,override 是强行接管，“解除并激活”自相矛盾
@@ -787,14 +801,10 @@ LOCR 0109D24F2A447405 / AE24929A,简,意思错误,,"According to the floor plan,
 LOCR 0109D24F2A447405 / B3EB7BFB,简,意思错误,,Override and activate server 2600.,解除并激活2600号服务器,覆写并启动2600号服务器,同上
 LOCR 0109D24F2A447405 / CCFEC038,简,意思错误,,Manually override server 2600,手动解除2600号服务器,手动覆写2600号服务器,同上
 LOCR 0109D24F2A447405 / DAA14748,简,意思错误,,Manually override server 1100,手动解除1100号服务器,手动覆写1100号服务器,override 是强行接管，不是解除
-LOCR 010A962C5D1FE762 / 0BC1451C,简,意思错误,,"Complete ""A quiet night"", ""Just passing through"" and ""Workplace agreement"".",完成“寂静之夜”、“只是借过”和“工作场所协议”。,完成“平静之夜”、“只是路过”和“相安无事”。,引用的挑战名随标题更正
-LOCR 010A962C5D1FE762 / 1995ACF2,简,意思错误,,Just passing through,只是借过,只是路过,挑战名：“借过”不贴切，意思是“路过”
 LOCR 010A962C5D1FE762 / 2B223C06,简,意思错误,,Get to the CCTV room without getting spotted.,在不被发现的情况下穿过监控室。,在不被发现的情况下抵达监控室。,Get to 是“抵达”，不是“穿过”
-LOCR 010A962C5D1FE762 / 40A7E9BF,简,意思错误,,Workplace agreement,工作场所协议,相安无事,挑战名：直译生硬
 LOCR 010A962C5D1FE762 / 50BAC165,简,意思错误,,8 for 8,矢无虚发,八战八捷,挑战名：指八次全部成功（击倒 8 名守卫），与射击无关
 LOCR 010A962C5D1FE762 / 5BB0AB8F,简,意思错误,,Behind the scenes,幕后机密,走后台,挑战名：条件是走后台的门，与“机密”无关
 LOCR 010A962C5D1FE762 / 9C10C1FB,简,意思错误,,Dropping in,意外到访,从天而降,挑战名：条件是从天窗进入，Dropping in 双关“到访”和“落下”
-LOCR 010A962C5D1FE762 / ADF8DB66,简,意思错误,,Gate crasher,不请自来者,闯门而入,挑战名：直译生硬，且与“不请自来”相近
 LOCR 010A962C5D1FE762 / BFE2A746,简,意思错误,,A quiet night,寂静之夜,平静之夜,挑战名：原译与 Silent night 重名
 LOCR 010A962C5D1FE762 / F6CDCAD1,简,意思错误,,Rack n' roll,机架难题,机架摇滚,挑战名：谐音 rock and roll
 LOCR 0116307CABEF4634 / 5620BDA0,简,意思错误,,"James,
@@ -830,17 +840,15 @@ It seems Bond's first field assignment will be confined to the car park.","009�
 LOCR 011B8BA546DF6F29 / 05ED6BD9,简,意思错误,,"Eliminate all hostiles, be aware of reinforcement as this time all of them pack a harder punch. All enemies do more damage.",消灭所有敌人，注意援军，但这次所有敌人的攻击力都更强。所有敌人造成的伤害都更高。,消灭所有敌人，注意援军，因为这次所有敌人的攻击力都更强。所有敌人造成的伤害都更高。,as 是“因为”，不是“但”
 LOCR 011B8BA546DF6F29 / CEB1B87C,简,意思错误,,"You know the drill by now, but for this last mission you will have to eliminate all the enemies without any of them pulling a gun on you. If a firefight breaks out, the mission fails.",你现在应该很熟悉流程了，但在最后一个任务中，你必须在敌人开枪之前消灭所有敌人。如果发生交火，任务失败。,你现在应该很熟悉流程了，但在最后一个任务中，你必须消灭所有敌人，且不能让任何一人对你拔枪。如果发生交火，任务失败。,pulling a gun 是拔枪，不是开枪
 LOCR 011D8A68EE805145 / E686A9A9,简,意思错误,,Final tier and this time you will only have the ammunition you bring with you to the mission. Finishers will still give you extra gadget resources. Are you up for the challenge?,最后一级，这次你将完全没有任何弹药可用。使用终结技仍然会给你额外装置资源。你准备好接受挑战了吗？,最后一级，这次你只能使用自己带进任务的弹药。使用终结技仍然会给你额外装置资源。你准备好接受挑战了吗？,不是完全没有弹药，而是只有自己带的弹药
-LOCR 011E1D540ED7C499 / 363F22E7,简,意思错误,,Pacifist protocols,和平主义者协议,和平协议,挑战名：原译冗长
-LOCR 011E1D540ED7C499 / 4345DE63,简,意思错误,,"Complete ""Pacifist protocols"" and ""Surrender"".",完成“和平主义者协议”和“投降”。,完成“和平协议”和“投降”。,引用的挑战名随标题更正
 LOCR 011E1D540ED7C499 / 524EBDE4,简,意思错误,,"Use Wreckie to destroy 10 androids in one roll during ""Wreaking havoc"" or ""A daring escape"".",在“大肆破坏”和“大胆逃亡”中，使用破坏王一次滚动摧毁10个机器人。,在“大肆破坏”或“大胆逃亡”中，使用破坏王一次滚动摧毁10个仿生人。,or 是“或”，不是“和”；android 与敌人名称“仿生人”统一
 LOCR 011E1D540ED7C499 / 64070D40,简,意思错误,,Knock knock,有人在家吗,有人吗？,挑战名：地点是厕所，不是“家”
 LOCR 011E1D540ED7C499 / 9B4243B9,简,意思错误,,Icecap-tain,冰盖队长,冰山船长,挑战名：ice + captain 的双关，条件是驾快艇借冰山起跳
-LOCR 011E1D540ED7C499 / B8B02504,简,意思错误,,Expert marksman,神射手专家,射击专家,挑战名：“神射手”与“专家”语义重复，且与 Dead eye 的译名相近
 LOCR 011E1D540ED7C499 / DB60103E,简,意思错误,,Perfect strike,完美打击,完美全中,挑战名：条件是一次滚倒 10 个，strike 指保龄球的“全中”
 LOCR 011E1D540ED7C499 / F837E56F,简,意思错误,,Takedown 3 Webb guards from above in the Utility space.,从上方公用区击倒3名韦伯警卫。,在公用区从上方击倒3名韦伯警卫。,from above 修饰“击倒”，不是修饰地点
 LOCR 011E219C785493F4 / 3C6AC1B8,简,意思错误,,"Complete ""Knightfall"".",完成“骑陨”。,完成“骑士陨落”。,Knightfall 是行动代号，“骑陨”生造难懂
 LOCR 011E219C785493F4 / B9D3299D,简,意思错误,,Knightfall,骑陨,骑士陨落,Knightfall 是行动代号，“骑陨”生造难懂
 LOCR 0120ADA8FBD3074E / D2E37A17,简,意思错误,,M has called the recruits to MI6. She’s suspending exams to send them on a mission. Rogue agent 009 is coming in from the cold.,M暂停了新兵的考核，召集他们前往军情六处执行新任务。叛变特工009再次现身，开始行动。,M暂停了学员的考核，召集他们前往军情六处执行新任务。叛变特工009再次现身，开始行动。,recruit 指 00 计划学员，不是军队新兵
+LOCR 0128BE2AA9815E60 / 8807CD50,简,意思错误,,Lower bollards,放低安全护栏,降下安全路桩,bollard 是路桩，不是护栏
 LOCR 0128BE2AA9815E60 / C1C2638D,简,意思错误,,Look for a way to lower the stairs.,想办法前往楼下。,想办法放下楼梯。,lower the stairs 是放下楼梯，不是“前往楼下”
 LOCR 012A22CFB455E37C / 39E30F8B,简,意思错误,,Snap,吸附,分段,VR 的 snap 指分段转向，不是“吸附”
 LOCR 012A22CFB455E37C / 7C294EAB,简,意思错误,,Adjust the speed of the smooth snap rotation.,调节平滑吸附旋转的速度。,调节平滑分段转向的速度。,VR 的 snap 指分段转向，不是“吸附”
@@ -849,15 +857,13 @@ LOCR 012A22CFB455E37C / C5CA233F,简,意思错误,,"Warning: If you see a grid a
 LOCR 012A22CFB455E37C / CB2D562F,简,意思错误,,Smooth snap,平滑吸附,平滑分段,VR 的 snap 指分段转向，不是“吸附”
 LOCR 012B2BCE40B783D2 / 25F9A1D7,简,意思错误,,Get through the laundry without getting spotted.,在不被发现的情况下，进入洗衣房。,在不被发现的情况下，通过洗衣房。,Get through 是“通过”，不是“进入”
 LOCR 012B2BCE40B783D2 / 36FFE993,简,意思错误,,Self check-in,不请自来,自助入场,挑战名：check-in 是“登记入场”，与“不请自来”无关
-LOCR 012B2BCE40B783D2 / 55D7497E,简,意思错误,,"Complete ""Squeaky clean"" and ""Silent Study"".",完成“纤尘不染”和“寂静书房”。,完成“纤尘不染”和“静默自习”。,引用的挑战名随标题更正
 LOCR 012B2BCE40B783D2 / 9967B209,简,意思错误,,Reach top speed during the car chase.,在追车戏中达到最高速度。,在追车过程中达到最高速度。,car chase 指游戏中的追车，不是影视的“追车戏”
 LOCR 012B2BCE40B783D2 / 9E8B9ADB,简,意思错误,,"Complete ""Getting Dirty"" and ""Indiscrete"".",完成“衣衫褴褛“和”粗枝大叶“。,完成“弄脏双手”和“大张旗鼓”。,引用的挑战名随标题更正；引号方向用错
 LOCR 012B2BCE40B783D2 / A367AC40,简,意思错误,,Getting dirty,衣衫褴褛,弄脏双手,挑战名：条件是打倒洗衣工，指亲自动手，与衣着无关
 LOCR 012B2BCE40B783D2 / A86DC6AA,简,意思错误,,Press only,新闻通道,仅限媒体,挑战名：Press only 是“仅限媒体”的告示用语
 LOCR 012B2BCE40B783D2 / B870EE70,简,意思错误,,Indiscreet,粗枝大叶,大张旗鼓,挑战名：Indiscreet 指行事张扬，不是粗心
-LOCR 012B2BCE40B783D2 / F358D71D,简,意思错误,,Silent study,寂静书房,静默自习,挑战名：study 双关“书房”和“自习”；library 已统一为“图书馆”
 LOCR 012BEB206C0B1897 / D1576E47,简,意思错误,,Find a way to get to the security room on the first floor of the east wing.,想办法到东翼一楼的安保控制室,想办法到东翼二楼的安保监控室,英式 first floor 是二楼，同一房间的另一条提示写的是 upper floor；房间名与同组统一
-LOCR 0133F8407AD41C5B / 5DEB62E8,简,意思错误,,Bond impersonates Pike and successfully makes her call her handler. The recruits are informed that extraction will take place outside the club in 2 minutes.,在派克被成功制伏后，邦德只得假冒派克与指挥官会面。会面结束时，新晋特工们已掌握全部所需情报。任务完成之际，新晋特工们收到指令，2分钟后于夜店外进行撤离。,在派克被成功制伏后，邦德只得假冒派克联系其上线。会面结束时，新晋特工们已掌握全部所需情报。任务完成之际，新晋特工们收到指令，2分钟后于夜店外进行撤离。,handler 指派克的上线，不是指挥官
+LOCR 0133F8407AD41C5B / 5DEB62E8,简,意思错误,,Bond impersonates Pike and successfully makes her call her handler. The recruits are informed that extraction will take place outside the club in 2 minutes.,在派克被成功制伏后，邦德只得假冒派克与指挥官会面。会面结束时，新晋特工们已掌握全部所需情报。任务完成之际，新晋特工们收到指令，2分钟后于夜店外进行撤离。,邦德假扮派克，成功让那名线人联系了她的上线。学员们接到通知，2分钟后在夜店外撤离。,原译依据旧版文本；handler 是线人的上线；recruit 统一为“学员”
 LOCR 0135785354E4C414 / 05A55BCE,简,意思错误,,"Complete ""Monroe's way"" and ""Party crasher"".",完成“门罗的方式”和“派对终结者”。,完成“门罗的方式”和“派对闯入者”。,引用的挑战名随标题更正
 LOCR 0135785354E4C414 / 18A06B76,简,意思错误,,Only lie to Greenway when Bond is strapped to the polygraph.,仅当邦德被绑在测谎仪上时才向格林威撒谎。,邦德被绑在测谎仪上接受格林威问话时，每题都选择说谎。,条件是测谎时每题都选说谎，不是“只在测谎时说谎”
 LOCR 0135785354E4C414 / 486DFAC5,简,意思错误,,"Complete ""Something to prove"" and ""White flag"".",完成“有所证明”和“白旗”。,完成“证明自己”和“白旗”。,引用的挑战名随标题更正
@@ -885,6 +891,7 @@ LOCR 014DF8359D8104B3 / AB69B29F,简,意思错误,,Pills,药片与肉制品,药�
 LOCR 014DF8359D8104B3 / C2E128A1,简,意思错误,,A vast selection of pills that deliver an equally vast assortment of highs and lows.,一些药物和肉，包括羊肉、骆驼肉、山羊肉和牛肉。,各式各样的药片，带来的亢奋与低落也同样五花八门。,原译是另一件物品（肉类）的描述
 LOCR 0150E1E74D041BAA / 1FD985EB,简,意思错误,,Move {ES_MoveLeft/ES_MoveRight/NoGesture} back and forth to swing.,前后移动{ES_MoveLeft/ES_MoveRight/NoGesture}进行摆荡。,来回移动{ES_MoveLeft/ES_MoveRight/NoGesture}进行摆荡。,按键是左右方向，back and forth 指来回，不是“前后”
 LOCR 0150E1E74D041BAA / 2689DEA2,简,意思错误,,Activate the gadget with an enemy selected to disorient them. <br>Activate the gadget with no enemies selected to fire a dart at an object and lure enemies.,选中敌人时启动小装置可使其迷惑。<br>未选中敌人时启动小装置向目标发射麻醉针以引诱敌人,选中敌人时启动装置可使其迷惑。<br>未选中敌人时启动装置向目标发射飞镖以引诱敌人,dart 指飞镖手机射出的飞镖，不是“麻醉针”；Gadget 统一为“装置”
+LOCR 0150E1E74D041BAA / 53C472B3,简,意思错误,,Stay out of view of security cameras to avoid detection.,避开监控摄像头标记的区域。一旦触发，援军就会赶往该位置,避开监控摄像头的视野，以免被发现,原译是另一条提示的内容，与英文对不上
 LOCR 0150E1E74D041BAA / 60E0E2EF,简,意思错误,,Stay out of view of security cameras to avoid detection.,避免进入监控摄像头的视野，否则它会呼叫援军,避开监控摄像头的视野，以免被发现。,译文是旧版说明，与现在的原文不符
 LOCR 0150E1E74D041BAA / 7439E381,简,意思错误,,Enemies can call for reinforcements. Interrupt before the timer ends.,留意敌人头顶的这个图标。进度条清空时，他们就会呼叫增援,敌人可能会呼叫增援，请在倒计时结束前打断。,译文是旧版说明，与现在的原文不符
 LOCR 0150E1E74D041BAA / FEF60487,简,意思错误,,"While on a ladder, {ES_Accelerate/NoGesture} to climb/descend faster.",在梯子上，{ES_Accelerate}以更快速度爬行或下降,在梯子上，{ES_Accelerate}以更快速度攀爬或下降,climb 是“攀爬”，不是“爬行”
@@ -898,6 +905,7 @@ LOCR 01679BA07B61C09F / B9FB5247,简,意思错误,,"- Following the botched atte
 - 在随后的交火中，009疑似挣脱控制，反制劫持者，夺取驾驶舱控制权，并继续前往原定会合点。
 - 尽管009将行踪隐匿得极为周密，但他应当清楚THEIA不久便能将他锁定。他有意留下线索，等待约翰·格林威发现。之后，达米安·韦伯的灭口小队以某种方式借助THEIA的情报，追踪至009在阿列夫的住处将其清除，并把现场伪造成内部人员作案的假象。",his own men 指009自己的手下；伪造现场的是灭口小队，009已被清除
 LOCR 0168051CBBE7A893 / A7AA0F85,简,意思错误,,Locate and bug the three targets that fit Caliban's M.O.,锁定并监听符合卡利班作案手法的三名目标。,找到符合卡利班作案手法的三名目标，并为其放置追踪器。,bug 在这里是放置 Q 追踪器，不是监听
+LOCR 0168051CBBE7A893 / F02706AC,简,意思错误,,Pursue Damien,找到达米安,追击达米安,pursue 是“追击”，不是“找到”
 LOCR 016A34D8F646BA50 / 1A4B2A88,简,意思错误,,Museum security,肯辛顿,博物馆安保区,Museum security 是博物馆安保区，不是“肯辛顿”
 LOCR 016C1A911D895FB7 / 323BE477,简,意思错误,,Hue increase,提高色彩,提高色相,Hue 是色相
 LOCR 016C1A911D895FB7 / AB39A55C,简,意思错误,,Hue decrease,降低色彩,降低色相,Hue 是色相
@@ -929,6 +937,7 @@ LOCR 01815574989C4717 / DEB1DD90,简,意思错误,,"<b>Age:</b> 24. <br><b>Natio
 LOCR 0186AC07B4F4058C / 3348B6B0,简,意思错误,,Disarming personality,解除个性,迷人缴械,disarming 双关“迷人”和“缴械”，“解除个性”不通
 LOCR 0186AC07B4F4058C / 75406890,简,意思错误,,Complete your training as a recruit in Malta,在马耳他完成新兵培训,在马耳他完成学员培训,recruit 指 00 计划学员，不是军队新兵
 LOCR 0186AC07B4F4058C / 953FBD04,简,意思错误,,Damp squib,事倍功半,哑炮,挑战名：条件是在手榴弹爆炸前黑入它，Damp squib 意为哑炮
+LOCR 0186AC07B4F4058C / EFFF9EF4,简,意思错误,,I expect you to die,我希望你死,我要你死,挑战名：出自《金手指》台词，expect 在这里不是“希望”
 LOCR 018D94E35C8F5183 / 06695C67,简,意思错误,,"Black satin tuxedo with matching vest, fitted white dress shirt and silk bow-tie.",头等舱,黑色缎面礼服，配同款马甲、修身白色正装衬衫和真丝领结。,误填为服装名“头等舱”，应为服装描述
 LOCR 018D94E35C8F5183 / 273E4F6C,简,意思错误,,A uniform and dress cap belonging to a Royal Navy Commander.,皇家海军指挥官的制服和礼帽。,皇家海军中校的制服和礼帽。,Commander 是海军军衔“中校”
 LOCR 018D94E35C8F5183 / 35B7C700,简,意思错误,,"Fitted black wool ""tactleneck"" with yellow shoulder stripes and charcoal grey slacks.",黑色修身羊毛“抓领”上衣，肩部饰有黄色条纹，搭配炭灰色长裤。,黑色修身羊毛“高领毛衣”，肩部饰有黄色条纹，搭配炭灰色长裤。,tactleneck 是高领，同系列另一件译“高领毛衣”
@@ -937,10 +946,12 @@ LOCR 018D94E35C8F5183 / 70DB9E64,简,意思错误,,Black wool mohair tuxedo with
 LOCR 018D94E35C8F5183 / 97179838,简,意思错误,,A special edition Royal Navy Commander uniform and dress cap with yellow stripes on the hems.,一套皇家海军指挥官特别版制服和礼帽，帽檐饰有黄色条纹。,一套皇家海军中校特别版制服和礼帽，帽檐饰有黄色条纹。,Commander 是海军军衔“中校”
 LOCR 018D94E35C8F5183 / 996FCB63,简,意思错误,,Obsidian Gold Suit,黑曜金西装,黑曜金服装,描述中是战术服配面具，不是西装
 LOCR 018D94E35C8F5183 / B4221EEC,简,意思错误,,Cream wool trenchcoat with a white turtleneck and dark green suit.,奶油色棉质风衣，搭配白色高领毛衣和深绿色西装,奶油色羊毛风衣，搭配白色高领毛衣和深绿色西装,wool 是羊毛
+LOCR 018D94E35C8F5183 / B47E9A4B,简,意思错误,,An ostentatious purple wool mohair tuxedo and matching bow-tie.,一件华丽的紫色提花羊毛丝绸燕尾服和配套的领结。,一套华丽的紫色马海毛羊毛无尾礼服和配套的领结。,tuxedo 是无尾礼服；面料是马海毛羊毛，不是提花羊毛丝绸
 LOCR 018D94E35C8F5183 / BC02375F,简,意思错误,,Airstrip rifle,简易步枪,简易机场步枪,Airstrip 是简易机场（关卡名），不是“简易”
 LOCR 018D94E35C8F5183 / E06D9749,简,意思错误,,A bold off-white wool mohair tuxedo and slim fit poplin evening shirt.,一件大胆的米白色提花羊毛缎燕尾服。,一套大胆的米白色马海毛羊毛无尾礼服，配修身府绸礼服衬衫。,tuxedo 是无尾礼服，不是燕尾服；补上漏译的衬衫
 LOCR 018F5AEF1B6CBBBB / 474B8FB8,简,意思错误,,A framed photo of Sir Nicholas and Foreign Secretary Bright. Taken at the inauguration of THEIA Mk 2.,一张尼古拉斯爵士和外交大臣布莱特在THEIA Mk 2就职典礼上的合影。,一张尼古拉斯爵士和外交大臣布莱特在THEIA Mk 2启用仪式上的合影。,inauguration 指 THEIA Mk 2 的启用仪式，不是就职典礼
 LOCR 018F5AEF1B6CBBBB / 4EFDC393,简,意思错误,,Inauguration photo,就职典礼照片,启用仪式照片,inauguration 指 THEIA Mk 2 的启用仪式，不是就职典礼
+LOCR 0192B79AAABA4790 / 17AC445C,简,意思错误,,Tier 3: The Showdown,第三级：考试,第3级：对决,Showdown 是“对决”，不是“考试”；级别标题统一为“第N级：”
 LOCR 0192B79AAABA4790 / 25F5693D,简,意思错误,,Complete all exercises; eliminate all dummies,完成所有练习，消灭所有对战对手,完成所有练习，消灭所有假人,dummies 是“假人”，不是“对战对手”
 LOCR 0192B79AAABA4790 / 5CD8FE90,简,意思错误,,Reinforcements Incoming,增援到达,增援即将到达,Incoming 是“即将到达”，不是“到达”
 LOCR 0192B79AAABA4790 / 60B6209A,简,意思错误,,Shot Disarm,射击打掉对战对手手中的武器,射击缴械,挑战名：原译冗长
@@ -988,6 +999,7 @@ LOCR 01AE4D67D3D72FCE / 38310C68,简,意思错误,,Locked,已上锁,未解锁,Lo
 LOCR 01AE4D67D3D72FCE / 639040CB,简,意思错误,,"If on, Bond will automatically block or sidestep incoming enemy strikes.",如果开启，邦德会自动封锁或侧闪掉敌人的攻击。,如果开启，邦德会自动格挡或侧闪敌人的攻击。,block 在战斗中是格挡
 LOCR 01AE4D67D3D72FCE / 7E6ABAE0,简,意思错误,,New campaign game,新活动,新战役,Campaign 是“战役”，不是“活动”
 LOCR 01AE4D67D3D72FCE / 802228DE,简,意思错误,,Vibration feature enhancing the immersive feel and tactility of interacting with the world.,用于在远程与近战中提供核心玩法反馈与沉浸感的振动效果。,用于增强与世界互动时的触感和沉浸感的振动效果。,原译是另一项设置的说明
+LOCR 01AE4D67D3D72FCE / 8A7F0F81,简,意思错误,,Restore active profile to defaults,将活动配置文件恢复为默认值,将当前配置文件恢复为默认值,active 指当前使用的，不是“活动”
 LOCR 01AE4D67D3D72FCE / 9A9A4535,简,意思错误,,Campaign only,仅限活动,仅限战役,Campaign 是“战役”，不是“活动”
 LOCR 01AE4D67D3D72FCE / B32FB7B9,简,意思错误,,"If on, Bond will automatically block or sidestep incoming enemy strikes.",如果开启，邦德会自动封锁或侧闪掉敌人的攻击。,如果开启，邦德会自动格挡或侧闪敌人的攻击。,block 在战斗中是格挡
 LOCR 01AE4D67D3D72FCE / C4D489C4,简,意思错误,,James Bond's story has just begun. Get the full <i>007 First Light</i> game to continue the origin story of the world’s most famous spy.,詹姆斯·邦德的故事才刚开始，获取完整版<i>《007初露锋芒》</i>以继续邦德的冒险旅程。,詹姆斯·邦德的故事才刚开始，获取完整版<i>《007初露锋芒》</i>，继续书写世界最著名间谍的起源故事。,英文已改为 continue the origin story…，译文未更新
@@ -1000,11 +1012,14 @@ LOCR 01B39390AE998B76 / 0EB8D910,简,意思错误,,Slow healing,缓慢治疗,缓
 LOCR 01B39390AE998B76 / 53D6FEE4,简,意思错误,,Gadget resources will be removed at mission start and will not passively regenerate during this mission. Resources can still be located within the mission.,任务开始时，所有装置资源将被移除，且在任务过程中不会自动恢复。但其他资源仍然可以在任务中找到。,任务开始时，所有装置资源将被移除，且在任务过程中不会自动恢复。但仍可在任务中找到资源。,能找到的就是装置资源，不是“其他资源”
 LOCR 01B4B8D71B46C3B8 / 05034F3B,简,意思错误,,Subtitle background opacity,字幕背景透明度,字幕背景不透明度,opacity 是“不透明度”，与透明度正好相反
 LOCR 01B4B8D71B46C3B8 / 129A3773,简,意思错误,,Intimate,亲密,低音量,Intimate 指低音量收听，“亲密”不通
+LOCR 01B4B8D71B46C3B8 / 37253020,简,意思错误,,Restore active profile to defaults,将活动配置文件恢复为默认值,将当前配置文件恢复为默认值,active 指当前使用的，不是“活动”
 LOCR 01B4B8D71B46C3B8 / 3FF1E15F,简,意思错误,,Adjust the opacity of the background behind the text.,调整文字后方背景的透明度。,调整文字后方背景的不透明度。,opacity 是“不透明度”，与透明度正好相反
 LOCR 01B4B8D71B46C3B8 / 4DB53FDC,简,意思错误,,Adjust the opacity of the background behind the text for items of this type.,调整此类型项目中文字后方背景的透明度。,调整此类型项目中文字后方背景的不透明度。,opacity 是“不透明度”，与透明度正好相反
+LOCR 01B4B8D71B46C3B8 / 57F0C4F7,简,意思错误,,Restore all the settings of the currently active audio profile to their default values.,将当前活动音频配置文件的所有设置恢复为其默认值。,将当前音频配置文件的所有设置恢复为默认值。,active 指当前使用的，不是“活动”
 LOCR 01B4B8D71B46C3B8 / A254BB99,简,意思错误,,"Cinematic: full dynamic range with no additional compression. Recommended for home entertainment systems/surround sound systems.<br/><br/>Normal: dynamic range compression making the loudest sounds quieter. Recommended for full range speakers in quiet environments.<br/><br/>Intimate: a large amount of dynamic range compression, making all sounds perceivable at a lower volume. Recommended for small TV speakers, earbuds, noisy environments or night mode.<br/><br/>Dynamic range is the difference in volume between the loudest and quietest sound.",剧院：全动态范围，未施加额外压缩。推荐用于家庭影音系统/环绕声系统。<br/><br/>标准：动态范围压缩，使最响的声音更安静。推荐在安静环境下搭配全频/全音域扬声器使用。<br/><br/>亲密：施加强动态范围压缩，使在较低音量下也能听清所有声音。推荐用于小型电视扬声器、入耳式耳机、嘈杂环境或夜间模式。<br/><br/>动态范围指最响亮与最安静声音之间的音量差。,剧院：全动态范围，未施加额外压缩。推荐用于家庭影音系统/环绕声系统。<br/><br/>标准：动态范围压缩，使最响的声音更安静。推荐在安静环境下搭配全频/全音域扬声器使用。<br/><br/>低音量：施加强动态范围压缩，使在较低音量下也能听清所有声音。推荐用于小型电视扬声器、入耳式耳机、嘈杂环境或夜间模式。<br/><br/>动态范围指最响亮与最安静声音之间的音量差。,Intimate 指低音量收听，“亲密”不通
 LOCR 01B4B8D71B46C3B8 / C4D58F53,简,意思错误,,Background opacity,背景透明度,背景不透明度,opacity 是“不透明度”，与透明度正好相反
 LOCR 01B83ECB108C9A33 / 1A7C1121,简,意思错误,,Eye to eye,违规者,当面对质,英文已改为 Eye to eye，译文未更新
+LOCR 01B83ECB108C9A33 / 920D218B,简,意思错误,,What are those scanners?,评论扫描仪,那些扫描仪是做什么的？,原译与英文对不上，应是依旧版文本翻译的
 LOCR 01BBBDD12629670D / 450FF5F7,简,意思错误,,Range Rover keys,路虎钥匙,路虎揽胜钥匙,Range Rover 是路虎揽胜
 LOCR 01C0C1B187439F99 / 641DE686,简,意思错误,,The keycard for the workshop's server room.,用于打开工作间门的门禁卡。,工作间服务器机房的门禁卡。,是工作间里服务器机房的门禁卡，不是工作间的门
 LOCR 01C0C1B187439F99 / 6DABAAAD,简,意思错误,,Server room keycard,工作间门禁卡,服务器机房门禁卡,Server room 是服务器机房，不是工作间
@@ -1230,7 +1245,8 @@ LOCR 01179467BC0E9F2F / 755FDDD7,简,内容遗漏,,"In this game you will encoun
 LOCR 011E1D540ED7C499 / B5FF4464,简,内容遗漏,,Complete Gantries and Utility Floor without shooting anyone.,在起重机平台和公用设施层中不向任何人开枪。,在不向任何人开枪的情况下完成门架和公用设施层。,漏译 Complete；Gantries 统一为“门架”
 LOCR 0128BE2AA9815E60 / CE364DAA,简,内容遗漏,,Find a way down to the 15th floor.,想办法前往15楼。,想办法下到15楼。,漏了 down：15 楼在下方
 LOCR 012BEB206C0B1897 / BE4CEC55,简,内容遗漏,,Find a way to enter the Webb Industries gala.,想办法韦伯工业的晚会,想办法进入韦伯工业的晚会,漏了“进入”
-LOCR 012FE9B5D6943262 / A812961C,简,内容遗漏,,Grab rush two enemies over a ledge.,在悬崖边向两名敌人使用擒抱冲锋。,用擒抱冲锋将两名敌人推下悬崖。,漏译 over：是把敌人推下悬崖，不只是在悬崖边
+LOCR 012FE9B5D6943262 / 123F8FD2,简,内容遗漏,,Complete an Operations Mission dressed in the White and Black Tuxedo.,穿着燕尾服，完成一次任务。,穿着黑白无尾礼服，完成一次作战任务。,漏译“黑白”和“作战任务”；tuxedo 是无尾礼服
+LOCR 012FE9B5D6943262 / A812961C,简,内容遗漏,,Grab rush two enemies over a ledge.,在悬崖边向两名敌人使用擒抱冲锋。,用擒抱冲锋将两名敌人从高处推下。,漏译 over：是把敌人从高处推下；ledge 不一定是悬崖
 LOCR 0150E1E74D041BAA / 0DE7C20F,简,内容遗漏,,Activate service pistol E.S.P. by holding {ES_Aim/NoGesture} to aim and {ES_SpecialFirearmAbility} to fire.,按{ES_Aim/NoGesture}瞄准并按{ES_SpecialFirearmAbility/NoGesture}发射，可启动E.S.P制式手枪。,按住{ES_Aim/NoGesture}瞄准并按{ES_SpecialFirearmAbility/NoGesture}发射，可启动E.S.P.制式手枪。,漏译 hold（按住）；E.S.P 补末尾的点
 LOCR 0150E1E74D041BAA / 596D931C,简,内容遗漏,,{ES_GadgetView} to activate Q-Lens. Press {Spectacle_MarkTarget/NoGesture} to have Greenway fire at the target.,{ES_GadgetView}时，按{Spectacle_MarkTarget/NoGesture}让格林威朝你的目标开火。,{ES_GadgetView}激活Q眼镜，按{Spectacle_MarkTarget/NoGesture}让格林威朝你的目标开火。,漏译“激活Q眼镜”，句子不完整
 LOCR 0192B79AAABA4790 / 4AA52C53,简,内容遗漏,,Eliminate the last opponents while using Focus to complete the course,消灭最后几名对战对手以完成课程。,使用专注消灭最后几名对战对手以完成课程。,漏译“使用专注”
@@ -1303,6 +1319,14 @@ DLGE 0120DA2FB8D137BB / 0,简,不统一,员工,"I'm sorry, Mr. Smythe, but the S
 is full at the moment.
 I can have someone fetch you
 as soon as a spot becomes available?",抱歉，史密斯先生，静心空间目前满员了。等有空位的时候，我让人来告知您？,抱歉，斯迈思先生，静心空间目前满员了。等有空位的时候，我让人来告知您？,化名 St. John Smythe 统一为“辛金·斯迈思”
+DLGE 012188DEC87FD6CC / 0,简,不统一,邦德,"I get it. Eggs and omelets.
+THEIA saves more lives than it destroys.
+The real crime would be to shut it down.
+No, wait... almost sounds convincing.","我明白，欲成大事总要有牺牲，
+THEIA拯救的生命远多于它毁灭的，关闭它才是有罪。
+不，等等......这套说辞差点把我说服了","我明白，成大事必有牺牲，
+THEIA拯救的生命远多于它毁灭的，关闭它才是有罪。
+不，等等……这套说辞差点把我说服了",Eggs and omelets 意为成事必有代价；两句统一
 DLGE 0129ACBFA3551B90 / 2,简,不统一,平民,"I think we should take you to your villa, Mr. Smythe.",史密斯先生，我想我们该送您去别墅了,斯迈思先生，我想我们该送您去别墅了,化名 St. John Smythe 统一为“辛金·斯迈思”
 DLGE 0129D92E8C41B120 / 0,简,不统一,客人,"To Smythe! And, just an observation here, those shorts are very kind to you.",敬史密斯！顺便说一句，你穿这条短裤挺好看,敬斯迈思！顺便说一句，你穿这条短裤挺好看,化名 St. John Smythe 统一为“辛金·斯迈思”
 DLGE 013433AFC5B8AE3B / 0,简,不统一,钱班霓,"Well done, recruits. Extraction in two minutes.
@@ -1595,9 +1619,15 @@ LOCR 0102E49C3D7707C6 / 7D22BFE9,简,不统一,,Take out the guards in the recep
 LOCR 0102E49C3D7707C6 / 82063F37,简,不统一,,"Complete ""Extraction Avenues"" on any tier without getting spotted.","完成任意等级的""撤离路线""，且全程不被发现。",完成任意等级的“撤离通道”，且全程不被发现。,Extraction Avenues 统一为“撤离通道”；半角引号改为中文引号
 LOCR 0102E49C3D7707C6 / 8F69D3A0,简,不统一,,Complete any tier of the mission without discharging a firearm.,在不开一枪的情况下完成本任务的任意难度。,在不开一枪的情况下完成本任务的任意等级。,tier 统一为“等级”
 LOCR 0102E49C3D7707C6 / CDB6EFE8,简,不统一,,"Complete all tiers of the ""Extraction Avenues"" escalation.",完成“撤离通道”系列升级挑战。,完成“撤离通道”事态升级。,Escalation 统一为“事态升级”
+LOCR 0102E49C3D7707C6 / E5B6650C,简,不统一,,The garden party mastery,花园派对大师,花园派对精通,挑战名：mastery 统一为“精通”
 LOCR 0102E49C3D7707C6 / E955A3A4,简,不统一,,Never spotted,从未暴露,神不知鬼不觉,挑战名：与另一条 Never spotted 的译名统一
-LOCR 01031B2E6CC6A7E3 / 1984A842,简,不统一,,Grab and rush ({ES_GrabRush}) an enemy over a ledge to knock them out.,抓住并冲刺（{ES_GrabRush/NoGesture}）将敌人推下边缘以将其击倒,抓住并冲刺（{ES_GrabRush/NoGesture}）将敌人推下边缘以将其击晕,knock out 统一为“击晕”
+LOCR 01031B2E6CC6A7E3 / 1984A842,简,不统一,,Grab and rush ({ES_GrabRush}) an enemy over a ledge to knock them out.,抓住并冲刺（{ES_GrabRush/NoGesture}）将敌人推下边缘以将其击倒,用擒抱冲锋（{ES_GrabRush/NoGesture}）将敌人从高处推下以将其击晕,Grab rush 统一为“擒抱冲锋”；knock out 统一为“击晕”
+LOCR 01031B2E6CC6A7E3 / 6FB80D0C,简,不统一,,Grab and rush ({ES_GrabRush}) an enemy into a wall or an object to knock them out.,将敌人抓取并冲刺（{ES_GrabRush/NoGesture}）撞向墙壁或物体以将其击晕。,用擒抱冲锋（{ES_GrabRush/NoGesture}）将敌人撞向墙壁或物体以将其击晕。,Grab rush 统一为“擒抱冲锋”
+LOCR 01031B2E6CC6A7E3 / 9E09A15A,简,不统一,,Grab and rush ({ES_GrabRush}) into the rail,抓取并冲刺（{ES_GrabRush/NoGesture}）撞向缆绳,擒抱冲锋（{ES_GrabRush/NoGesture}）撞向栏杆,Grab rush 统一为“擒抱冲锋”；rail 统一为“栏杆”
+LOCR 01031B2E6CC6A7E3 / A1CA25B1,简,不统一,,Throw your opponent over the railing ({ES_Grab/NoGesture}),将对战对手扔过缆绳（{ES_Grab/NoGesture}）,将对战对手扔过栏杆（{ES_Grab/NoGesture}）,rail / railing 统一为“栏杆”
 LOCR 01031B2E6CC6A7E3 / AA2788CB,简,不统一,,"Use your dart phone on a concrete bag to create a smoke screen, then perform a silent takedown or finisher while hidden inside.",对水泥袋使用飞镖电话制造烟雾屏障，然后在烟雾中执行无声处决或终结技。,对水泥袋使用飞镖手机制造烟雾屏障，然后在烟雾中执行无声击倒或终结技。,Takedown 统一为“击倒”，“处决”意为杀死；Dart phone 统一为“飞镖手机”
+LOCR 01031B2E6CC6A7E3 / CEDAFC78,简,不统一,,Rush to knockout,抓取并冲刺以击晕敌人,擒抱冲锋击晕敌人,Grab rush 统一为“擒抱冲锋”
+LOCR 010A962C5D1FE762 / 0BC1451C,简,不统一,,"Complete ""A quiet night"", ""Just passing through"" and ""Workplace agreement"".",完成“寂静之夜”、“只是借过”和“工作场所协议”。,完成“平静之夜”、“只是借过”和“工作场所协议”。,引用的挑战名随标题更正
 LOCR 010A962C5D1FE762 / FD7BDF1B,简,不统一,,Exit the workshop through the server room rack undetected.,在不被发现的情况下，通过服务器机房机架以离开车间。,在不被发现的情况下，通过服务器机房机架离开工作间。,workshop 统一为“工作间”
 LOCR 010D69121F8D00D0 / 0CDD4547,简,不统一,,Untouchable,无法触碰,无懈可击,挑战名：与引用它的条目所用的“无懈可击”统一
 LOCR 0115DBB2CAEC167F / 3687F191,简,不统一,,"Q-06: Ballistic table fan test #3 - Pending
@@ -1683,14 +1713,18 @@ Gadget Testing: Smoke pod certification test - In progress
 
 <br>射击场：暂停使用",Dart phone 统一为“飞镖手机”；Gadget Testing 统一为“装置测试”
 LOCR 012BEB206C0B1897 / B513FB3D,简,不统一,,Take down the intruder.,处决入侵者,击倒入侵者,Takedown 统一为“击倒”，“处决”意为杀死
-LOCR 012FE9B5D6943262 / 123F8FD2,简,不统一,,Complete an Operations Mission dressed in the White and Black Tuxedo.,穿着燕尾服，完成一次任务。,穿着无尾礼服，完成一次任务。,tuxedo 是无尾礼服，统一译名
 LOCR 012FE9B5D6943262 / 149AF495,简,不统一,,The tux,燕尾服,无尾礼服,tuxedo 是无尾礼服，统一译名
 LOCR 012FE9B5D6943262 / 1D5F1FD4,简,不统一,,Do three takedowns from above in a mission.,在一次任务中从高处完成三次击杀。,在一次任务中从高处完成三次击倒。,Takedown 统一为“击倒”，“击杀”意为杀死
 LOCR 012FE9B5D6943262 / 3905B666,简,不统一,,"Complete  ""garden party"".",完成花园任务,完成“花园派对”,任务名 The garden party 统一为“花园派对”
 LOCR 012FE9B5D6943262 / 74CD176D,简,不统一,,"Complete ""garden party"" without hurting anyone.",在不伤害任何人的情况下，完成花园任务。,在不伤害任何人的情况下，完成“花园派对”。,任务名 The garden party 统一为“花园派对”
 LOCR 012FE9B5D6943262 / D8BDB939,简,不统一,,Garden party,花园任务,花园派对,任务名 The garden party 统一为“花园派对”
+LOCR 012FE9B5D6943262 / E0D5D086,简,不统一,,Watch this,腕表在此,看我的表,挑战名：与另一条 Watch this 的译名统一；Watch 双关“看”和“腕表”
 LOCR 0133ECB47979E665 / 68D056CF,简,不统一,,The android should be able to break through the glass wall behind the kinetics platform. But it takes a bit of prompting.,这个机器人应该能够突破动态感应平台后方的玻璃墙，不过需要对其稍加引导。,这个仿生人应该能够突破动态感应平台后方的玻璃墙，不过需要对其稍加引导。,android 与敌人名称“仿生人”统一
 LOCR 0133ECB47979E665 / 6D962ECE,简,不统一,,Take down the guards to access the ID upgrade station.,处决守卫们以到达身份证明升级站。,击倒守卫们以到达身份证明升级站。,Takedown 统一为“击倒”，“处决”意为杀死
+LOCR 0133F8407AD41C5B / 39989460,简,不统一,,"A mission brief states that there's a leak at the Trade Ministry and that there are three possible culprits, all present at the club tonight. The recruits are divided into teams to investigate each suspect. Bond, Nash and Singh are instructed to investigate Joshua Pike.",任务简报显示贸易部存在内鬼，而锁定的三名嫌疑人均现身于当晚夜店。新晋特工们分组对各名嫌疑人展开调查。邦德、纳什与辛格为一组，负责调查约书亚·派克。,任务简报显示贸易部存在内鬼，而锁定的三名嫌疑人均现身于当晚夜店。学员们分组对各名嫌疑人展开调查。邦德、纳什与辛格为一组，负责调查约书亚·派克。,recruit 统一为“学员”
+LOCR 0133F8407AD41C5B / 6D670992,简,不统一,,Bond locates Pike and starts the data extraction from his phone. The recruits learn that Pike is the culprit behind the Trade Ministry leak.,锁定派克位置后，邦德从他的手机提取数据。新晋特工们由此确认派克即为贸易部泄密事件的始作俑者。,锁定派克位置后，邦德从他的手机提取数据。学员们由此确认派克即为贸易部泄密事件的始作俑者。,recruit 统一为“学员”
+LOCR 0133F8407AD41C5B / CAD0435E,简,不统一,,"About to celebrate their success, Singh discovers that Pike is meeting his contact at the club for a handover. The recruits decide to trap Pike upstairs and intercept the meeting to unravel their illegal network.",正当众人准备庆祝时，辛格发现派克将于夜店内与线人接头进行交易。新晋特工们决定将派克困在二楼，同时截停此次会面，以彻底瓦解对方的非法情报网络。,正当众人准备庆祝时，辛格发现派克将于夜店内与线人接头进行交易。学员们决定将派克困在二楼，同时截停此次会面，以彻底瓦解对方的非法情报网络。,recruit 统一为“学员”
+LOCR 0133F8407AD41C5B / F2691236,简,不统一,,"About to exit the club, Bond is jumped by the jealous boyfriend and his cronies. When he joins the other recruits, they all receive texts from M. She wants them in her office first thing in the morning.",邦德在即将抵达撤离点时，遭遇嫉妒的男友及其同伴的袭击。当他与其他新晋特工会合后，所有人的手机同时响起——M命令所有人员于次日早晨到其办公室报到。,邦德在即将抵达撤离点时，遭遇嫉妒的男友及其同伴的袭击。当他与其他学员会合后，所有人的手机同时响起——M命令所有人员于次日早晨到其办公室报到。,recruit 统一为“学员”
 LOCR 0135785354E4C414 / 254622D4,简,不统一,,Take down every enemy in In at the deep end.,在“深水区”中击倒所有敌人。,在“初试水深”中击倒所有敌人。,任务名 In at the deep end 统一为“初试水深”
 LOCR 0135785354E4C414 / 6F62AB0D,简,不统一,,Complete a full stealth run in In at the deep end.,在“深水区”任务中完成一次全程潜行。,在“初试水深”任务中完成一次全程潜行。,任务名 In at the deep end 统一为“初试水深”
 LOCR 0135785354E4C414 / A3D2507A,简,不统一,,Complete In at the deep end without knocking down any soldier.,在不击倒任何士兵的情况下完成“深水区”。,在不击倒任何士兵的情况下完成“初试水深”。,任务名 In at the deep end 统一为“初试水深”
@@ -1762,21 +1796,24 @@ James Bond: Royal Navy air crewman and wild card.","在被弃置近十年后，�
 詹姆斯·邦德：皇家海军机组人员，未知变数。",Bright 统一为“布莱特”
 LOCR 01815574989C4717 / FE52A48A,简,不统一,,"<b>Age:</b> 60.<br><b>Nationality:</b> British.<br><b>Occupation:</b> UK Foreign Secretary.<br><b>Background:</b> Belongs to one of Britain’s wealthiest and most influential families. Bright is a pure-blood politician and former Tory member of the House of Lords. A great proponent of AI defence technology, he spearheaded the implementation of THEIA at the heart of MI6 and the well-nigh privatization of GCHQ by close friend and fellow Eton alumni Sir Nicholas Webb. Secretary Bright’s opposition to the resurrection of the 00 branch has only increased after his only daughter Cressida joined the service against his will and was wounded in Slovakia.<br><b>Assessment:</b> Politically savvy and extremely well-connected. A figure of great poise, authority and determination.",<b>年龄：</b>60。<br><b>国籍：</b>英国。<br><b>职业：</b>英国外交大臣。<br><b>背景：</b>出身于英国最富有、最具影响力的家族之一。布莱特是一位纯粹的政治家，前保守党上议院议员。作为人工智能防御技术的强力支持者，他率先在军情六处中枢推行THEIA系统，并促成了其密友兼伊顿公学校友尼古拉斯·韦伯爵士对政府通信总部近乎彻底的私有化。在其独生女克蕾西达违逆其意愿加入00部门并在斯洛伐克受伤后，布赖特大臣变得愈发反对重启00部门。<br><b>评估：</b>政治嗅觉灵敏，人脉极广。是一位极具风度、权威和决断力的人物。,<b>年龄：</b>60。<br><b>国籍：</b>英国。<br><b>职业：</b>英国外交大臣。<br><b>背景：</b>出身于英国最富有、最具影响力的家族之一。布莱特是一位纯粹的政治家，前保守党上议院议员。作为人工智能防御技术的强力支持者，他率先在军情六处中枢推行THEIA系统，并促成了其密友兼伊顿公学校友尼古拉斯·韦伯爵士对政府通信总部近乎彻底的私有化。在其独生女克蕾西达违逆其意愿加入00部门并在斯洛伐克受伤后，布莱特大臣变得愈发反对重启00部门。<br><b>评估：</b>政治嗅觉灵敏，人脉极广。是一位极具风度、权威和决断力的人物。,Bright 统一为“布莱特”
 LOCR 0186AC07B4F4058C / 0960D306,简,不统一,,Hack a grenade before it explodes,在手榴弹爆炸前将其骇入,在手榴弹爆炸前将其黑入,Hack 统一为“黑入”
+LOCR 0186AC07B4F4058C / 1465E3BE,简,不统一,,Discover all legacy items,发现所有遗物物品,发现所有遗物,legacy items 统一为“遗物”，“遗物物品”重复
+LOCR 0186AC07B4F4058C / 34869AA4,简,不统一,,Tackle an enemy over a ledge,把敌人推下边缘,擒抱敌人，将其从高处推下,ledge 统一为“从高处推下”
 LOCR 0186AC07B4F4058C / CC0DF849,简,不统一,,Firestarter,引火物,纵火者,同名挑战另一处译“纵火者”
 LOCR 018D94E35C8F5183 / 0D6A6280,简,不统一,,A black and gold satin tuxedo jacket with black pants and white dress shirt.,黑金双色缎面燕尾服外套，搭配黑色长裤和白色正装衬衫。,黑金双色缎面无尾礼服外套，搭配黑色长裤和白色正装衬衫。,tuxedo 是无尾礼服，统一译名
 LOCR 018D94E35C8F5183 / 47626AED,简,不统一,,Power increase upgrade - Flash mine,爆破威力升级,闪光雷威力提升升级,漏了“闪光雷”，与同类升级名统一
 LOCR 018D94E35C8F5183 / 58FCB0D2,简,不统一,,Gilded Tuxedo,镀金燕尾服,镀金无尾礼服,tuxedo 是无尾礼服，统一译名
-LOCR 018D94E35C8F5183 / B47E9A4B,简,不统一,,An ostentatious purple wool mohair tuxedo and matching bow-tie.,一件华丽的紫色提花羊毛丝绸燕尾服和配套的领结。,一件华丽的紫色提花羊毛丝绸无尾礼服和配套的领结。,tuxedo 是无尾礼服，统一译名
 LOCR 018F5AEF1B6CBBBB / 1EBB7249,简,不统一,,The safety inspector is vigilant about any type of accident.,安全检查员对任何类型的事故都保持警惕。,安全监察员对任何类型的事故都保持警惕。,Safety Inspector 与说话人名“安全监察员”统一
 LOCR 018F5AEF1B6CBBBB / 70FA26FB,简,不统一,,Android model,机器人模型,仿生人模型,android 与敌人名称“仿生人”统一
 LOCR 018F5AEF1B6CBBBB / 794C6AD0,简,不统一,,The Tabula Rasa general purpose android. Webb Industries' latest technological endeavour.,“白板”通用型机器人，韦伯工业最新的技术成果。,“白板”通用型仿生人，韦伯工业最新的技术成果。,android 与敌人名称“仿生人”统一
 LOCR 0191FD901264FC15 / 10AFEC89,简,不统一,,Takedown,处决,击倒,Takedown 统一为“击倒”，“处决”意为杀死
 LOCR 0191FD901264FC15 / B17F5081,简,不统一,,Takedown,处决,击倒,Takedown 统一为“击倒”，“处决”意为杀死
-LOCR 0192B79AAABA4790 / 17AC445C,简,不统一,,Tier 3: The Showdown,第三级：考试,第3级：考试,级别标题统一为“第N级：”
 LOCR 0192B79AAABA4790 / 5A64E557,简,不统一,,Tier 1: The Training,第一级：教学,第1级：训练,级别标题统一为“第N级：”；The Training 统一为“训练”
 LOCR 0192B79AAABA4790 / 6A2A658C,简,不统一,,For this training exercise you are provided with unlimited agency resource to practice with.,在此训练练习中，为你提供了无限的专注以供练习。,在此训练练习中，你拥有无限的特工能力资源可供练习。,Agency 统一为“特工能力”
 LOCR 0192B79AAABA4790 / 98319D8C,简,不统一,,Gamechanger: Unlimited Agency,游戏规则变化：无限使用专注,游戏规则变化：无限特工能力,Agency 统一为“特工能力”
 LOCR 0192B79AAABA4790 / DCF097F9,简,不统一,,Tier 2: The Test,第二级：测试,第2级：测试,级别标题统一为“第N级：”
+LOCR 01943AA090EC58E6 / 5CE10654,简,不统一,,Tier 2: The assault,突击2,第2级：突击,级别标题统一为“第N级：”
+LOCR 01943AA090EC58E6 / 97BDD5F1,简,不统一,,Tier 3: The assault,突击3,第3级：突击,级别标题统一为“第N级：”
+LOCR 01943AA090EC58E6 / DA7574FA,简,不统一,,Tier 1: The assault,突击1,第1级：突击,级别标题统一为“第N级：”
 LOCR 019ACD7BF6EEE5FD / 11A073BA,简,不统一,,Use the environment to stay hidden and distract/lure guards: <br>- Hack objects with the Q-Lens ({ES_GadgetView/NoGesture} and {ES_ActivateGadget/NoGesture}). <br>- Whistle ({ES_Whistle/NoGesture}) to lure guards to Bond's location. <br>- When hidden {ES_QuickMeleeAttack/NoGesture} to takedown an enemy.,利用环境保持隐蔽、分散或吸引守卫注意力：<br>-{ES_GadgetView/NoGesture}和{ES_ActivateGadget/NoGesture}激活Q眼镜并黑入物体。<br>-吹口哨({ES_Whistle/NoGesture})，将守卫引诱到邦德的位置。<br>-在隐蔽状态下按{ES_QuickMeleeAttack/NoGesture}处决敌人。,利用环境保持隐蔽、分散或吸引守卫注意力：<br>-{ES_GadgetView/NoGesture}和{ES_ActivateGadget/NoGesture}激活Q眼镜并黑入物体。<br>-吹口哨（{ES_Whistle/NoGesture}），将守卫引诱到邦德的位置。<br>-在隐蔽状态下按{ES_QuickMeleeAttack/NoGesture}击倒敌人。,Takedown 统一为“击倒”，“处决”意为杀死；半角括号改为全角
 LOCR 019ACD7BF6EEE5FD / 3978D9B5,简,不统一,,Takedown finisher,处决终结技,击倒终结技,Takedown 统一为“击倒”，“处决”意为杀死
 LOCR 019ACD7BF6EEE5FD / 4E7FE923,简,不统一,,Disarm finisher,缴械处决,缴械终结技,finisher 统一为“终结技”
@@ -1906,6 +1943,7 @@ LOCR 01AE4D67D3D72FCE / F34D879A,简,不统一,,Used to fine tune the vibrations
 LOCR 01AE4D67D3D72FCE / F5882B7C,简,不统一,,Vibration intensity,震动强度,振动强度,Vibration 统一为“振动”
 LOCR 01AE4D67D3D72FCE / F6524DFE,简,不统一,,Vibration intensity fine tuning,震动强度微调,振动强度微调,Vibration 统一为“振动”
 LOCR 01AE4D67D3D72FCE / F74D22A8,简,不统一,,Used to fine tune additional vibrations related to spatial awareness and gameplay feedback.,用于精细调整与空间感知和玩法反馈相关的其他震动效果。,用于精细调整与空间感知和玩法反馈相关的其他振动效果。,Vibration 统一为“振动”
+LOCR 01B0ED6CF3AA349D / 5091E34A,简,不统一,,"Back in London the recruits decide to go clubbing to blow off some steam. Just as they get started, they all receive text messages from MI6; A night out has just turned into a field test.",回到伦敦后，新晋特工们决定去夜店放松一下。然而，他们才刚踏进夜店，所有人的手机便同时收到了来自军情六处的信息。一场狂欢之夜，就此变成了突如其来的实战考核。,回到伦敦后，学员们决定去夜店放松一下。然而，他们才刚踏进夜店，所有人的手机便同时收到了来自军情六处的信息。一场狂欢之夜，就此变成了突如其来的实战考核。,recruit 统一为“学员”
 LOCR 01B39390AE998B76 / 14415C26,简,不统一,,Only silent takedowns allowed.,只能进行无声处决。,只能进行无声击倒。,Takedown 统一为“击倒”，“处决”意为杀死
 LOCR 01B39390AE998B76 / 3F37AC14,简,不统一,,Silent takedowns not allowed.,禁止无声处决。,禁止无声击倒。,Takedown 统一为“击倒”，“处决”意为杀死
 LOCR 01B39390AE998B76 / 50B0D0E6,简,不统一,,No agency resources available.,无情报机构资源可用。,无特工能力资源可用。,Agency 统一为“特工能力”
@@ -1974,6 +2012,7 @@ LOCR 01FADC2562D1FBBD / EC83C517,简,不统一,,Takedowns grant resources and ag
 LOCR 01FADC2562D1FBBD / FEB4304C,简,不统一,,No stealth takedowns. Avoid enemies or fight head on.,无法进行潜行处决。请避开敌人，或正面迎战。,无法进行潜行击倒。请避开敌人，或正面迎战。,Takedown 统一为“击倒”，“处决”意为杀死（1.4.0 新增）
 LOCR 01FADC2562D1FBBD / FF80969A,简,不统一,,Invisible to enemies for a short while after stealth takedown.,潜行处决后，短时间内不会被敌人看见。,潜行击倒后，短时间内不会被敌人看见。,Takedown 统一为“击倒”，“处决”意为杀死（1.4.0 新增）
 LOCR 01FF73FDDFA54DC7 / 8EE4E6D2,简,不统一,,Clubber,泡夜总会的人,夜店常客,与说话人名统一为“夜店常客”
+DLGE 01059E6506E7BC36 / 0,简,音效标注,克蕾西达,[Earpiece chatter],（耳机噪音）,[耳机噪音],音效注释统一用方括号
 DLGE 012EA53F03E19B09 / 0,简,音效标注,平民,That’s it. [sigh] Again.,很好，[sigh]第二次了,很好，[叹气]第二次了,音效标注未翻译
 DLGE 013EFDFE24DF65C4 / 2,简,音效标注,平民,[scoff] What is wrong with people today?,[scoff]今天这些人是怎么回事？,[嗤笑]今天这些人是怎么回事？,音效标注未翻译
 DLGE 01485B90B4CCD4A0 / 2,简,音效标注,平民,Could I just [scoff] squeeze by?,我能[scoff]挤过去吗？,我能[嗤笑]挤过去吗？,音效标注未翻译
@@ -1982,6 +2021,7 @@ DLGE 016931952A800397 / 0,简,音效标注,平民,That’s it. [sigh] Again.,很
 DLGE 01770178C14F4CA3 / 0,简,音效标注,雇佣兵,[scoff] Make it fast.,[scoff]动作快点,[嗤笑]动作快点,音效标注未翻译
 DLGE 017DE74B03FFE6EB / 3,简,音效标注,平民,Hello. [scoff] Did I not just tell you?,你好，[scoff]我不是刚跟你说过吗？,你好，[嗤笑]我不是刚跟你说过吗？,音效标注未翻译
 DLGE 018CBED34FC9D339 / 3,简,音效标注,平民,[sigh] Why are you still here?,[sigh]你怎么还在这儿？,[叹气]你怎么还在这儿？,音效标注未翻译
+DLGE 0193A458B5C81D71 / 0,简,音效标注,员工,And then slowly exhale.,然后缓慢呼气（呼气）,然后缓慢呼气,原文没有“（呼气）”这条注释
 DLGE 019B60F5502F460A / 3,简,音效标注,平民,Hello. [scoff] Did I not just tell you?,你好，[scoff]我不是刚跟你说过吗？,你好，[嗤笑]我不是刚跟你说过吗？,音效标注未翻译
 DLGE 019E840EC7BD4E2C / 3,简,音效标注,雇佣兵,[Scoffs] You again? Leave or I'll break your legs!,[scoff]又是你？离开，否则我打断你的腿！,[嗤笑]又是你？离开，否则我打断你的腿！,音效标注未翻译
 DLGE 01A9F2479AB29C1C / 0,简,音效标注,雇佣兵,"[whistle] Didn't see that coming. Well, don’t let me stop you.",[whistle]这倒是没想到。行吧，我不碍你的事,[口哨]这倒是没想到。行吧，我不碍你的事,音效标注未翻译
@@ -1991,6 +2031,9 @@ DLGE 01BC81F6E136D7D7 / 2,简,音效标注,雇佣兵,[scoff] Show some respect n
 DLGE 01C3DF1774DA38B8 / 0,简,音效标注,平民,"Right... [sigh] Well, you better get out of here.",好吧......[sigh]你最好离开这儿,好吧……[叹气]你最好离开这儿,音效标注未翻译
 DLGE 01CA4A7DFD0BDF6B / 1,简,音效标注,平民,"What!? [scoff] Right, you need to leave, ok?",什么！？[scoff]行了，你该走了，明白吗？,什么？！[嗤笑]行了，你该走了，明白吗？,音效标注未翻译
 DLGE 01CA4A7DFD0BDF6B / 2,简,音效标注,平民,Huh? [scoff] You certainly shouldn't be here. Get moving.,哈？[scoff]你绝对不该来这儿。赶紧离开,哈？[嗤笑]你绝对不该来这儿。赶紧离开,音效标注未翻译
+DLGE 01D4C8CF06AC32E6 / 0,简,音效标注,员工,"Notice how nothing on my being
+appears to be in a state of emergency
+as I inhale the crisp air into my lungs...",注意我吸入清新的空气时，全身没有一处显现出急躁......（深吸气）,注意我吸入清新的空气时，全身没有一处显现出急躁……,原文没有“（深吸气）”这条注释
 DLGE 01D63AFA62E78793 / 0,简,音效标注,平民,Huh? [scoff] You certainly shouldn't be here. Get moving.,哈？[scoff]你绝对不该来这儿。赶紧离开,哈？[嗤笑]你绝对不该来这儿。赶紧离开,音效标注未翻译
 DLGE 01D684E326B14BF7 / 2,简,音效标注,平民,[scoff] What is wrong with people today?,[scoff]今天这些人是怎么回事？,[嗤笑]今天这些人是怎么回事？,音效标注未翻译
 DLGE 01E245CB7A622776 / 0,简,音效标注,钱班霓,"I've got the address.
@@ -2183,7 +2226,7 @@ DLGE 0118576D3C8800BA / 0,简,说话人名,军情六处指挥官,Hard to come by
 DLGE 01186B96E157B830 / 0,简,说话人名,军情六处指挥官,Any progress on that tent?,军情六处指挥官,军情六处联络员,MI6 Handler 是特工的联络员，不是指挥官
 DLGE 011AAF28EAB2F534 / 0,简,说话人名,军情六处指挥官,Damn. Have a look around the tent for it.,军情六处指挥官,军情六处联络员,MI6 Handler 是特工的联络员，不是指挥官
 DLGE 011AF8679EE9C494 / 0,简,说话人名,军情六处指挥官,I have no idea what you're talking about.,军情六处指挥官,军情六处联络员,MI6 Handler 是特工的联络员，不是指挥官
-DLGE 011DF08BA606DF7E / 0,简,说话人名,人型机器人,You are not David Somerset. Stay put while I notify--,人型机器人,仿生人,Android 与敌人名称“仿生人”统一
+DLGE 011DF08BA606DF7E / 0,简,说话人名,人型机器人,You are not David Somerset. Stay put while I notify--,人型机器人,仿生人,Android 与敌人名称“仿生人”统一；话被打断，句末补破折号
 DLGE 011E0DBF290DC763 / 0,简,说话人名,军情六处指挥官,Also classified.,军情六处指挥官,军情六处联络员,MI6 Handler 是特工的联络员，不是指挥官
 DLGE 011EC2F4565E2465 / 0,简,说话人名,军情六处指挥官,"Listen, I'm going to ask you to enter the big central tent.
 But what you learn in there can never be mentioned to anyone.
@@ -2521,11 +2564,21 @@ Should I keep going, Malcolm?",哦？去年、美洲杯、前年，还有摩纳�
 DLGE 01103326054785B3 / 0,简,标点,克蕾西达,"To beat my best, you need to be confident, bold and take chances.",想超越我的记录，就得自信果敢敢于冒险,想超越我的纪录，就得自信、果敢、敢于冒险,缺顿号；比赛成绩应作“纪录”
 DLGE 0111006A2BB734B2 / 0,简,标点,客人{0},"Sure. And ""spiritual stuff"".
 Why don't we all focus inwards and enjoy a bit of silence.",当然，还有”精神修行”。为什么我们大家不都关注内心，享受片刻宁静呢,当然，还有“精神修行”。为什么我们大家不都关注内心，享受片刻宁静呢,引号方向用错
+DLGE 0111BE006FA24FF3 / 0,简,标点,军情六处员工{0},Painfully so. How on Earth did we come to rely so much on someone so flawed.,确实很让人难受。我们到底为什么非得依靠一个如此不靠谱的人。,确实很让人难受。我们到底为什么非得依靠一个如此不靠谱的人,台词句末不加句号
 DLGE 0114862DAA296BAE / 0,简,标点,邦德,"Excuse me, you! Rivers, staff security. I'm looking for a missing employee. Poor chap is up to his eyeballs in flight sedatives. Could be anywhere.",你好！我是里弗斯，员工安保，来找个失踪的员工？可怜的家伙吃了太多飞行镇静剂，现在可能在任何地方,你好！我是里弗斯，员工安保，来找个失踪的员工，可怜的家伙吃了太多飞行镇静剂，现在可能在任何地方,陈述句误用问号
 DLGE 0117612A999BFFBB / 0,简,标点,员工,"Of course, ma'am. My apologies for the wait.
 How about I take your drinks order first,
 and I'll bring those out along with a menu?",当然女士，抱歉让您久等不如先点饮品，我顺便带菜单过来？,当然女士，抱歉让您久等了。不如先点饮品，我顺便带菜单过来？,两句之间缺标点
 DLGE 011D54CF41779EEA / 0,简,标点,邦德,"Wouldn't miss it for the world. By the way, I believe this yoga mat is yours.",我一定不会错过对了，这瑜伽垫应该是你的,我一定不会错过的。对了，这瑜伽垫应该是你的,两句之间缺标点
+DLGE 011DF08BA606DF7E / 0,简,标点,人型机器人,You are not David Somerset. Stay put while I notify--,您不是大卫·萨默塞特。请原地等待，我将通知,您不是大卫·萨默塞特。请原地等待，我将通知——,Android 与敌人名称“仿生人”统一；话被打断，句末补破折号
+DLGE 011E29291D6268F6 / 0,简,标点,安保,"Oh right, yeah, that was it,
+I was talking about me old pal, King Charles getting lost looking for the bathroom.
+So, when I tell him where it is he looks me right in the eye and says 'cheers'.
+Like we were old mates.","哦对，对，就是那件事——
+我说的是我那位老伙计，查尔斯国王，当时找厕所迷了路。
+所以当我告诉他在哪儿时，他看着我眼睛，说了句谢谢，就像我们是老朋友一样。","哦对，对，就是那件事——
+我说的是我那位老伙计，查尔斯国王，当时找厕所迷了路。
+所以当我告诉他在哪儿时，他看着我眼睛，说了句谢谢，就像我们是老朋友一样",台词句末不加句号
 DLGE 011ED2645E8CD98F / 0,简,标点,韦伯安保{0},"Isola Vale, the senior crisis manager.
 We just received notice from the CSO
 that her clearance was revoked
@@ -2535,12 +2588,18 @@ Curious is all.","高级危机经理伊索拉·薇尔，刚接到首席安全官
 但系统显示她不到一小时前进过大楼，只是觉得奇怪","高级危机经理伊索拉·薇尔，刚接到首席安全官通知，她的权限已被撤销，
 但系统显示她不到一小时前进过大楼，只是觉得奇怪",两句之间缺标点
 DLGE 011FEABD66B82043 / 0,简,标点,园丁,"Oh, I know. It never ends. The Pearl is the gift that keeps on giving.","可不是嘛，活儿永远干不完，珍珠酒店简直是个""福报""不断的地方",可不是嘛，活儿永远干不完，珍珠酒店简直是个“福报”不断的地方,半角引号改为中文引号
+DLGE 01221B3F4C89FB06 / 0,简,标点,邦德,"Ok, let's not stick around.
+Cover - fast.",行了，别逗留，快找掩护。,行了，别逗留，快找掩护,台词句末不加句号
 DLGE 01224FA50154AF86 / 3,简,标点,平民,Keep on track. Almost there.,别偏了快到了,别偏了，快到了,两句之间缺标点
 DLGE 0123FF0CE8D52323 / 1,简,标点,邦德,Need to keep looking. Got to find number 76.,“还得继续找得找到76号”,“还得继续找，得找到76号”,两句之间缺标点
 DLGE 0123FF0CE8D52323 / 2,简,标点,邦德,Not that container. Come on where's number 76?,“不是那个集装箱见鬼，76号在哪儿”,“不是那个集装箱。见鬼，76号在哪儿？”,缺标点
 DLGE 01245B4E3806C100 / 0,简,标点,巴希姆,Of course. It's fun watching you cock it up.,当然看你搞砸也是种乐趣,当然。看你搞砸也是种乐趣,两句之间缺标点
 DLGE 01266E19F32F1725 / 1,简,标点,平民,"I really need to get through, sir. Sorry.",我真的需要过去，先生抱歉,我真的需要过去，先生。抱歉,两句之间缺标点
 DLGE 012BE3B845D5ADD9 / 0,简,标点,本地人,"Don't think about it too long, my friend. This will be gone by the end of the day.",别犹豫太久，朋友今天结束前肯定就卖出去了,别犹豫太久，朋友，今天结束前肯定就卖出去了,缺逗号，读成了“朋友今天”
+DLGE 012CE34A0203BF2B / 0,简,标点,客人{0},"Do tell. Us minions never have anything exciting to discuss.
+This'll make for good coffee conversation in the morning.","详细说说。我们这些小喽啰平时可没什么劲爆话题，
+这事正好明天早上喝咖啡时拿来聊。","详细说说。我们这些小喽啰平时可没什么劲爆话题，
+这事正好明天早上喝咖啡时拿来聊",台词句末不加句号
 DLGE 012DE693FA820C6E / 0,简,标点,邦德,"Harry Sykes is here.
 Head to your post and I'll take over.
 I need a word with our friend about
@@ -2554,6 +2613,8 @@ DLGE 01342AF14769E27F / 0,简,标点,平民,"Thank you, sir.",谢谢您先生,�
 DLGE 013A05050F4D67E3 / 0,简,标点,韦伯安保,"Aw come on! That's a real word!
 Alright, let's try again.
 Just a take a beat and think, Daz.",哎呀！那个词真的存在！好吧，再来一次先停下来想想，达兹,哎呀！那个词真的存在！好吧，再来一次。先停下来想想，达兹,两句之间缺标点
+DLGE 01407CA6596D4643 / 0,简,标点,安保,Chief.,主管。,主管,台词句末不加句号
+DLGE 0145D9CA93669836 / 0,简,标点,公共广播,Q not detected. Initiating lockdown.,未检测到Q。启动封锁程序。,未检测到Q。启动封锁程序,台词句末不加句号
 DLGE 0146585F6F3EE04C / 0,简,标点,邦德,"Nothing?
 Not even a... ""good job, Bond, you would have made a great 00""?",没有。连句“干得好，邦德，你本会成为优秀的00特工”都没有,没有？连句“干得好，邦德，你本会成为优秀的00特工”都没有,原文是问句
 DLGE 0148A05D0A64198E / 0,简,标点,钱班霓,"Sounds like there's a quieter way into the villa, round to the rear of it.",听上去像是有条更安静的，去别墅的路，得绕到其后方,听上去，绕到别墅后方有条更安静的路可以进去,原译逗号把句子断开，读不通
@@ -2562,6 +2623,11 @@ DLGE 014F19AC1FDA1B56 / 3,简,标点,商人,"You! You look like you know a good 
 Come, come closer. Take a look.
 These are the biggest bang for your buck in the market today!",你、你一看就是懂行的来，看看吧。这可是今天市场上最“响”的买卖！,你、你一看就是懂行的。来，看看吧。这可是今天市场上最“响”的买卖！,两句之间缺标点
 DLGE 014F83AE91D60DCA / 0,简,标点,敌人{0},All clear here. Let continue the sweep.,这里安全继续推进清扫,这里安全，继续推进清扫,两句之间缺标点
+DLGE 014FE237E062CEB5 / 0,简,标点,军情六处员工{0},"It's amazing really.
+Bawma spent years looking for his sister,
+and THEIA got further in twenty minutes than he ever did.","真是太神奇了。巴瓦马花了数年时间寻找他的妹妹，
+而THEIA在二十分钟内取得的进展比他多得多。","真是太神奇了。巴瓦马花了数年时间寻找他的妹妹，
+而THEIA在二十分钟内取得的进展比他多得多",台词句末不加句号
 DLGE 015134802ACD5AB9 / 0,简,标点,敌人,Roger that. Cordell out.,收到科戴尔结束通话,收到，科戴尔结束通话,两句之间缺逗号
 DLGE 015B8CB027149440 / 2,简,标点,平民,"Thank you, sir.",谢谢您先生,谢谢您，先生,缺逗号
 DLGE 015D3F130958D74C / 0,简,标点,客人{0},"And all we have to do is walk from our suite to the restaurant.
@@ -2588,8 +2654,10 @@ DLGE 01663103771215B5 / 0,简,标点,客人,"Of course you will.
 I'll try not to fade away whilst you fetch them for us.","当然在你给我们取酒的时候，
 我会尽量不渴死的","当然。在你给我们取酒的时候，
 我会尽量不渴死的",两句之间缺标点
+DLGE 016631B65CF4A73C / 0,简,标点,韦伯特工{0},Excellent. Alpha team out.,好极了，A小队完毕。,好极了，A小队完毕,台词句末不加句号
 DLGE 01699B4F073F41A1 / 18,简,标点,安保,"Come on, focus. Knock it off.",快点，集中注意力别闹了,快点，集中注意力。别闹了,两句之间缺标点
 DLGE 016BD60869765308 / 0,简,标点,韦伯安保,Nope. Maybe.,不行也许可以,不行。也许可以,两句之间缺标点
+DLGE 016D0C185F9F1806 / 0,简,标点,钱班霓,"That's odd... Lorca, her heart rate is--",有点奇怪......洛尔卡，她的心率,有点奇怪……洛尔卡，她的心率——,话被打断，句末补破折号
 DLGE 01711A4FBC78B285 / 1,简,标点,雇佣兵,"Ok, last chance, leave now. You don't wanna push me.",好了最后一次机会，现在离开，你不会想逼我的,好了，最后一次机会，现在离开，你不会想逼我的,缺逗号
 DLGE 01744F03D70D8B0D / 3,简,标点,雇佣兵,"Shit. I'll handle it from here. Go on, get moving.",该死这里由我接手了，行了，赶紧走,该死。这里由我接手了，行了，赶紧走,两句之间缺标点
 DLGE 017C9CFD17A20DAF / 0,简,标点,邦德,"I'd reconsider.
@@ -2621,8 +2689,10 @@ Data transfer incomplete.",邦德，3200号服务器刚才好了现在又断了�
 DLGE 019A6A99E1BB7E86 / 2,简,标点,平民,"Strange fella. Anyway, as I was saying.",奇怪的家伙总之，正如我刚才说的,奇怪的家伙。总之，正如我刚才说的,两句之间缺标点
 DLGE 019A7B96D05FEB93 / 0,简,标点,邦德,"Maybe I will. Thanks, Yero.",也许我会的谢了，耶罗,也许我会的。谢了，耶罗,两句之间缺标点
 DLGE 019AC768BADDA147 / 0,简,标点,派克,"Listen, I'm gonna go look for my friends now. And ...I have no idea what ""deal"" you're talking about. No idea at all.",听着，我要去找朋友了而且......我完全不知道你说的“成交”指什么，完全不知道,听着，我要去找朋友了。而且……我完全不知道你说的“成交”指什么，完全不知道,两句之间缺标点
+DLGE 019F0F41356FB131 / 1,简,标点,安保,Unit five reporting in. Nothing out of the ordinary.,我是五号，没有异常。,我是五号，没有异常,台词句末不加句号
 DLGE 01A115889BD7AB53 / 0,简,标点,敌人,"Doubtful. It's a wide open space out there, and I've got the advantage from up here.",恐怕难外面一马平川，我在这上面有优势,恐怕难。外面一马平川，我在这上面有优势,两句之间缺标点
 DLGE 01A2569EC52CBD39 / 0,简,标点,邦德,I think he's unconscious. And before you ask-- it wasn’t me.,他好像晕过去了，还有省得你问了，不是我干的,他好像晕过去了，还有，省得你问——不是我干的,缺标点，语句不通
+DLGE 01A5A001301AF5FB / 0,简,标点,军情六处员工{0},... Self-serving disregard of everything we've-- he's worked for. I swear I couldn't feel my legs when I heard.,......完全是对我们——对他付出一切努力的自私践踏。我听到消息的时候，差点站不稳。,……完全是对我们——对他付出一切努力的自私践踏。我听到消息的时候，差点站不稳,台词句末不加句号
 DLGE 01A80DAD2A508397 / 0,简,标点,客人{0},"God, I hate her. Actually, do we really hate her?",天呐，我恨她不过说真的，我们真恨她吗？,天呐，我恨她。不过说真的，我们真恨她吗？,两句之间缺标点
 DLGE 01A9AAB88BC043E7 / 0,简,标点,客人{0},"[Laughs] I hear you. I pay attention like that.
 Like I noticed that we have numbers in common.
@@ -2655,6 +2725,10 @@ We can move the guns in the market once the spotlight is on something, or someon
 听着，风声过去前先保持低调。等焦点转移到别处或别人身上，我们就能在市场上运枪了",两句之间缺标点
 DLGE 01BEBBD67043913B / 2,简,标点,钱班霓,Som– thi-,有——点-,有——点——,话被打断应用破折号，不用连字符
 DLGE 01BEE112591E3BE0 / 4,简,标点,格林威,"I tipped those lads to watch the car, but I can tip them again to give you a slap if you don't get your arse over here so we can get inside!",我给了那些家伙小费让，他们看着车，但如果你不赶快过来好让我们进去，我可以再给他们点小费，让他们给你一巴掌！,我给了那些家伙小费，让他们看着车，但如果你不赶快过来好让我们进去，我可以再给他们点小费，让他们给你一巴掌！,逗号位置错了
+DLGE 01BF7537055D04E7 / 0,简,标点,Q,"Nice try, but you won't need a car where you're going.
+Besides, she's not ready.","想得美，你要去的地方不需要车
+再说，她还没准备好。","想得美，你要去的地方不需要车
+再说，她还没准备好",台词句末不加句号
 DLGE 01C1CE8AAB0A801E / 3,简,标点,阿里,Nice to meet you too. Now piss off.,很高兴认识你现在滚吧,我也很高兴认识你。现在滚吧,两句之间缺标点
 DLGE 01C4853B23A9937F / 0,简,标点,敌人{0},Yeah. Nothing moving around in this scrub except you and me.,嗯这片灌木丛只有你我活动,嗯，这片灌木丛只有你我活动,缺逗号
 DLGE 01C7728860261A38 / 0,简,标点,敌人,Copy that. I'm gonna sweep up here.,收到我要在这里巡查一下,收到。我要在这里巡查一下,两句之间缺标点
@@ -2668,6 +2742,7 @@ Anyway, this time we'll get what we came for.","对，还是那个斯洛伐克�
 那小子有股子硬气，真有两下子，这一点我服。
 但总之，这回我们一定拿到该拿的东西",两句之间缺标点
 DLGE 01C86A54EEE355BD / 3,简,标点,格林威,"009, Bond? Remember why we're here.",009，邦德？记得我们为什么来这儿吗！,009，邦德？记得我们为什么来这儿吗？,问句误用叹号
+DLGE 01C95A99AE579BF9 / 0,简,标点,伊索拉,You better believe it. It’s the ultimate golden ticket.,但你不得不信，这里堪称终极金票。,但你不得不信，这里堪称终极金票,台词句末不加句号
 DLGE 01CA63BA0BD1F2B1 / 0,简,标点,客人{0},"I didn't ask.
 I did ask the barman though, he said he'd heard the stories too,
 that they would come here to have their souls cleansed by the ocean.","我没问,不过我倒是问过酒保，
@@ -2679,15 +2754,24 @@ The functionality is totally there, though.","可惜不行，公司政策且公�
 但功能完全具备","可惜不行，这是公司规定，而且公众还没准备好
 但功能完全具备",缺标点，语句不通
 DLGE 01CD93F2B7D87B6D / 0,简,标点,客人{0},"Of course. And besides, all this, for your eyes only.",当然而且，这一切，只为你一人展示,当然。而且，这一切，只为你一人展示,两句之间缺标点
+DLGE 01D1607D775BDB0B / 0,简,标点,邦德,'fraid so.,是啊。,是啊,台词句末不加句号
+DLGE 01D314B2A7F23B1D / 1,简,标点,Q,"Could we keep these high-velocity blunders to a minimum, please.",请你尽量减少这种高速冲撞的低级错误。,请你尽量减少这种高速冲撞的低级错误,台词句末不加句号
 DLGE 01D434B0FF604FBD / 0,简,标点,公关女士,"I read your articles in Crux Magazine on rogue AI and cognitive warfare. Very thought provoking.
 Aren't you afraid you'll wind up in the wrong person's crosshairs one day?","我读过你在《十字杂志社》上发表的关于失控AI和认知战的文章，很有启发
 性。你不怕哪天被人盯上吗？","我读过你在《十字杂志社》上发表的关于失控AI和认知战的文章，很有启发性。
 你不怕哪天被人盯上吗？",换行把“启发性”拆开了
 DLGE 01D8BA4C680C8757 / 0,简,标点,钱班霓,I know. Always nice to be reminded.,我知道这种夸奖我可不嫌多,我知道。这种夸奖我可不嫌多,两句之间缺标点
+DLGE 01D8D1971A4385F1 / 1,简,标点,雇佣兵,Help me out here.,帮帮忙吧。,帮帮忙吧,台词句末不加句号
+DLGE 01D96E0E69BF3B0D / 3,简,标点,雇佣兵,I think you had something to do with this.,我觉得这事和你有关。,我觉得这事和你有关,台词句末不加句号
 DLGE 01DD77438391652B / 2,简,标点,安保,Not so fast. Hey?,没那么快嘿？,没那么快。喂？,两句之间缺标点
+DLGE 01DE5A3BD03CB9C0 / 0,简,标点,安保,It's Kristof. Come in Chief.,这里是克里斯托弗，主管请回话。,这里是克里斯托弗，主管请回话,台词句末不加句号
+DLGE 01E18D7A909A5E29 / 1,简,标点,雇佣兵,Hey! Show some respect. Come back here.,喂！放尊重点，给我回来。,喂！放尊重点，给我回来,台词句末不加句号
+DLGE 01E1EF34C3C127E8 / 0,简,标点,军情六处员工{0},"Test number six. Waters, shooting range instructor.",第六项测试，射击教练沃特斯。,第六项测试，射击教练沃特斯,台词句末不加句号
 DLGE 01E7FD135DCA338B / 0,简,标点,平民,"Thank you, sir.",谢谢您先生,谢谢您，先生,缺逗号
+DLGE 01E8A65B8C9E61FB / 2,简,标点,安保,Move. Back.,退后，走开。,退后，走开,台词句末不加句号
 DLGE 01EADC478A258D2B / 0,简,标点,敌人,"Those things'll kill you, mate. Be quick about it.",这玩意儿会要你命的，哥们快点,这玩意儿会要你命的，哥们。快点,两句之间缺标点
 DLGE 01EB49CA64F763D2 / 0,简,标点,敌人{0},"Yeah, true. Can't argue with that.",是啊，没错这没法反驳,是啊，没错，这没法反驳,两句之间缺标点
+DLGE 01EEEAAAFA19A87A / 0,简,标点,客人{0},That's right. Not a single thing.,没错。什么都不必改变。,没错。什么都不必改变,台词句末不加句号
 DLGE 01F1056864A555C3 / 0,简,标点,客人{0},True. How many times a day do you think she works out to maintain those?,确实你说她每天要锻炼多久才能保持那样？,确实。你说她每天要锻炼多久才能保持那样？,两句之间缺标点
 DLGE 01F2016B3EE06DC5 / 3,简,标点,平民,Rude. _x000D_ _x000D_ Anyway...,粗鲁总之......,真粗鲁。总之……,两句之间缺标点
 DLGE 01F349E56DFE731E / 0,简,标点,本地人{0},"He didn't have to kill my friend. Tariq wasn't a threat to him or anyone here in Aleph.
@@ -2699,6 +2783,8 @@ DLGE 01F4523D24F2152A / 0,简,标点,泡夜总会的人{0},"They're your followe
 DLGE 01F51B7D60B338AB / 0,简,标点,客人{0},"Oh, of course. It's terrible. Ignorance can be so bliss at times. Especially in moments like these.",当然，太可怕了有时候无知反而挺幸福的，尤其是这种时刻,当然，太可怕了。有时候无知反而挺幸福的，尤其是这种时刻,两句之间缺标点
 DLGE 01F87F386E296B24 / 3,简,标点,雇佣兵,"Shit. I'll handle it from here. Go on, get moving.",该死这里由我接手了。行了，赶紧走,该死。这里由我接手了。行了，赶紧走,两句之间缺标点
 DLGE 01FBD3FC71FD9D6A / 5,简,标点,埃利斯,"Come on, bro. This is getting really annoying.",别这样，兄弟这真的很烦人,别这样，兄弟。这真的很烦人,两句之间缺标点
+DLGE 01FC4952A1A7C62B / 0,简,标点,公共广播,Q credentials inconclusive. Running diagnostics.,Q的身份未核实。正在运行诊断程序。,Q的身份未核实。正在运行诊断程序,台词句末不加句号
+DLGE 01FC7D7A843FFBD0 / 0,简,标点,安保{0},"Look at him, hovering like a bloody fruit fly around here.",你看他，在这儿转来转去，跟只该死的苍蝇一样。,你看他，在这儿转来转去，跟只该死的苍蝇一样,台词句末不加句号
 DLGE 01FCA1BC2A646C1B / 0,简,标点,安保{0},"Exactly.
 Which means we're standing here for absolutely no reason at all.",没错所以我们俩杵在这儿完全是浪费时间,没错。所以我们俩杵在这儿完全是浪费时间,两句之间缺标点
 DLGE 01FDDF433DF210D4 / 3,简,标点,平民,Keep on track. Almost there.,别偏了快到了,别偏了，快到了,两句之间缺标点
@@ -2708,6 +2794,7 @@ LOCR 010A962C5D1FE762 / 4609E417,简,标点,,"Complete ""Green fingers"", ""All 
 LOCR 013C9CB95EEBC692 / 936BEA0C,简,标点,,{ES_Aim} to aim.,{ES_Aim} 瞄准。,{ES_Aim}瞄准。,按键后多余空格
 LOCR 0150E1E74D041BAA / C1E2AD65,简,标点,,"When in Q-Lens ({ES_GadgetView/NoGesture}), with the dart phone equipped: <br>-{ES_ActivateGadget} with an enemy selected to disorient them. <br>-{ES_ActivateGadget} with no enemies selected to fire a dart at an object and lure enemies.",在装备飞镖手机的Q眼镜({ES_GadgetView/NoGesture})后：<br>-选中敌人时按{ES_ActivateGadget}使其迷惑。<br>-未选中敌人时按{ES_ActivateGadget}向目标发射飞镖以引诱敌人。,在装备飞镖手机的Q眼镜（{ES_GadgetView/NoGesture}）后：<br>-选中敌人时按{ES_ActivateGadget}使其迷惑。<br>-未选中敌人时按{ES_ActivateGadget}向目标发射飞镖以引诱敌人。,半角括号改为全角
 LOCR 015E489BBC58ABAD / E367B54B,简,标点,,Valhalla protocol: Night,Valhalla协议 夜间,Valhalla协议：夜间,缺冒号，与“Valhalla协议：日间”统一
+LOCR 0186AC07B4F4058C / A4D7A799,简,标点,,What if...?,如果……,如果……？,漏了问号
 LOCR 0196341B19836B90 / 9BEB286B,简,标点,,"BEYOND THE GRAVE, MAURITANIA",死亡之后， 毛里塔尼亚,死亡之后，毛里塔尼亚,逗号后多余空格
 LOCR 019ACD7BF6EEE5FD / 97D55B57,简,标点,,"There are three weapon slots. One for the service weapon, one for a regular pistol and one for the remaining weapon types.",共有三个武器槽位；一个用于制式武器；一个用于普通手枪；一个用于其余武器类型。,共有三个武器槽位：一个用于制式武器；一个用于普通手枪；一个用于其余武器类型。,总说之后应用冒号，不用分号
 LOCR 01AE4D67D3D72FCE / 967400F8,简,标点,,Toggle Y.O.L.O. (on),切换命只有一条（开）,切换“命只有一条”（开）,模式名加引号，与同组条目统一（1.4.0 新增）
@@ -3163,14 +3250,6 @@ DLGE 01213FE51E0C535D / 0,简,省略号,客人{0},"And they listen? I bet they l
 嗯，你就是那种气场。你像禅……但很性感，特别性感",省略号统一为“……”
 DLGE 0121490FC37F961D / 0,简,省略号,邦德,Now there's an idea...,这倒是个好主意......,这倒是个好主意……,省略号统一为“……”
 DLGE 01214A68E089BFB8 / 1,简,省略号,平民,I must insist...,我必须坚持......,我必须坚持……,省略号统一为“……”
-DLGE 012188DEC87FD6CC / 0,简,省略号,邦德,"I get it. Eggs and omelets.
-THEIA saves more lives than it destroys.
-The real crime would be to shut it down.
-No, wait... almost sounds convincing.","我明白，欲成大事总要有牺牲，
-THEIA拯救的生命远多于它毁灭的，关闭它才是有罪。
-不，等等......这套说辞差点把我说服了","我明白，欲成大事总要有牺牲，
-THEIA拯救的生命远多于它毁灭的，关闭它才是有罪。
-不，等等……这套说辞差点把我说服了",省略号统一为“……”
 DLGE 01218E8258AF5668 / 0,简,省略号,平民,So getting back to it...,那么回到正题......,那么回到正题……,省略号统一为“……”
 DLGE 01218E8258AF5668 / 2,简,省略号,平民,Let me finish what I was saying...,让我把话说完......,让我把话说完……,省略号统一为“……”
 DLGE 01218E8258AF5668 / 3,简,省略号,平民,Jumping back to my thought...,跳回我刚才的想法......,跳回我刚才的想法……,省略号统一为“……”
@@ -3780,7 +3859,6 @@ DLGE 01516A6606A2FEAD / 0,简,省略号,雇佣兵,Um... okay then. You can have 
 DLGE 015172297959335A / 18,简,省略号,安保,Focus on me sir...,先生，看着我......,先生，看着我……,省略号统一为“……”
 DLGE 0151939FE045EA04 / 0,简,省略号,雇佣兵,Idiots gone...,白痴走了......,白痴走了……,省略号统一为“……”
 DLGE 0151939FE045EA04 / 2,简,省略号,雇佣兵,As I was saying...,我刚刚说到这了......,我刚刚说到这了……,省略号统一为“……”
-DLGE 0151F39AE5465295 / 0,简,省略号,门罗,Backseat driver...,不要一直命令我......,不要一直命令我……,省略号统一为“……”
 DLGE 01522A72FC70075E / 0,简,省略号,雇佣兵,Um... okay then. You can have a look.,呃......那好吧。你可以看看,呃……那好吧。你可以看看,省略号统一为“……”
 DLGE 0152457AFD70B280 / 0,简,省略号,安保,Um... I didn't see anybody.,呃......我谁也没看见,呃……我谁也没看见,省略号统一为“……”
 DLGE 0152EC718839126B / 0,简,省略号,安保,"Um... Mr. Morgan, but...",呃......是摩根先生，可是......,呃……是摩根先生，可是……,省略号统一为“……”
@@ -4024,7 +4102,6 @@ DLGE 016C678F2332939B / 3,简,省略号,安保,Good thing I've got nothing bette
 DLGE 016C9A2EA1330C26 / 0,简,省略号,邦德,"Ok, where's the off switch...",呃，开关在哪儿......,呃，开关在哪儿……,省略号统一为“……”
 DLGE 016CA0996D4D540F / 0,简,省略号,平民,Um... okay then. You can have a look.,呃......那好吧。你可以看看,呃……那好吧。你可以看看,省略号统一为“……”
 DLGE 016CE912B2A0D3F0 / 3,简,省略号,平民,Anyway...,总之......,总之……,省略号统一为“……”
-DLGE 016D0C185F9F1806 / 0,简,省略号,钱班霓,"That's odd... Lorca, her heart rate is--",有点奇怪......洛尔卡，她的心率,有点奇怪……洛尔卡，她的心率,省略号统一为“……”
 DLGE 016D16D0FAF7662B / 0,简,省略号,邦德,Well...?,怎么样......？,怎么样……？,省略号统一为“……”
 DLGE 016D474C81A39FBC / 0,简,省略号,韦伯特工,Hey... you hear something?,嘿......你有没有听到什么动静？,嘿……你有没有听到什么动静？,省略号统一为“……”
 DLGE 016D6D8842A21A6F / 0,简,省略号,海盗{0},Maybe... I'll worry about that when we're back on the water.,也许吧......等回到船上再操心这个,也许吧……等回到船上再操心这个,省略号统一为“……”
@@ -4571,7 +4648,6 @@ DLGE 01A3E1D33045112E / 0,简,省略号,克蕾西达,What a night. I think we...
 DLGE 01A3F067BF89A6B5 / 0,简,省略号,邦德,Pardon me... passing through.,借过......让我过去,借过……让我过去,省略号统一为“……”
 DLGE 01A52CDD45A213C9 / 0,简,省略号,敌人{0},Not long... That's what they said 10 minutes ago.,不会拖太久......十分钟前他们就是这么说的,不会拖太久……十分钟前他们就是这么说的,省略号统一为“……”
 DLGE 01A55BE971B09811 / 3,简,省略号,平民,"Right... Well, you better get out of here.",行吧......嗯，你最好赶紧离开这儿,行吧……嗯，你最好赶紧离开这儿,省略号统一为“……”
-DLGE 01A5A001301AF5FB / 0,简,省略号,军情六处员工{0},... Self-serving disregard of everything we've-- he's worked for. I swear I couldn't feel my legs when I heard.,......完全是对我们——对他付出一切努力的自私践踏。我听到消息的时候，差点站不稳。,……完全是对我们——对他付出一切努力的自私践踏。我听到消息的时候，差点站不稳。,省略号统一为“……”
 DLGE 01A62205013595C3 / 0,简,省略号,安保,But... Aw hell!,但是......真见鬼！,但是……真见鬼！,省略号统一为“……”
 DLGE 01A65162D68983B7 / 0,简,省略号,弗格森,"Must be false. Something a troll farm cooked up.
 The stuff they can do with deep fakes these days. Anyway, here we are...","肯定是伪造的，网络水军搞的鬼，现在深度造假技术太厉害......
@@ -5297,9 +5373,6 @@ DLGE 01D4A89E10EE8573 / 0,简,省略号,芬奇,Do you mind?! Someone's in here! 
 DLGE 01D4B4D42AA077C6 / 0,简,省略号,雇佣兵,"No, they were already gone. You guys sure are fast.",没......他们已经溜了。你们动作还真够快的,没……他们已经溜了。你们动作还真够快的,省略号统一为“……”
 DLGE 01D4BA7BAA048848 / 0,简,省略号,客人{0},Honestly...,真是的......,真是的……,省略号统一为“……”
 DLGE 01D4BEE76BB06D0C / 0,简,省略号,安保,Um... I didn't see anybody.,呃......我谁也没看见,呃……我谁也没看见,省略号统一为“……”
-DLGE 01D4C8CF06AC32E6 / 0,简,省略号,员工,"Notice how nothing on my being
-appears to be in a state of emergency
-as I inhale the crisp air into my lungs...",注意我吸入清新的空气时，全身没有一处显现出急躁......（深吸气）,注意我吸入清新的空气时，全身没有一处显现出急躁……（深吸气）,省略号统一为“……”
 DLGE 01D565A7FB883CCB / 0,简,省略号,格林威,That was Operation... Spyglass.,那是“望远镜......行动”,那是“望远镜……行动”,省略号统一为“……”
 DLGE 01D5C8462410E018 / 3,简,省略号,平民,Can I just...,我能不能......,我能不能……,省略号统一为“……”
 DLGE 01D621139262707B / 0,简,省略号,韦伯员工{0},Oh my...,天啊......,天啊……,省略号统一为“……”
@@ -5789,6 +5862,7 @@ DLGE 012D0ACF66AFD4D3 / 0,简,问叹号,平民,"You what!? Right, you need to le
 DLGE 01314507F04FA867 / 2,简,问叹号,平民,"You what!? Right, you need to leave, ok?",你说什么！？行了，你该走了，明白吗？,你说什么？！行了，你该走了，明白吗？,问叹号统一为“？！”
 DLGE 013661F07EC99EDF / 2,简,问叹号,平民,Hello!? This area is off limits I'm afraid.,喂！？抱歉，这里禁止入内,喂？！抱歉，这里禁止入内,问叹号统一为“？！”
 DLGE 013ABEC260222B94 / 3,简,问叹号,平民,"You what!? Right, you need to leave, ok?",你说什么！？行了，你该走了，明白吗？,你说什么？！行了，你该走了，明白吗？,问叹号统一为“？！”
+DLGE 013DAE3CF0B19261 / 0,简,问叹号,平民,Excuse me!?,借过！？,借过？！,问叹号统一为“？！”
 DLGE 013E6E3C25E9FD06 / 1,简,问叹号,平民,I'll just stand here then!?,那我就在这儿站着！？,那我就在这儿站着？！,问叹号统一为“？！”
 DLGE 01405DAEB920B26E / 3,简,问叹号,平民,"You what!? Right, you need to leave, ok?",你说什么！？行了，你该走了，明白吗？,你说什么？！行了，你该走了，明白吗？,问叹号统一为“？！”
 DLGE 01407B19236F0A36 / 3,简,问叹号,平民,"You what!? Right, you need to leave, ok?",你说什么！？行了，你该走了，明白吗？,你说什么？！行了，你该走了，明白吗？,问叹号统一为“？！”
@@ -5904,6 +5978,10 @@ DLGE 0109EC69DDC890AE / 0,繁,意思错误,傭兵,No shit. Have a look around.,�
 DLGE 010A01E2240DD5C6 / 3,繁,意思错误,平民,"Ok, that way.",怎麼來，就怎麼出去。,好，走那邊,原譯與英文對不上，應是依舊版台詞翻譯的
 DLGE 010A4B1FD616DDA8 / 0,繁,意思错误,龐德,About ready for the mission brief?,拿到掩護身分了？,準備好聽任務簡報了嗎？,原譯與英文對不上，應是依舊版台詞翻譯的
 DLGE 010CE91914F9251E / 0,繁,意思错误,韋伯保全{0},Since he signed with the Foreign Office.,從他跟國防部簽約起就開始了,從他跟外交部簽約起就開始了,Foreign Office 是外交部，不是國防部
+DLGE 010FC601E9F31BA0 / 0,繁,意思错误,韋伯員工{0},"Clocked one myself back in 22.
+I tell you, it was strange to see that screen go dark when THEIA's plug got pulled.","我在 22 年也輪過一次
+跟你說，當時忒伊亞被拔掉插頭、螢幕整個黑掉的時候，真的很詭異","22 年我自己也查到過一件
+跟你說，當時忒伊亞被拔掉插頭、螢幕整個黑掉的時候，真的很詭異",clocked one 是「發現、查到一件」，不是「輪過一次」
 DLGE 011271BCB7F2A68E / 0,繁,意思错误,傭兵,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
 DLGE 0117AEC4ACE147C8 / 0,繁,意思错误,MI6 員工{0},"Two bombs, not one.
 And yeah, the lads in Analytics have reconstructed the events.
@@ -5943,7 +6021,6 @@ We have enough on our plates with the Afrikaan deal happening today.","嗯對啊
 DLGE 0119C15ADA3F0C94 / 0,繁,意思错误,保全,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
 DLGE 011A64F21F301B58 / 0,繁,意思错误,平民,We don't have time for this.,走吧，先生。你自己心裡有數。,我們沒時間耗在這上面,原譯與英文對不上，應是依舊版台詞翻譯的
 DLGE 011A64F21F301B58 / 1,繁,意思错误,平民,"Like, mate? What are you doing?",你還真不放棄，是吧。,我說老兄，你在幹嘛？,原譯與英文對不上，應是依舊版台詞翻譯的
-DLGE 011A9138039800C9 / 10,繁,意思错误,傭兵,Is anyone home?,有人在嗎？,你腦子還在嗎？,Is anyone home 是挖苦對方發呆，不是問有沒有人
 DLGE 011C6CC36CEB11A7 / 5,繁,意思错误,龐德,"What, was that it?",剛剛那是？,什麼，就這樣？,"What, was that it? 是嫌太簡單"
 DLGE 012089750CE0F5E9 / 0,繁,意思错误,傭兵,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
 DLGE 0122BABE0AE03A80 / 0,繁,意思错误,平民,How did you get in here?,喔！你真的不能待在這裡。,你是怎麼進來的？,原譯與英文對不上，應是依舊版台詞翻譯的
@@ -5957,6 +6034,13 @@ DLGE 0133D32ED8E22F81 / 0,繁,意思错误,曼妮潘妮,"Just had Q in my ear.
 Don't use the dart or laser on anyone we need to bug.
 They can interfere with the Q-Trak's functionality.",剛收到 Q 的指示。 別對竊聽對象使用飛鏢或雷射，那會影響 Q 追蹤器的功能,剛收到 Q 的指示。別對要放追蹤器的對象使用飛鏢或雷射，那會影響 Q 追蹤器的功能,bug 在這裡是放置 Q 追蹤器，不是竊聽
 DLGE 01399BF07C42E9D1 / 0,繁,意思错误,傭兵,"No shit. Yeah, have a look around.",還用說，嗯，四處看看吧。,不會吧？嗯，四處看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
+DLGE 0139B4DB12682C5D / 0,繁,意思错误,傭兵{0},"You should have seen the size of it. That rock was as big as my fist.
+I'm not kidding. It has to be worth a small fortune.
+Aadan's got some minerals waving around like that in his place, I'll tell you that, mate.","你應該看看那玩意有多大
+那顆鑽石跟我的拳頭一樣大，我是說真的，價值高的嚇人呢
+老兄，我跟你說，這種玩意亞丹他可是有好幾個","你應該看看那玩意有多大
+那顆鑽石跟我的拳頭一樣大，我是說真的，價值高的嚇人呢
+老兄，我跟你說，亞丹膽子真大，在這種地方拿著那玩意到處炫耀",minerals 是拿 stones（膽量）開玩笑，不是說他有好幾個
 DLGE 0139CAE503A84568 / 0,繁,意思错误,保全,"Alright, you come with me.",你敢動就等著受傷。,好了，跟我走,原譯是同組另一句台詞，順序錯開了
 DLGE 0139CAE503A84568 / 1,繁,意思错误,保全,"Smart answer. Follow me, sunshine.",別想試著逃跑。,算你識相。跟我來吧，小子,原譯是同組另一句台詞，順序錯開了
 DLGE 0139CAE503A84568 / 5,繁,意思错误,保全,"Alright, you come with me.",你敢動就等著受傷。,好了，跟我走,原譯是同組另一句台詞，順序錯開了
@@ -5965,7 +6049,7 @@ DLGE 013AFB8A5C1A4DAE / 0,繁,意思错误,平民,See ya.,我們又回到這裡�
 DLGE 013AFB8A5C1A4DAE / 1,繁,意思错误,平民,Stay out.,你記得這地方吧？,別進來,字幕與英文對不上（這組台詞錯位）
 DLGE 0140208C59727EFB / 4,繁,意思错误,龐德,Suits me.,很有說服力。大概吧。,挺適合我的,Suits me 是「挺適合我」，不是「很有說服力」
 DLGE 01439DE225FD1A55 / 0,繁,意思错误,辛格,"Give her hell, okay?
-We need her to call her handler.",好好給她下馬威吧。要想辦法讓她打給她的指揮官,好好給她下馬威吧。要想辦法讓她打給她的上線,handler 指派克的上線，不是指揮官
+We need her to call her handler.",好好給她下馬威吧。要想辦法讓她打給她的指揮官,好好給她下馬威吧。要想辦法讓她打給她的上線,handler 指線人的上線，不是指揮官
 DLGE 014911CEAF472828 / 0,繁,意思错误,平民,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
 DLGE 014CF05779861820 / 0,繁,意思错误,敵人{0},They are all armed.,他們全都有,它們全都已經啟動了,armed 指炸彈已啟動，不是「有槍」
 DLGE 014DF7485EC888B1 / 0,繁,意思错误,保全,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
@@ -6015,7 +6099,6 @@ DLGE 0175098341355150 / 0,繁,意思错误,平民,"You remember this place, righ
 DLGE 0175098341355150 / 1,繁,意思错误,平民,"Right. See you. For good, right?",最後一次，好嗎？,好，再見。這次是永別了吧？,字幕與英文對不上（這組台詞錯位）
 DLGE 0175098341355150 / 2,繁,意思错误,平民,Look. This is an exit.,別再讓我逮到你。,聽著，這裡是出口,字幕與英文對不上（這組台詞錯位）
 DLGE 0175098341355150 / 3,繁,意思错误,平民,Oh look... the exit.,我已經說到不想說了。,喲，你看……出口在這,字幕與英文對不上（這組台詞錯位）
-DLGE 0175F3C0C4242C8B / 17,繁,意思错误,傭兵,Is anyone home?,有人在嗎？,你腦子還在嗎？,Is anyone home 是挖苦對方發呆，不是問有沒有人
 DLGE 0176DF0DF5DF084F / 0,繁,意思错误,平民,"Damn kids. That's the third time this month.
 Go on, have a look. Better safe than sorry.",好吧，動作快，這裡可不能隨便進來。,該死的小鬼，這個月都第三次了。去看看吧，小心為上,原譯與英文對不上，應是依舊版台詞翻譯的
 DLGE 01771DB9EE4FA890 / 0,繁,意思错误,保全,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
@@ -6032,10 +6115,25 @@ DLGE 0183602F55A9AE4A / 6,繁,意思错误,龐德,Master of disguise. That was e
 DLGE 018491A696808D89 / 0,繁,意思错误,平民,Shall I get the bouncers?,你還有三秒鐘的時間消失。,要我叫保全來嗎？,字幕與英文對不上（這組台詞錯位）
 DLGE 018491A696808D89 / 1,繁,意思错误,平民,Piss off!,你是個白痴。,滾！,字幕與英文對不上（這組台詞錯位）
 DLGE 0195D779CE7344E8 / 0,繁,意思错误,MI6 員工{0},"God, no. Just link the result for the archives.",天啊，沒有。只要為了檔案室的加一個結果的連結就好,天啊，沒有。只要把結果的連結存進檔案室就好,原譯語句不通
+DLGE 01A295C90002FD96 / 0,繁,意思错误,龐德,"I'm a glorified hood ornament.
+What could I possibly have to pout about?",我就是個光鮮亮麗的花瓶而已，有什麼好不高興的？,說穿了我就是個車頭立標，有什麼好不高興的？,hood ornament 是車頭立標，龐德扮司機自嘲，原譯丟了車的意象
+DLGE 01A74367E9D6664E / 3,繁,意思错误,員工,"Ivanka, look at me.
+From left to right: fish fork, dinner fork, salad fork.
+Bread plate above with the butter knife facing eleven o'clock.
+It's not rocket science.","伊凡卡，看著我
+從左到右是魚叉、主餐叉、沙拉叉。麵包盤放上方，而且奶油刀要朝著 11 點鐘方向
+這又不是什麼很複雜的學問","伊凡卡，看著我
+從左到右是魚餐叉、主餐叉、沙拉叉。麵包盤放上方，而且奶油刀要朝著 11 點鐘方向
+這又不是什麼很複雜的學問",fish fork 是吃魚用的餐叉，魚叉是捕魚工具
 DLGE 01A780D0222EDA29 / 0,繁,意思错误,平民,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
 DLGE 01AAE083BEF8A4AC / 0,繁,意思错误,海盜{0},That's another one clear. We're ready for the next one.,四號碼頭淨空，準備下一個,又清完一艘，準備下一艘,原文沒有「四號碼頭」
 DLGE 01AB414E8E6DC776 / 1,繁,意思错误,平民,"Sir, I thought I told you, you can't be here.",欸！？你怎麼這麼快就回來了？,先生，我跟您說過了，您不能待在這裡,原譯與英文對不上，應是依舊版台詞翻譯的
 DLGE 01AB414E8E6DC776 / 3,繁,意思错误,平民,"I'm very busy here, can you please leave.",喔，天—— 為什麼你還在這裡？,我這裡很忙，請你離開好嗎,原譯與英文對不上，應是依舊版台詞翻譯的
+DLGE 01B1FCF8F58746A3 / 0,繁,意思错误,辛格,"Yeah. She communicated with Pike on a rotating com protocol,
+and I assume she'll use the same thing with her handler.
+But I got Pike's phone cloned, so it shouldn't be a problem.","對。她之前跟派克聯絡都會定期變換通訊裝置，我猜她跟指揮官也是一樣
+我已經複製了派克的手機，所以應該沒問題","對。她之前跟派克聯絡都會定期變換通訊裝置，我猜她跟上線也是一樣
+我已經複製了派克的手機，所以應該沒問題",handler 指線人的上線，不是指揮官
 DLGE 01B581E29423CE37 / 0,繁,意思错误,龐德,Something tells me this place does not feature on the security budget.,我有預感這個地方沒有列在國防預算裡,我有預感這個地方沒有列在安全預算裡,security budget 是安全預算，不是國防預算
 DLGE 01B5B07BD865E824 / 2,繁,意思错误,格林威,I'd rather not stand here while you take all bloody day.,開心了？,你要拖一整天的話，我可不想在這裡乾站著,原譯與英文對不上，應是依舊版台詞翻譯的
 DLGE 01B67EC685218B22 / 0,繁,意思错误,保全,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
@@ -6092,6 +6190,7 @@ DLGE 01EDC2B02C2A0900 / 8,繁,意思错误,傭兵,You just give me a reason.,投
 DLGE 01F0A886C46DCB8D / 1,繁,意思错误,傭兵,Stand down.,朋友，你這下完蛋了。,退下！,原譯與另一組台詞對調了
 DLGE 01F0A886C46DCB8D / 2,繁,意思错误,傭兵,Surrender yourself.,仔細考慮你下一步要怎麼做。,投降吧！,原譯與另一組台詞對調了
 DLGE 01F0A886C46DCB8D / 3,繁,意思错误,傭兵,Don't move.,你儘管給我個動手的理由。,你不准動。,原譯與另一組台詞對調了
+DLGE 01F0E4EC5570A367 / 0,繁,意思错误,龐德,"I need to make her call her handler for this to work, right Singh?",我得想辦法讓她打給她的指揮官才行，對吧，辛格？,我得想辦法讓她打給她的上線才行，對吧，辛格？,handler 指線人的上線，不是指揮官
 DLGE 01F17ADD324DA309 / 0,繁,意思错误,平民,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
 DLGE 01F18E7A952AF2D1 / 0,繁,意思错误,保全,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
 DLGE 01F5D9DEA3B6E611 / 0,繁,意思错误,平民,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
@@ -6108,8 +6207,7 @@ LOCR 011B8BA546DF6F29 / 05ED6BD9,繁,意思错误,,"Eliminate all hostiles, be a
 LOCR 011E1D540ED7C499 / 9B4243B9,繁,意思错误,,Icecap-tain,冰冠隊長,冰山船長,挑戰名：ice + captain 的雙關，條件是駕快艇借冰山起跳
 LOCR 011E1D540ED7C499 / F837E56F,繁,意思错误,,Takedown 3 Webb guards from above in the Utility space.,從公共區域的上方擊倒三名韋伯的警衛,在公共區域從上方擊倒三名韋伯的警衛,from above 修飾「擊倒」，不是修飾地點
 LOCR 012BEB206C0B1897 / D1576E47,繁,意思错误,,Find a way to get to the security room on the first floor of the east wing.,設法抵達東側一樓的保全監控室。,設法抵達東側二樓的保全監控室。,英式 first floor 是二樓；同一房間的另一條提示寫的是 upper floor
-LOCR 012FE9B5D6943262 / 123F8FD2,繁,意思错误,,Complete an Operations Mission dressed in the White and Black Tuxedo.,穿著燕尾服完成任務。,穿著無尾禮服完成任務。,tuxedo 是無尾禮服，不是燕尾服
-LOCR 0133F8407AD41C5B / 5DEB62E8,繁,意思错误,,Bond impersonates Pike and successfully makes her call her handler. The recruits are informed that extraction will take place outside the club in 2 minutes.,龐德假扮成派克，並成功誘使她打給她的指揮官。新人們接獲通知，必須在 2 分鐘內於夜店外撤離。,龐德假扮成派克，並成功誘使她打給她的上線。新人們接獲通知，必須在 2 分鐘內於夜店外撤離。,handler 指派克的上線，不是指揮官
+LOCR 0133F8407AD41C5B / 5DEB62E8,繁,意思错误,,Bond impersonates Pike and successfully makes her call her handler. The recruits are informed that extraction will take place outside the club in 2 minutes.,龐德假扮成派克，並成功誘使她打給她的指揮官。新人們接獲通知，必須在 2 分鐘內於夜店外撤離。,龐德假扮成派克，並成功誘使她打給她的上線。新人們接獲通知，必須在 2 分鐘內於夜店外撤離。,handler 指線人的上線，不是指揮官
 LOCR 0135785354E4C414 / 18A06B76,繁,意思错误,,Only lie to Greenway when Bond is strapped to the polygraph.,只在龐德被綁在測謊機上時才向格林威說謊。,龐德被綁在測謊機上接受格林威問話時，每題都選擇說謊。,條件是測謊時每題都選說謊，不是「只在測謊時說謊」
 LOCR 0135785354E4C414 / 486DFAC5,繁,意思错误,,"Complete ""Something to prove"" and ""White flag"".",完成「有所證明」和「白旗」,完成「證明自己」和「白旗」,引用的挑戰名隨標題更正
 LOCR 0135785354E4C414 / CC263290,繁,意思错误,,Something to prove,有所證明,證明自己,挑戰名：指「要證明自己」，原譯不通
@@ -6121,13 +6219,17 @@ LOCR 014DF438F45FCCF3 / B4FEFD71,繁,意思错误,,Use a disguise inside the Sco
 LOCR 014DF8359D8104B3 / AB69B29F,繁,意思错误,,Pills,藥品與肉品,藥丸,與更正後的描述一致
 LOCR 014DF8359D8104B3 / C2E128A1,繁,意思错误,,A vast selection of pills that deliver an equally vast assortment of highs and lows.,各式各樣的藥品與肉品，包括羊肉、駱駝肉、山羊肉和牛肉。,各式各樣的藥丸，帶來的亢奮與低落也同樣五花八門。,原譯是另一件物品（肉類）的描述
 LOCR 0150E1E74D041BAA / 1FD985EB,繁,意思错误,,Move {ES_MoveLeft/ES_MoveRight/NoGesture} back and forth to swing.,前後移動 {ES_MoveLeft/ES_MoveRight/NoGesture} 擺盪。,來回移動 {ES_MoveLeft/ES_MoveRight/NoGesture} 擺盪。,按鍵是左右方向，back and forth 指來回，不是「前後」
+LOCR 0150E1E74D041BAA / 53C472B3,繁,意思错误,,Stay out of view of security cameras to avoid detection.,避免監視攝影機監控的區域，一旦觸發攝影機，增援將會前來。,避開監視攝影機的視野，以免被發現。,原譯是另一條提示的內容，與英文對不上
 LOCR 0150E1E74D041BAA / 60E0E2EF,繁,意思错误,,Stay out of view of security cameras to avoid detection.,避免進入監視攝影機的視野範圍內，否則它會呼叫增援。,避開監視攝影機的視野，以免被發現。,譯文是舊版說明，與現在的原文不符
 LOCR 0150E1E74D041BAA / 7439E381,繁,意思错误,,Enemies can call for reinforcements. Interrupt before the timer ends.,注意敵人頭上的這種圖示。計量條歸零時，他們會呼叫增援。,敵人可能會呼叫增援，請在倒數結束前打斷。,譯文是舊版說明，與現在的原文不符
 LOCR 015CD893E736768A / B3C33A80,繁,意思错误,,The jammer is down. Gadgets are back. Gloves are off.,干擾器失效了，裝置又能用了。 手套已經脫下。,干擾器失效了，裝置又能用了。不用再手下留情了。,The gloves are off 是慣用語，意為不再手下留情
 LOCR 016A34D8F646BA50 / 1A4B2A88,繁,意思错误,,Museum security,肯辛頓,博物館保全區,Museum security 是博物館保全區，不是「肯辛頓」
 LOCR 0176E1681A20FE24 / 3F2839CF,繁,意思错误,,Hack polygraph,駭客測謊儀,駭入測謊儀,Hack 是動詞「駭入」，不是「駭客」
 LOCR 01815574989C4717 / AAAA6912,繁,意思错误,,An official Webb R&D snow globe populated by a flock of surprised-looking penguins.,"냉전 시기 영국 국방부가 왕립 해군의 폴라리스 잠수함 함대를 통신 및 지휘 조정하는 데 사용했던 자동 표적 공격 통신 장치로, 현재는 파손된 상태다. 수십 년 동안 물속에 잠겨 있었던 것으로 보인다.",韋伯研發中心的官方雪花球，裡面有一群看起來很驚訝的企鵝。,原譯是另一件物品的韓文說明
+LOCR 0186AC07B4F4058C / 34869AA4,繁,意思错误,,Tackle an enemy over a ledge,將敵人從窗台推下去,擒抱敵人，將其從高處推下,ledge 是高處邊緣，不是窗台
 LOCR 0186AC07B4F4058C / 75406890,繁,意思错误,,Complete your training as a recruit in Malta,在馬爾他完成新兵訓練,在馬爾他完成新人訓練,recruit 指 00 計畫的新人，不是軍隊新兵
+LOCR 0186AC07B4F4058C / 9C328314,繁,意思错误,,Short fuse,保險絲過短,一點就著,挑戰名：short fuse 雙關「引信短」和「脾氣火爆」，不是保險絲
+LOCR 0186AC07B4F4058C / EFFF9EF4,繁,意思错误,,I expect you to die,我希望你死,我要你死,挑戰名：出自《金手指》台詞，expect 在這裡不是「希望」
 LOCR 018D94E35C8F5183 / 06695C67,繁,意思错误,,"Black satin tuxedo with matching vest, fitted white dress shirt and silk bow-tie.",黑色緞面燕尾服搭配同色背心、合身白色襯衫和絲質蝴蝶結。,黑色緞面無尾禮服搭配同色背心、合身白色襯衫和絲質蝴蝶結。,tuxedo 是無尾禮服，不是燕尾服
 LOCR 018D94E35C8F5183 / 0D6A6280,繁,意思错误,,A black and gold satin tuxedo jacket with black pants and white dress shirt.,黑金緞面燕尾服外套，搭配黑色褲子和白色襯衫。,黑金緞面無尾禮服外套，搭配黑色褲子和白色襯衫。,tuxedo 是無尾禮服，不是燕尾服
 LOCR 018D94E35C8F5183 / 273E4F6C,繁,意思错误,,A uniform and dress cap belonging to a Royal Navy Commander.,皇家海軍指揮官制服與軍帽。,皇家海軍中校制服與軍帽。,Commander 是海軍軍銜「中校」
@@ -6148,6 +6250,7 @@ LOCR 01B4B8D71B46C3B8 / 129A3773,繁,意思错误,,Intimate,貼心,低音量,Int
 LOCR 01B4B8D71B46C3B8 / 3FF1E15F,繁,意思错误,,Adjust the opacity of the background behind the text.,調整文字背景的透明度。,調整文字背景的不透明度。,opacity 是「不透明度」，與透明度正好相反
 LOCR 01B4B8D71B46C3B8 / 4DB53FDC,繁,意思错误,,Adjust the opacity of the background behind the text for items of this type.,調整此類型項目文字背景的透明度。,調整此類型項目文字背景的不透明度。,opacity 是「不透明度」，與透明度正好相反
 LOCR 01B4B8D71B46C3B8 / A254BB99,繁,意思错误,,"Cinematic: full dynamic range with no additional compression. Recommended for home entertainment systems/surround sound systems.<br/><br/>Normal: dynamic range compression making the loudest sounds quieter. Recommended for full range speakers in quiet environments.<br/><br/>Intimate: a large amount of dynamic range compression, making all sounds perceivable at a lower volume. Recommended for small TV speakers, earbuds, noisy environments or night mode.<br/><br/>Dynamic range is the difference in volume between the loudest and quietest sound.",劇院模式：完整動態範圍，無額外壓縮。適用於家庭娛樂系統／環繞音響。<br/><br/>一般模式：動態範圍壓縮，使最響亮的聲音變得較小聲。適合在安靜環境使用全頻喇叭。<br/><br/>貼心模式：大量動態範圍壓縮，讓所有聲音在音量較低時仍能清楚辨識。適用於小型電視喇叭、耳塞式耳機、嘈雜環境或夜間模式。<br/><br/>動態範圍代表最大與最小音量之間的差距。,劇院模式：完整動態範圍，無額外壓縮。適用於家庭娛樂系統／環繞音響。<br/><br/>一般模式：動態範圍壓縮，使最響亮的聲音變得較小聲。適合在安靜環境使用全頻喇叭。<br/><br/>低音量模式：大量動態範圍壓縮，讓所有聲音在音量較低時仍能清楚辨識。適用於小型電視喇叭、耳塞式耳機、嘈雜環境或夜間模式。<br/><br/>動態範圍代表最大與最小音量之間的差距。,Intimate 指低音量收聽，「貼心」不通
+LOCR 01B83ECB108C9A33 / 920D218B,繁,意思错误,,What are those scanners?,評論掃描機,那些掃描器是做什麼的？,原譯與英文對不上，應是依舊版文本翻譯的
 LOCR 01C0C1B187439F99 / 641DE686,繁,意思错误,,The keycard for the workshop's server room.,可開啟工作室內門鎖的門禁卡。,工作室伺服器機房的門禁卡。,是工作室裡伺服器機房的門禁卡，不是工作室的門
 LOCR 01C0C1B187439F99 / 6DABAAAD,繁,意思错误,,Server room keycard,工作室門禁卡,伺服器機房門禁卡,Server room 是伺服器機房，不是工作室
 LOCR 01C86A4727BCAB1F / 22E1B5D5,繁,意思错误,,The runner,衝鋒者,飛毛腿,挑戰名：條件是 3 分鐘內完成，指跑得快，不是「衝鋒」
@@ -6297,7 +6400,8 @@ DLGE 01BEE112591E3BE0 / 5,繁,内容遗漏,格林威,"If I have to tell M that D
 DLGE 01F2BFBA1FAAC06B / 1,繁,内容遗漏,龐德,Stress testing. The most destructive tools in Q-Lab at my disposal. What could possibly go wrong?,壓力測試。Q 實驗室中我能動用的破壞力最強的工具,壓力測試。Q 實驗室中我能動用的破壞力最強的工具。還能出什麼事呢？,漏譯 What could possibly go wrong?
 DLGE 01F8CE7CD40465B2 / 2,繁,内容遗漏,保全,"Right... Well, you better get out of here.",找不到 WAV 檔,好吧……你最好趕快離開,原譯是預留文字「找不到 WAV 檔」
 LOCR 01179467BC0E9F2F / 755FDDD7,繁,内容遗漏,,"In this game you will encounter a variety of visual effects (including but not limited to: strobing light effects, red flashing lights, contrasting patterns, etc.) that can provoke seizures or loss of consciousness in a small percentage of people. These effects can cause seizures in individuals who have no history of prior seizures or epilepsy.<br><br>If you or someone in your family has ever displayed symptoms of epilepsy in the presence of flashing lights, please consult your physician before playing 007 First Light. <br><br>If you experience any of the following symptoms whilst playing: dizziness, altered vision, eye or muscle twitches, loss of awareness, disorientation, any involuntary movement, or convulsions - stop and seek medical attention immediately.<br><br>Tips that may reduce epileptic seizures and other health concerns:<br>- Play in a well-lit room.<br>- Keep your eyes as far away as possible from the screen.<br>- Take regular breaks during play sessions.<br>- Avoid playing when drowsy or fatigued.",在本遊戲中，你將會遇到各種視覺效果（例如閃爍的光效和紅色閃光燈），這可能會在少數人中引發癲癇發作或失去意識。即使是沒有這些病史的人，也可能會因這些效果而引發癲癇。<br><br>如果你或你的家人曾在閃光燈下出現癲癇症狀，請在玩《007 初露鋒芒》之前先諮詢醫生。<br><br>如果你在遊玩時出現以下任何症狀：頭暈、視力改變、眼睛或肌肉抽搐、意識喪失、方向感喪失、任何不自主動作或抽搐——請立即停止並尋求醫療幫助。<br><br>以下提示可減少癲癇發作及其他健康問題：<br>- 在光線良好的房間中遊玩。<br>- 盡量保持眼睛遠離螢幕。<br>- 遊玩期間定時休息。<br>- 避免在困倦或疲勞時遊玩。,在本遊戲中，你將會遇到各種視覺效果（包括但不限於：頻閃光效、紅色閃光燈、對比圖案等），這可能會在少數人中引發癲癇發作或失去意識。即使是沒有這些病史的人，也可能會因這些效果而引發癲癇。<br><br>如果你或你的家人曾在閃光燈下出現癲癇症狀，請在玩《007 初露鋒芒》之前先諮詢醫生。<br><br>如果你在遊玩時出現以下任何症狀：頭暈、視力改變、眼睛或肌肉抽搐、意識喪失、方向感喪失、任何不自主動作或抽搐——請立即停止並尋求醫療幫助。<br><br>以下提示可減少癲癇發作及其他健康問題：<br>- 在光線良好的房間中遊玩。<br>- 盡量保持眼睛遠離螢幕。<br>- 遊玩期間定時休息。<br>- 避免在困倦或疲勞時遊玩。,補譯「包括但不限於」與「對比圖案」
-LOCR 012FE9B5D6943262 / A812961C,繁,内容遗漏,,Grab rush two enemies over a ledge.,衝刺並擒抱2名敵人到懸崖邊上。,用抓攫衝刺將 2 名敵人推下懸崖。,漏譯 over：是把敵人推下懸崖，不只是推到懸崖邊
+LOCR 012FE9B5D6943262 / 123F8FD2,繁,内容遗漏,,Complete an Operations Mission dressed in the White and Black Tuxedo.,穿著燕尾服完成任務。,穿著黑白無尾禮服完成一次作戰任務。,漏譯「黑白」和「作戰任務」；tuxedo 是無尾禮服
+LOCR 012FE9B5D6943262 / A812961C,繁,内容遗漏,,Grab rush two enemies over a ledge.,衝刺並擒抱2名敵人到懸崖邊上。,用抓攫衝刺將 2 名敵人從高處推下。,漏譯 over：是把敵人從高處推下；ledge 不一定是懸崖
 LOCR 014CDB0958151969 / 81DD7187,繁,内容遗漏,,Range Rover,Range Rover,荒原路華,Range Rover 是荒原路華，與物品說明統一
 LOCR 018D94E35C8F5183 / E06D9749,繁,内容遗漏,,A bold off-white wool mohair tuxedo and slim fit poplin evening shirt.,大膽的米白色提花羊毛緞面無尾禮服。,大膽的米白色馬海毛羊毛無尾禮服，搭配修身府綢晚禮服襯衫。,wool mohair 是馬海毛羊毛；也漏了襯衫
 LOCR 0192B79AAABA4790 / 4AA52C53,繁,内容遗漏,,Eliminate the last opponents while using Focus to complete the course,消滅最後的對手以完成課程,使用專注消滅最後的對手以完成課程,漏譯「使用專注」
@@ -6318,6 +6422,17 @@ Dare say we'll save a pretty penny on all those subscriptions.","其實，這種
 我敢說這下可以省下不少訂閱費","其實，這種禁慾生活我越來越習慣了
 我甚至開始聽有聲書，奈傑爾也迷上了騎單車
 我敢說這下可以省下不少訂閱費",聽有聲書的是說話人自己，騎車的才是奈傑爾
+DLGE 011C34C78F8EF27F / 0,繁,不统一,伊索拉,"Eggs and omelets, James. I'll meet you up top.",詹姆士，有得必有失。我在上面等你,成大事必有犧牲，詹姆士。我在上面等你,Eggs and omelets 意為成事必有代價；兩句統一
+DLGE 012188DEC87FD6CC / 0,繁,不统一,龐德,"I get it. Eggs and omelets.
+THEIA saves more lives than it destroys.
+The real crime would be to shut it down.
+No, wait... almost sounds convincing.","我懂了。為了做蛋包飯總得打破幾顆蛋。
+忒伊亞拯救的生命比摧毀的多。
+真正的罪過是把它關掉。
+等等... 連我都差點被說服了","我懂了。成大事必有犧牲。
+忒伊亞拯救的生命比摧毀的多。
+真正的罪過是把它關掉。
+等等……連我都差點被說服了",Eggs and omelets 意為成事必有代價；兩句統一
 DLGE 017E5D61CD27B6E8 / 0,繁,不统一,MI6 員工{0},"Sir Nicholas.
 Yeah, the Foreign Secretary gave him the grand tour.
 Q didn't seem overly excited.","是尼可拉斯「爵士」。
@@ -6352,6 +6467,8 @@ LOCR 018D94E35C8F5183 / 2B279D1C,繁,不统一,,Resource swap upgrade - Dart pho
 LOCR 018D94E35C8F5183 / 2DF44A42,繁,不统一,,Resource swap upgrade - Shockwave camera,資源變更升級 - 衝擊波,資源切換升級 - 衝擊波攝影機,Resource swap upgrade 統一為「資源切換升級」；也漏了「攝影機」
 LOCR 018D94E35C8F5183 / 47626AED,繁,不统一,,Power increase upgrade - Flash mine,爆破升級威力,威力提升升級 - 閃光地雷,與同名升級「威力提升升級 - 閃光地雷」統一
 LOCR 018D94E35C8F5183 / C2573057,繁,不统一,,"Q-Lab TAC SIM modified standard service pistol issued to 00 recruits. Extremely easy to conceal in the field, and modified for precision shooting, which is exactly why it’s considered Bond’s preferred sidearm.",改良的標準制式手槍，配發給00新兵。在野外極易隱藏，並經過精準射擊改裝，這正是它被視為龐德首選配槍的原因。,改良的標準制式手槍，配發給00 新人。在野外極易隱藏，並經過精準射擊改裝，這正是它被視為龐德首選配槍的原因。,recruit 統一為「新人」
+LOCR 0196341B19836B90 / CE9560F8,繁,不统一,,"A NIGHT OUT, LONDON",外出之夜，倫敦,狂歡夜，倫敦,其他各處章節名都作「狂歡夜」
+LOCR 0196341B19836B90 / D88B7DFC,繁,不统一,,A NIGHT OUT,外出之夜,狂歡夜,其他各處章節名都作「狂歡夜」
 LOCR 019ACD7BF6EEE5FD / 4E7FE923,繁,不统一,,Disarm finisher,繳械處決,解除武裝終結技,Disarm finisher 統一為「解除武裝終結技」
 LOCR 019ACD7BF6EEE5FD / 89D7D11B,繁,不统一,,"Urgent threat to prioritise. During melee combat, use guard break combos and advanced combos with grab and grab rush actions. Or parry their entire combo for an opening. In an armed encounter, take them out as a priority and avoid ending up in close combat with them.",需優先處理的強大威脅。在近戰中，使用破防連擊，以及結合抓攫與抓攫衝鋒的進階連擊。你也可招架敵人的完整連擊以製造破綻。如持有武器，請將特種兵列為首要需消滅的目標，並避免與其近戰搏鬥。,需優先處理的強大威脅。在近戰中，使用破防連擊，以及結合抓攫與抓攫衝刺的進階連擊。你也可招架敵人的完整連擊以製造破綻。如持有武器，請將特種兵列為首要需消滅的目標，並避免與其近戰搏鬥。,Grab rush 統一為「抓攫衝刺」
 LOCR 019ACD7BF6EEE5FD / C4242A84,繁,不统一,,"Instinct to lure, bluff and focus is acquired by finding intel, clearing objectives and taking down enemies.",收集情報、完成目標與擊倒敵人都能取得直覺，以用來引誘、唬弄敵人，或進入專注。,收集情報、完成目標與擊倒敵人都能取得行動力，以用來引誘、唬弄敵人，或進入專注。,Instinct 統一為「行動力」
@@ -6364,6 +6481,14 @@ LOCR 01FAB37E89190CAE / 803B8E8C,繁,不统一,,Grab rush,衝刺擒抱,抓攫衝
 LOCR 01FCF539E9086143 / 75C4D5D8,繁,不统一,,Instinct,直覺,行動力,Instinct 統一為「行動力」
 LOCR 01FCF539E9086143 / A3952AF2,繁,不统一,,In at the deep end,陷入困境,深入險境,任務名 In at the deep end 統一為「深入險境」
 LOCR 01FFEE5A764E6863 / B3F0B333,繁,不统一,,A report listing the recruits' test results in basic training. Cressida tops the list.,一份列出新兵基礎訓練測試成績的報告。克蕾希妲名列榜首。,一份列出新人基礎訓練測試成績的報告。克蕾希妲名列榜首。,recruit 統一為「新人」
+DLGE 01059E6506E7BC36 / 0,繁,音效标注,克蕾希妲,[Earpiece chatter],（耳機雜音）,[耳機雜音],音效註釋統一用方括號
+DLGE 0112EF46ECEDC58F / 0,繁,音效标注,MI6 員工{0},[Whispers],（聽不清的耳語）,[聽不清的耳語],音效註釋統一用方括號
+DLGE 014C4DBE00F3D446 / 6,繁,音效标注,平民,"Out of battery? I'll strangle my assistant.
+Susan, you had one job...",沒電了？我一定要掐死我的助理。（碎念）蘇珊，你連這點小事都辦不好...,沒電了？我一定要掐死我的助理。蘇珊，你連這點小事都辦不好……,原文沒有「（碎念）」這條註釋
+DLGE 015934AF79E67DD5 / 0,繁,音效标注,敵人,[Speaking in Serbian],（塞爾維亞語）,[塞爾維亞語],音效註釋統一用方括號
+DLGE 01970E9382EE7DAE / 0,繁,音效标注,潘森比,"Ahem. Don't you have somewhere you need to be, Bond?",（咳咳）龐德，你不是有地方要去嗎？,咳咳，龐德，你不是有地方要去嗎？,Ahem 是台詞裡的清嗓聲，不是註釋
+DLGE 019D901DE5C1BCEF / 0,繁,音效标注,達米安,[Laughs],（笑）,[笑],音效註釋統一用方括號
+DLGE 01C001257C39341E / 0,繁,音效标注,MI6 員工{0},[Whispers],（聽不清的耳語）,[聽不清的耳語],音效註釋統一用方括號
 DLGE 01BC1DA4C6B4055C / 0,繁,错别字,員工,There! American0?,"有了！
 AmericanO？","有了！
 American0？",英文是數字 0，不是字母 O
@@ -6627,7 +6752,7 @@ DLGE 01471C6693B9B810 / 0,繁,标点,龐德,"M's making a mistake.
 She needs to issue a full-scale mole hunt, top to bottom.
 If there's a breach—","M 犯了錯誤
 她必須全面搜查內奸，從上到下 如果有人洩密──","M 犯了錯誤
-她必須全面搜查內奸，從上到下，如果有人洩密──",以空格代替逗號，改為「，」
+她必須全面搜查內奸，從上到下，如果有人洩密——",以空格代替逗號，改為「，」
 DLGE 01502DCDD9D2AE1A / 0,繁,标点,空降特勤團{0},"Can't say I mind a little outing.
 Been stuck on ship a week and a half now.",說真的，我不介意出任務 我困在船上已經有十天了,說真的，我不介意出任務，我困在船上已經有十天了,以空格代替逗號，改為「，」
 DLGE 0152BBF9185DCD32 / 0,繁,标点,格林威,"Right... I forgot.
@@ -6730,7 +6855,7 @@ Signed R. Kovac, Chief of Security.""","飯店管理部門公告：
 
 「全體員工注意，嚴禁在牆外窗台上逗留，尤其在撲克之夜後（說的就是你）。此類魯莽行為不但可能侵犯賓客隱私，更會構成嚴重的安全風險。再犯者將立即開除。
 
-──安全部經理 R. 科瓦奇」",引號統一為「」
+——安全部經理 R. 科瓦奇」",引號統一為「」
 DLGE 01000E93D05D5D9D / 0,繁,省略号,龐德,Right...,這樣子啊...,這樣子啊……,刪節號統一為「……」
 DLGE 01002256556FA8FE / 0,繁,省略号,龐德,M! Listen to me. I've no part in this...,M！聽我說。我跟這件事無關...,M！聽我說。我跟這件事無關……,刪節號統一為「……」
 DLGE 01004E825E060163 / 1,繁,省略号、多余空格,平民,Huh? Erm... maybe my colleague could help with that.,啊？呃... 或許我的同事幫得上忙。,啊？呃……或許我的同事幫得上忙。,刪節號統一為「……」；刪去全形標點前後的空格
@@ -7201,16 +7326,6 @@ DLGE 01213FE51E0C535D / 0,繁,省略号、多余空格,賓客{0},"And they liste
 對啦，你就是有那種氣場。很禪，但又很辣……辣爆了",刪節號統一為「……」；刪去全形標點前後的空格
 DLGE 0121490FC37F961D / 0,繁,省略号,龐德,Now there's an idea...,這倒是個不錯的主意...,這倒是個不錯的主意……,刪節號統一為「……」
 DLGE 01214A68E089BFB8 / 1,繁,省略号,平民,I must insist...,我必須堅持請你離開...,我必須堅持請你離開……,刪節號統一為「……」
-DLGE 012188DEC87FD6CC / 0,繁,省略号、多余空格,龐德,"I get it. Eggs and omelets.
-THEIA saves more lives than it destroys.
-The real crime would be to shut it down.
-No, wait... almost sounds convincing.","我懂了。為了做蛋包飯總得打破幾顆蛋。
-忒伊亞拯救的生命比摧毀的多。
-真正的罪過是把它關掉。
-等等... 連我都差點被說服了","我懂了。為了做蛋包飯總得打破幾顆蛋。
-忒伊亞拯救的生命比摧毀的多。
-真正的罪過是把它關掉。
-等等……連我都差點被說服了",刪節號統一為「……」；刪去全形標點前後的空格
 DLGE 01218E8258AF5668 / 0,繁,省略号,平民,So getting back to it...,言歸正傳...,言歸正傳……,刪節號統一為「……」
 DLGE 01218E8258AF5668 / 2,繁,省略号,平民,Let me finish what I was saying...,讓我把話說完...,讓我把話說完……,刪節號統一為「……」
 DLGE 01218E8258AF5668 / 3,繁,省略号,平民,Jumping back to my thought...,回到剛才的想法...,回到剛才的想法……,刪節號統一為「……」
@@ -7757,8 +7872,6 @@ DLGE 014C3C185E356939 / 3,繁,省略号、多余空格,阿里,Uh... my head is p
 DLGE 014C4DBE00F3D446 / 0,繁,省略号、多余空格,平民,"Out of battery? But...
 I charged it this morning.",沒電了？但... 我今天早上才剛充滿電,沒電了？但……我今天早上才剛充滿電,刪節號統一為「……」；刪去全形標點前後的空格
 DLGE 014C4DBE00F3D446 / 3,繁,省略号、多余空格,平民,Hey... did something just suck all my battery?,喂... 剛剛是不是有什麼東西把我的電全吸光了？,喂……剛剛是不是有什麼東西把我的電全吸光了？,刪節號統一為「……」；刪去全形標點前後的空格
-DLGE 014C4DBE00F3D446 / 6,繁,省略号,平民,"Out of battery? I'll strangle my assistant.
-Susan, you had one job...",沒電了？我一定要掐死我的助理。（碎念）蘇珊，你連這點小事都辦不好...,沒電了？我一定要掐死我的助理。（碎念）蘇珊，你連這點小事都辦不好……,刪節號統一為「……」
 DLGE 014C61A19CE89815 / 1,繁,省略号、多余空格,平民,Please... Sir. Keep moving. Thank you.,拜託... 先生。請繼續走。謝謝。,拜託……先生。請繼續走。謝謝。,刪節號統一為「……」；刪去全形標點前後的空格
 DLGE 014C9802D7A4CDB4 / 3,繁,省略号、多余空格,門羅,Why are we not moving?,呃... 停在這裡做什麼？,呃……停在這裡做什麼？,刪節號統一為「……」；刪去全形標點前後的空格
 DLGE 014D49D7A6F459F1 / 0,繁,省略号,保全,I thought I told you...,明明跟你說過了...,明明跟你說過了……,刪節號統一為「……」
@@ -7822,7 +7935,7 @@ DLGE 0150EA3868D2E9FA / 0,繁,省略号、间隔号,韋伯保全,"Ah, David Some
 Here you... are?","啊，大衛・薩默塞特，
 這是你......？","啊，大衛·薩默塞特，
 這是你……？",刪節號統一為「……」；人名間隔號統一為「·」
-DLGE 0150F97EB0A0B9B9 / 0,繁,省略号、多余空格,賓客{0},"But I went to this retreat where the guide showed us
+DLGE 0150F97EB0A0B9B9 / 0,繁,省略号、多余空格、破折号,賓客{0},"But I went to this retreat where the guide showed us
 how nature can just bring us perspective.
 It just... exists... on a whole different schedule from ours.
 Eternal. Compared to that, what are our endeavours, really?
@@ -7834,8 +7947,8 @@ With depth.","但我去過一個靜修營，導遊告訴我們大自然如何能
 相較之下，我們的努力算什麼？微不足道。我知道，這很難理解──
 特別是當你很有野心、很成功──真的很拼的時候。但你得平衡這一切，用深度","但我去過一個靜修營，導遊告訴我們大自然如何能讓我們看清一切
 它只是……存在……在一個與我們完全不同的時間表上，永恆
-相較之下，我們的努力算什麼？微不足道。我知道，這很難理解──
-特別是當你很有野心、很成功──真的很拼的時候。但你得平衡這一切，用深度",刪節號統一為「……」；刪去全形標點前後的空格
+相較之下，我們的努力算什麼？微不足道。我知道，這很難理解——
+特別是當你很有野心、很成功——真的很拼的時候。但你得平衡這一切，用深度",刪節號統一為「……」；刪去全形標點前後的空格；破折號統一為「——」
 DLGE 0151108CAE7A6C1B / 0,繁,省略号、多余空格,平民,"Um... Mr. Morgan, but...",呃... 摩根先生有來，但...,呃……摩根先生有來，但……,刪節號統一為「……」；刪去全形標點前後的空格
 DLGE 0151394B47A207D4 / 0,繁,省略号、多余空格,平民,But... Aw hell!,可是... 真該死！,可是……真該死！,刪節號統一為「……」；刪去全形標點前後的空格
 DLGE 0151565AB2919C95 / 0,繁,省略号、多余空格,金斯利,"Command... Bond has abandoned his post.
@@ -8287,7 +8400,7 @@ You beat Aadan at his game. How did he take it?","賈哈里之寶... 貨真價�
 DLGE 017C34E606E0AA7B / 1,繁,省略号,平民,Mr! Can you just...,先生！你能不能就...,先生！你能不能就……,刪節號統一為「……」
 DLGE 017C4D12A2E21B9B / 0,繁,省略号、多余空格,平民,Um... I didn't see anybody.,呃... 我誰都沒看到。,呃……我誰都沒看到。,刪節號統一為「……」；刪去全形標點前後的空格
 DLGE 017C524FCB63BF55 / 0,繁,省略号、多余空格,平民,Um... okay then. You can have a look.,呃... 好吧，你自己看看吧。,呃……好吧，你自己看看吧。,刪節號統一為「……」；刪去全形標點前後的空格
-DLGE 017CB0CF577A82EB / 0,繁,省略号、多余空格、间隔号,賓客{0},"This lounge chair... it feels like it was made for me.
+DLGE 017CB0CF577A82EB / 0,繁,省略号、多余空格、间隔号、破折号,賓客{0},"This lounge chair... it feels like it was made for me.
 And the sun... it's just the right amount of warm.
 And above all, you, Mrs Quintana de la Rosa.
 The only thing I'd change...","這張躺椅... 感覺是為我量身打造的
@@ -8295,8 +8408,8 @@ The only thing I'd change...","這張躺椅... 感覺是為我量身打造的
 最重要的是–– 你，金塔納・德拉羅薩夫人
 我唯一想改變的是...","這張躺椅……感覺是為我量身打造的
 還有這陽光……正好溫暖
-最重要的是–– 你，金塔納·德拉羅薩夫人
-我唯一想改變的是……",刪節號統一為「……」；刪去全形標點前後的空格；人名間隔號統一為「·」
+最重要的是—— 你，金塔納·德拉羅薩夫人
+我唯一想改變的是……",刪節號統一為「……」；刪去全形標點前後的空格；人名間隔號統一為「·」；破折號統一為「——」
 DLGE 017CDF8272D457D5 / 0,繁,省略号、多余空格,傭兵,Err... You can't be back here.,呃... 這裡你不能來。,呃……這裡你不能來。,刪節號統一為「……」；刪去全形標點前後的空格
 DLGE 017CFF09941BAD6D / 0,繁,省略号、多余空格,平民,But... Aw hell!,可是... 該死！,可是……該死！,刪節號統一為「……」；刪去全形標點前後的空格
 DLGE 017D591A9A10FECD / 2,繁,省略号,平民,Oh... you. Did you get lost again already?,喔......是你。你又迷路了嗎？,喔……是你。你又迷路了嗎？,刪節號統一為「……」
@@ -9182,8 +9295,8 @@ DLGE 01BE9D40500280DD / 0,繁,省略号、多余空格,龐德,There... She's goi
 DLGE 01BEBA76B4032FE9 / 0,繁,省略号、多余空格,辛格,Nope. First time.,呃... 沒有，是第一次,呃……沒有，是第一次,刪節號統一為「……」；刪去全形標點前後的空格
 DLGE 01BEBBD67043913B / 3,繁,省略号、多余空格,曼妮潘妮,Nhh... Ah...,唔... 啊...,唔……啊……,刪節號統一為「……」；刪去全形標點前後的空格
 DLGE 01BEBBD67043913B / 5,繁,省略号,曼妮潘妮,Ah...,啊...,啊……,刪節號統一為「……」
-DLGE 01BEBBD67043913B / 6,繁,省略号,曼妮潘妮,What– ugh...,什麼──呃...,什麼──呃……,刪節號統一為「……」
-DLGE 01BEBBD67043913B / 8,繁,省略号,曼妮潘妮,Uhh– ugh...,呃──唔...,呃──唔……,刪節號統一為「……」
+DLGE 01BEBBD67043913B / 6,繁,省略号、破折号,曼妮潘妮,What– ugh...,什麼──呃...,什麼——呃……,刪節號統一為「……」；破折號統一為「——」
+DLGE 01BEBBD67043913B / 8,繁,省略号、破折号,曼妮潘妮,Uhh– ugh...,呃──唔...,呃——唔……,刪節號統一為「……」；破折號統一為「——」
 DLGE 01BEBCBA199B59EE / 3,繁,省略号、多余空格,平民,"Oh... still confused, sir?",喔... 還在困惑嗎，先生？,喔……還在困惑嗎，先生？,刪節號統一為「……」；刪去全形標點前後的空格
 DLGE 01BEE4277427E270 / 0,繁,省略号、多余空格,保全,"Slippery bastard... Yeah, he’s about. White too.",狡猾的混蛋... 有，他就在附近，懷特也是。,狡猾的混蛋……有，他就在附近，懷特也是。,刪節號統一為「……」；刪去全形標點前後的空格
 DLGE 01BF18B9ACB55E5B / 0,繁,省略号,格林威,Of course he was.,他當然有啦...,他當然有啦……,刪節號統一為「……」
@@ -9644,13 +9757,13 @@ DLGE 01E89B199FC885A9 / 0,繁,省略号,平民,"Well, interruptions aside...",�
 DLGE 01E89B199FC885A9 / 2,繁,省略号、多余空格,平民,"So, where were we... Oh yes...",所以，剛才說到哪... 噢對了...,所以，剛才說到哪……噢對了……,刪節號統一為「……」；刪去全形標點前後的空格
 DLGE 01E89B199FC885A9 / 3,繁,省略号,平民,Sorry about that. Anyway...,抱歉。總之...,抱歉。總之……,刪節號統一為「……」
 DLGE 01E8AF4410B13601 / 0,繁,省略号,建築 AI,1...,一...,一……,刪節號統一為「……」
-DLGE 01E96D1276317C7E / 0,繁,省略号、多余空格,擂台負責人,"Ladies and gentlemen!
+DLGE 01E96D1276317C7E / 0,繁,省略号、多余空格、破折号,擂台負責人,"Ladies and gentlemen!
 All the way from the streets of London, please put your blood-stained hands together for our newest challenger --
 the Duke of Damage, The Monarch of Mayhem... The Soon to Be Dead, Tourist!","各位女士先生！
 遠從倫敦街頭而來，請大家用你們沾滿鮮血的雙手，為我們最新一位挑戰者喝采──
 破壞公爵、混亂君主... 即將殞命的觀光客！","各位女士先生！
-遠從倫敦街頭而來，請大家用你們沾滿鮮血的雙手，為我們最新一位挑戰者喝采──
-破壞公爵、混亂君主……即將殞命的觀光客！",刪節號統一為「……」；刪去全形標點前後的空格
+遠從倫敦街頭而來，請大家用你們沾滿鮮血的雙手，為我們最新一位挑戰者喝采——
+破壞公爵、混亂君主……即將殞命的觀光客！",刪節號統一為「……」；刪去全形標點前後的空格；破折號統一為「——」
 DLGE 01E9C65067BAEC43 / 3,繁,省略号、多余空格,平民,Well... hmm.,嗯... 唔。,嗯……唔。,刪節號統一為「……」；刪去全形標點前後的空格
 DLGE 01E9DF7079F2BBF4 / 2,繁,省略号,平民,I really must...,我真的得過去...,我真的得過去……,刪節號統一為「……」
 DLGE 01E9FCE165A76256 / 0,繁,省略号,格林威,"... Bond, follow the ...",...龐德，跟著...,……龐德，跟著……,刪節號統一為「……」
@@ -10070,7 +10183,7 @@ DLGE 01B3BF26C1C10192 / 0,繁,问叹号,傭兵,You again!? You can't come in.,�
 DLGE 01B88EE84228D7BC / 3,繁,问叹号,傭兵,"Hey, do you know anything about this!?",喂，你知道這是怎麼回事嗎！？,喂，你知道這是怎麼回事嗎？！,問驚嘆號統一為「？！」
 DLGE 01BC19653A62E776 / 3,繁,问叹号,保全,What!? Explain yourself!,什麼！？給我解釋清楚！,什麼？！給我解釋清楚！,問驚嘆號統一為「？！」
 DLGE 01C94C9EF40C3BBD / 3,繁,问叹号,傭兵,Stay still would you!?,可以不要亂動嗎！？,可以不要亂動嗎？！,問驚嘆號統一為「？！」
-DLGE 01CB4EC59647DD41 / 0,繁,问叹号,Q,Wha-- ?,什──！？,什──？！,問驚嘆號統一為「？！」
+DLGE 01CB4EC59647DD41 / 0,繁,问叹号、破折号,Q,Wha-- ?,什──！？,什——？！,問驚嘆號統一為「？！」；破折號統一為「——」
 DLGE 01CE00E9FA714A93 / 0,繁,问叹号,平民,Hello!? This area is off limits I'm afraid.,哈囉！？此區域禁止進入，抱歉。,哈囉？！此區域禁止進入，抱歉。,問驚嘆號統一為「？！」
 DLGE 01CE00E9FA714A93 / 2,繁,问叹号,平民,Excuse me!? I think you should leave.,不好意思！？我想你該離開了。,不好意思？！我想你該離開了。,問驚嘆號統一為「？！」
 DLGE 01D177A8D2D07C65 / 0,繁,问叹号,平民,Excuse me!? I think you should leave.,不好意思！？我想你該離開了。,不好意思？！我想你該離開了。,問驚嘆號統一為「？！」
@@ -10474,16 +10587,16 @@ have been ""bothering"" some of the other guests,
 so they shut us down.","我還行。 等等，什麼？哦對，酒吧
 顯然我和我的朋友「打擾」了其他一些客人，所以他們不再為我們提供酒了","我還行。等等，什麼？哦對，酒吧
 顯然我和我的朋友「打擾」了其他一些客人，所以他們不再為我們提供酒了",刪去全形標點前後的空格
-DLGE 015179D5AED75BC3 / 0,繁,多余空格,艾利斯,"Unbelievable.
+DLGE 015179D5AED75BC3 / 0,繁,多余空格、破折号,艾利斯,"Unbelievable.
 I pay this guy - what do I pay him? - anyway, doesn't matter.
 I pay him a lot, a lot to make my life frictionless. That's literally the job. Make Ellis' Life Easy.
 Yet here I am having to deal with this problem.","難以置信
 我付給這傢伙──我付他多少錢？總之，不重要
 我付他很多，很多錢， 讓我的生活順利。這就是他的責任
 讓艾利斯的生活輕鬆。但我現在卻得處理這個問題","難以置信
-我付給這傢伙──我付他多少錢？總之，不重要
+我付給這傢伙——我付他多少錢？總之，不重要
 我付他很多，很多錢，讓我的生活順利。這就是他的責任
-讓艾利斯的生活輕鬆。但我現在卻得處理這個問題",刪去全形標點前後的空格
+讓艾利斯的生活輕鬆。但我現在卻得處理這個問題",刪去全形標點前後的空格；破折號統一為「——」
 DLGE 015179D5AED75BC3 / 1,繁,多余空格,艾利斯,"And you know what? This place and the management can kiss my toned ass.
 I spend more in one night than the guests drop in an entire year.
 They should be grateful I'm here.
@@ -10818,9 +10931,9 @@ Good. If his people have any sense,
 they're keeping him far away from the press until this shitstorm blows over.","好，外交大臣現在人在哪？
 很好，如果他底下的人還有點腦袋， 現在就該讓他遠離媒體，等這場風暴過去再說","好，外交大臣現在人在哪？
 很好，如果他底下的人還有點腦袋，現在就該讓他遠離媒體，等這場風暴過去再說",刪去全形標點前後的空格
-DLGE 01A96B32A0725525 / 0,繁,多余空格,艾利斯,"To my new friend, Smythe.
+DLGE 01A96B32A0725525 / 0,繁,多余空格、破折号,艾利斯,"To my new friend, Smythe.
 It is true what they say:
-Not all heroes wear capes.",敬我的新朋友，史邁斯。 他們說得對──不是所有英雄都穿披風,敬我的新朋友，史邁斯。他們說得對──不是所有英雄都穿披風,刪去全形標點前後的空格
+Not all heroes wear capes.",敬我的新朋友，史邁斯。 他們說得對──不是所有英雄都穿披風,敬我的新朋友，史邁斯。他們說得對——不是所有英雄都穿披風,刪去全形標點前後的空格；破折號統一為「——」
 DLGE 01A9AAB88BC043E7 / 0,繁,多余空格,賓客{0},"[Laughs] I hear you. I pay attention like that.
 Like I noticed that we have numbers in common.
 Finance and maths, right?","哈哈，我懂你的意思。 我很注意這些細節。
@@ -11370,17 +11483,17 @@ Once the system is operational, I'd very much like you to have a go.","我是席
 這個部門的職責是表現管理與技能培育
 我在跟忒伊亞一起根據冰島事件設計一個原型
 等系統上線後，我很想要讓你試試",人名間隔號統一為「·」
-DLGE 013BEBBCD3D7EAF6 / 0,繁,间隔号,MI6 員工{0},"But then - spoilers - it turns out that it's all an elaborate hoax by a powerful government official.
+DLGE 013BEBBCD3D7EAF6 / 0,繁,间隔号、破折号,MI6 員工{0},"But then - spoilers - it turns out that it's all an elaborate hoax by a powerful government official.
 The Griffin founded the Chalk Circle to line his own pockets with government dark funds
 while pretending to wage a shadow war against a made-up Soviet counterpart.
 Of course, the Griffin becomes aware of Imogen Swan's investigation
 and dispatches his agents to silence her.","但沒想到–– 小心我會爆雷––
 結果這全是某個高層官員精心布下的局
 獅鷲創立「粉筆幫」是為了將政府的秘密黑錢中飽私囊，表面上卻假裝跟一個虛構的蘇聯對手打影子戰爭
-想當然，獅鷲察覺了伊莫珍・史旺的調查，便派手下想讓她永遠閉嘴","但沒想到–– 小心我會爆雷––
+想當然，獅鷲察覺了伊莫珍・史旺的調查，便派手下想讓她永遠閉嘴","但沒想到—— 小心我會爆雷——
 結果這全是某個高層官員精心布下的局
 獅鷲創立「粉筆幫」是為了將政府的秘密黑錢中飽私囊，表面上卻假裝跟一個虛構的蘇聯對手打影子戰爭
-想當然，獅鷲察覺了伊莫珍·史旺的調查，便派手下想讓她永遠閉嘴",人名間隔號統一為「·」
+想當然，獅鷲察覺了伊莫珍·史旺的調查，便派手下想讓她永遠閉嘴",人名間隔號統一為「·」；破折號統一為「——」
 DLGE 013EDDC15D6D40DE / 0,繁,间隔号,龐德,Let's see how far the name Harry Sykes gets me in here.,來看看「哈利・賽斯」這個名字能讓我走多遠,來看看「哈利·賽斯」這個名字能讓我走多遠,人名間隔號統一為「·」
 DLGE 013F8566FA2284BC / 0,繁,间隔号,龐德,"Hey, you! Have you seen Damien Webb up here? I have vital intel about the Vietnam operation.",嘿，那邊的！你有看到達米安・韋伯上來嗎？我有關於越南行動的重要情報要給他。,嘿，那邊的！你有看到達米安·韋伯上來嗎？我有關於越南行動的重要情報要給他。,人名間隔號統一為「·」
 DLGE 01404FBE0C49D179 / 0,繁,间隔号,克蕾希妲,Rosie Poole.,蘿西・普爾,蘿西·普爾,人名間隔號統一為「·」
@@ -11964,7 +12077,7 @@ LOCR 011752462D6BEBC8 / 352AC75B,繁,间隔号,,Ramon Hernandez's location,拉�
 LOCR 011752462D6BEBC8 / 3C9C8B70,繁,间隔号,,Ramon Hernandez may be in the Hung Villa.,拉蒙・赫南德茲可能在鴻尊別墅。,拉蒙·赫南德茲可能在鴻尊別墅。,人名間隔號統一為「·」
 LOCR 011752462D6BEBC8 / A42B7534,繁,间隔号,,Ellis White's hosting a party at the Ocean View bar.,艾利斯・懷特正在海景酒吧舉辦派對。,艾利斯·懷特正在海景酒吧舉辦派對。,人名間隔號統一為「·」
 LOCR 011752462D6BEBC8 / AD9D391F,繁,间隔号,,Ellis White,艾利斯・懷特,艾利斯·懷特,人名間隔號統一為「·」
-LOCR 0119FDF6FA06C404 / 787D46DD,繁,间隔号,,"009, a rogue MI6 operative guilty of high treason, has resurfaced after years off the grid. He claims to hold evidence of a conspiracy against the state, which he intends to hand over to John Greenway in exchange for a pardon. 
+LOCR 0119FDF6FA06C404 / 787D46DD,繁,间隔号、破折号,,"009, a rogue MI6 operative guilty of high treason, has resurfaced after years off the grid. He claims to hold evidence of a conspiracy against the state, which he intends to hand over to John Greenway in exchange for a pardon. 
 The meeting will take place at the Grand Carpathian Hotel in Slovakia during the world chess championship, and M sends the 00 recruits along as undercover backup. However Greenway, who distrusts Bond and wants him nowhere near the action, assigns him the unglamorous role of chauffeur. 
 It seems Bond's first field assignment will be confined to the car park.","009 是一名被 MI6 通緝的叛逃特務，在銷聲匿跡多年後再次現身。
 他聲稱握有足以揭露國家陰謀的證據，並打算將證據交給約翰・格林威，以此換取赦免權。
@@ -11973,8 +12086,8 @@ It seems Bond's first field assignment will be confined to the car park.","009 �
 看來，龐德第一次的實地任務只能在停車場裡度過了。","009 是一名被 MI6 通緝的叛逃特務，在銷聲匿跡多年後再次現身。
 他聲稱握有足以揭露國家陰謀的證據，並打算將證據交給約翰·格林威，以此換取赦免權。
 地點選在斯洛伐克喀爾巴阡大飯店，時間為世界西洋棋錦標賽期間。M 也派遣多名 00 計畫新人到現場臥底支援。
-但格林威由於不信任龐德，完全不想讓他接近核心行動，因此只丟給他一個無聊工作──當司機。
-看來，龐德第一次的實地任務只能在停車場裡度過了。",人名間隔號統一為「·」
+但格林威由於不信任龐德，完全不想讓他接近核心行動，因此只丟給他一個無聊工作——當司機。
+看來，龐德第一次的實地任務只能在停車場裡度過了。",人名間隔號統一為「·」；破折號統一為「——」
 LOCR 011E1D540ED7C499 / E532D5D7,繁,间隔号,,Knock out David Somerset in the toilet.,在廁所內擊昏大衛・薩默塞特。,在廁所內擊昏大衛·薩默塞特。,人名間隔號統一為「·」
 LOCR 0129C94933B87E8C / 2B496F92,繁,间隔号,,Note from Roger Finch,來自羅傑・芬奇的字條,來自羅傑·芬奇的字條,人名間隔號統一為「·」
 LOCR 0129C94933B87E8C / 4E1D3429,繁,间隔号,,"""Attention all staff. 
@@ -12179,7 +12292,7 @@ LOCR 01815574989C4717 / 8C845A7B,繁,间隔号,,Cressida Bright,克蕾希妲・�
 LOCR 01815574989C4717 / 8E830E81,繁,间隔号,,John Greenway,約翰・格林威,約翰·格林威,人名間隔號統一為「·」
 LOCR 01815574989C4717 / 9C433F84,繁,间隔号,,A weapon's case with a Riptide logo. Damien Webb's dismembered private military company.,刻有「激流」標誌的武器箱。「激流」是達米安・韋伯已倒閉的私人軍事公司。,刻有「激流」標誌的武器箱。「激流」是達米安·韋伯已倒閉的私人軍事公司。,人名間隔號統一為「·」
 LOCR 01815574989C4717 / B39A0581,繁,间隔号,,"<b>Age:</b> 44.<br><b>Nationality:</b> British.<br><b>Occupation:</b> Chief Legal Officer at Webb Industries.<br><b>Background:</b> A working class boy from Hackney, Finch put himself through Cambridge law school, graduating by the skin of his teeth. Tenacious and single-minded, he worked himself harder than anybody else, ascending the corporate tech ladder to eventually become part of Sir Nicholas Webb’s inner circle.<br><b>Assessment:</b> Proud, arrogant, ruthlessly ambitious and cripplingly insecure.",<b>年齡</b>：44<br><b>國籍身分</b>：英國<br><b>職業</b>：韋伯工業法務長<br><b>背景</b>：出身哈克尼勞工階級，自力完成劍橋法學院學業，最後勉強畢業。意志堅定、專注一心，比任何人都更努力，在科技業不斷升遷，最終成為尼可拉斯・韋伯爵士核心圈子的成員。<br><b>評語</b>：驕傲、自大、野心勃勃且極度不安。,<b>年齡</b>：44<br><b>國籍身分</b>：英國<br><b>職業</b>：韋伯工業法務長<br><b>背景</b>：出身哈克尼勞工階級，自力完成劍橋法學院學業，最後勉強畢業。意志堅定、專注一心，比任何人都更努力，在科技業不斷升遷，最終成為尼可拉斯·韋伯爵士核心圈子的成員。<br><b>評語</b>：驕傲、自大、野心勃勃且極度不安。,人名間隔號統一為「·」
-LOCR 01815574989C4717 / B6B6AEA9,繁,间隔号,,"A 2012 psych evaluation of Damien Webb from the Hoffmann clinic in Zürich.  
+LOCR 01815574989C4717 / B6B6AEA9,繁,间隔号、破折号,,"A 2012 psych evaluation of Damien Webb from the Hoffmann clinic in Zürich.  
 Regarding: Psychological evaluation and diagnosis:
 The patient exhibits many of the standard symptoms of antisocial personality disorder (ASPD); deviance, impulsivity, aggression, recklessness, manipulation and deception, callous and unemotional traits and feelings of contempt. 
 The condition was likely triggered by the trauma of his mother's suicide when the patient was eight years old.
@@ -12195,9 +12308,9 @@ Treatment Plan: long-term psychotherapy to address underlying trauma, combined w
 關於：心理評估與診斷：
 患者表現出多項典型的反社會型人格障礙（ASPD）症狀，包括偏差行為、衝動、攻擊性、魯莽、操控與欺騙、冷漠無情的特質，以及蔑視他人的態度。
 此狀況很可能源於患者八歲時母親自殺所帶來的創傷。
-患者清楚記得自己發現母親遺體的情景──她因服用致命劑量的處方止痛藥而身亡。他表示，在自殺前的數週內，母親行為異常，甚至帶有威脅性，並曾聲稱她的兒子是「冒牌者」（可能是未被診斷的罕見疾病卡普格拉症候群）。
+患者清楚記得自己發現母親遺體的情景——她因服用致命劑量的處方止痛藥而身亡。他表示，在自殺前的數週內，母親行為異常，甚至帶有威脅性，並曾聲稱她的兒子是「冒牌者」（可能是未被診斷的罕見疾病卡普格拉症候群）。
 儘管患者普遍對周遭環境表現出反社會行為，卻對已故母親產生強烈的執著，並對其死亡原因抱持著強迫性與陰謀論式的幻想，例如認為父親刻意對母親進行煤氣燈效應的心理操控，導致她陷入憂鬱並最終精神崩潰。這些幻想雖然缺乏根據，卻進一步加深了患者與家人之間的疏離。
-治療計畫：建議進行長期心理治療，以處理潛在創傷，同時搭配藥物治療，以緩解如憂鬱或焦慮等相關症狀。",人名間隔號統一為「·」
+治療計畫：建議進行長期心理治療，以處理潛在創傷，同時搭配藥物治療，以緩解如憂鬱或焦慮等相關症狀。",人名間隔號統一為「·」；破折號統一為「——」
 LOCR 01815574989C4717 / CFBABE17,繁,间隔号,,"<b>Age:</b> 64.<br><b>Nationality:</b> British.<br><b>Occupation:</b> CEO of Webb Industries.<br><b>Background:</b> A genius programmer and PhD in Mathematics, Nicholas Webb has transformed his ancestral business into a cutting-edge AI company. Becoming the most powerful civilian in the country with the launch of THEIA, he concealed the fact that THEIA makes mistakes: small statistical errors or ‘ghost patterns’ with often calamitous results. To protect his vision and legacy, Webb systematically covered up THEIA’s mistakes; altering crime scenes, planting evidence, and framing, or eliminating witnesses, to retroactively alter the facts. All so that one day, THEIA would truly become infallible and reality would catch up with the lie. <br><b>Assessment:</b> Brilliant and dedicated tech utopian with a savior complex, single-mindedly devoted to the greater good.",<b>年齡</b>：64<br><b>國籍身分</b>：英國<br><b>職業</b>：韋伯工業執行長<br><b>背景</b>：尼可拉斯・韋伯是天才程式設計師，擁有數學博士學位。他將家族企業轉型為引領未來的 AI 科技公司。隨著忒伊亞的推出，他成為全國最具影響力的平民。然而，他隱瞞了忒伊亞會犯錯的事實，也就是些微的統計誤差或「幽靈模式」，經常導致難以收拾的後果。為了保護自己的理念與成就，韋伯很有計畫地掩蓋忒伊亞的錯誤，包括篡改犯罪現場、栽贓、陷害，甚至殺害目擊者，以在事後篡改事實。他做的一切，都是為了讓忒伊亞有朝一日變得無懈可擊，讓現實追上這場謊言。<br><b>評語</b>：才華洋溢且全心投入科技烏托邦主義，帶著救世主情結，一心一意專注在自己所認定的「大局利益」。,<b>年齡</b>：64<br><b>國籍身分</b>：英國<br><b>職業</b>：韋伯工業執行長<br><b>背景</b>：尼可拉斯·韋伯是天才程式設計師，擁有數學博士學位。他將家族企業轉型為引領未來的 AI 科技公司。隨著忒伊亞的推出，他成為全國最具影響力的平民。然而，他隱瞞了忒伊亞會犯錯的事實，也就是些微的統計誤差或「幽靈模式」，經常導致難以收拾的後果。為了保護自己的理念與成就，韋伯很有計畫地掩蓋忒伊亞的錯誤，包括篡改犯罪現場、栽贓、陷害，甚至殺害目擊者，以在事後篡改事實。他做的一切，都是為了讓忒伊亞有朝一日變得無懈可擊，讓現實追上這場謊言。<br><b>評語</b>：才華洋溢且全心投入科技烏托邦主義，帶著救世主情結，一心一意專注在自己所認定的「大局利益」。,人名間隔號統一為「·」
 LOCR 01815574989C4717 / D7B14BCC,繁,间隔号,,James Bond,詹姆士・龐德,詹姆士·龐德,人名間隔號統一為「·」
 LOCR 01815574989C4717 / D95DF542,繁,间隔号,,"<b>Age:</b> 40s (deceased).<br><b>Nationality:</b> Venezuelan.<br><b>Occupation:</b> Terrorist and assassin.<br><b>Background:</b> The illegitimate son of an archbishop, he studied political science at the university of Caracas where he became an acolyte of Esteban Ferreira (founder of the underground anarchist organization CRADLE). After a government crackdown, 'Caliban' emerged as a fervent extinctionist who believed mankind is a cancer on the planet that needs to be purged. Developing a unique MO, he would target prominent scientists and academics whose research was detrimental to his cause, cleverly disguising their deaths as tragic accidents. According to Interpol, he was killed in a skirmish with a Mexican cartel.<br><b>Assessment:</b> Zealous fanatic and master assassin.",<b>年齡</b>：40 餘（已故）<br><b>國籍身分</b>：委內瑞拉<br><b>職業</b>：恐怖分子兼刺客<br><b>背景</b>：身為大主教的私生子，他曾於卡拉卡斯大學攻讀政治學，並在那裡成為地下無政府組織「搖籃聯盟」創辦人艾斯特班・費雷拉的信徒。在受到政府鎮壓後，「卡利班」逐漸成為狂熱的滅絕主義者，認為人類是非消滅不可的地球癌細胞。他逐步培養出獨特的作案手法，專門鎖定研究方向與自己理念相悖的知名科學家與學者，並將命案偽裝為意外事故。國際刑警組織的資料顯示，他在一場與墨西哥販毒集團的衝突中被擊斃。<br><b>評語</b>：狂熱的極端分子與頂尖刺客。,<b>年齡</b>：40 餘（已故）<br><b>國籍身分</b>：委內瑞拉<br><b>職業</b>：恐怖分子兼刺客<br><b>背景</b>：身為大主教的私生子，他曾於卡拉卡斯大學攻讀政治學，並在那裡成為地下無政府組織「搖籃聯盟」創辦人艾斯特班·費雷拉的信徒。在受到政府鎮壓後，「卡利班」逐漸成為狂熱的滅絕主義者，認為人類是非消滅不可的地球癌細胞。他逐步培養出獨特的作案手法，專門鎖定研究方向與自己理念相悖的知名科學家與學者，並將命案偽裝為意外事故。國際刑警組織的資料顯示，他在一場與墨西哥販毒集團的衝突中被擊斃。<br><b>評語</b>：狂熱的極端分子與頂尖刺客。,人名間隔號統一為「·」
@@ -12283,7 +12396,7 @@ Charles Danville, Chief marketing director.”","「全體員工請注意：
 我們絕不能重演愛丁堡事件。如果不確定該不該說，那就別說！
 謝謝配合。
 行銷長查爾斯·丹維爾」",人名間隔號統一為「·」
-LOCR 01D2FE0CBD1CB9F7 / 323E55C0,繁,间隔号,,"A 2012 psych evaluation of Damien Webb from the Hoffmann clinic in Zürich.  
+LOCR 01D2FE0CBD1CB9F7 / 323E55C0,繁,间隔号、破折号,,"A 2012 psych evaluation of Damien Webb from the Hoffmann clinic in Zürich.  
 Regarding: Psychological evaluation and diagnosis:
 The patient exhibits many of the standard symptoms of antisocial personality disorder (ASPD); deviance, impulsivity, aggression, recklessness, manipulation and deception, callous and unemotional traits and feelings of contempt. 
 The condition was likely triggered by the trauma of his mother's suicide when the patient was eight years old.
@@ -12299,9 +12412,9 @@ Treatment Plan: long-term psychotherapy to address underlying trauma and integra
 關於：心理評估與診斷：
 患者表現出多項典型的反社會型人格障礙（ASPD）症狀，包括偏差行為、衝動、攻擊性、魯莽、操控與欺騙、冷漠無情的特質，以及蔑視他人的態度。
 此狀況很可能源於患者八歲時母親自殺所帶來的創傷。
-患者清楚記得自己發現母親遺體的情景──她因服用致命劑量的處方止痛藥而身亡。他表示，在自殺前的數週內，母親行為異常，甚至帶有威脅性，並曾聲稱她的兒子是「冒牌者」（可能是未被診斷的罕見疾病卡普格拉症候群）。
+患者清楚記得自己發現母親遺體的情景——她因服用致命劑量的處方止痛藥而身亡。他表示，在自殺前的數週內，母親行為異常，甚至帶有威脅性，並曾聲稱她的兒子是「冒牌者」（可能是未被診斷的罕見疾病卡普格拉症候群）。
 儘管患者普遍對周遭環境表現出反社會行為，卻對已故母親產生強烈的執著，並對其死亡原因抱持著強迫性與陰謀論式的幻想，例如認為父親刻意對母親進行煤氣燈效應的心理操控，導致她陷入憂鬱並最終精神崩潰。這些幻想雖然缺乏根據，卻進一步加深了患者與家人之間的疏離。
-治療計畫：建議進行長期心理治療，以處理潛在創傷並整合自我認同，同時搭配藥物治療，以緩解如憂鬱或焦慮等相關症狀。",人名間隔號統一為「·」
+治療計畫：建議進行長期心理治療，以處理潛在創傷並整合自我認同，同時搭配藥物治療，以緩解如憂鬱或焦慮等相關症狀。",人名間隔號統一為「·」；破折號統一為「——」
 LOCR 01D2FE0CBD1CB9F7 / 4BB5088F,繁,间隔号,,A painting of Sir Nicholas Webb receiving a Knighthood from the late Queen Elizabeth II.,一幅畫，描繪尼可拉斯・韋伯爵士從已故的伊莉莎白二世女王那裡接受爵士封號。,一幅畫，描繪尼可拉斯·韋伯爵士從已故的伊莉莎白二世女王那裡接受爵士封號。,人名間隔號統一為「·」
 LOCR 01D2FE0CBD1CB9F7 / 4EAF2DEF,繁,间隔号,,"A declined application from Blades Club; London's most exclusive private card club, for one Roger Finch.",一份遭到拒絕的入會申請表，來自倫敦最頂級的私人牌會「利刃俱樂部」，申請人為羅傑・芬奇。,一份遭到拒絕的入會申請表，來自倫敦最頂級的私人牌會「利刃俱樂部」，申請人為羅傑·芬奇。,人名間隔號統一為「·」
 LOCR 01D2FE0CBD1CB9F7 / 57A69FBA,繁,间隔号,,"A scale model of the GOLEM autonomous vehicle guidance system. developed in 2009. 
@@ -12365,3 +12478,230 @@ LOCR 01F66B96654B7259 / E514F12F,繁,间隔号,,Dr Selina Tan,席琳娜・譚博
 LOCR 01F66B96654B7259 / EE9110AD,繁,间隔号,,Theresa Lorca,特蕾莎・洛爾卡,特蕾莎·洛爾卡,人名間隔號統一為「·」
 LOCR 01F66B96654B7259 / F750108B,繁,间隔号,,Damien Webb,達米安・韋伯,達米安·韋伯,人名間隔號統一為「·」
 LOCR 01F6FDFCC3CA799A / DA9E2CEF,繁,间隔号,,The order of service from the recruits' funeral. M did a gracious recitation of Requiem by Robert Louis Stevenson.,新人葬禮的儀式流程。M 優雅地朗誦羅伯特・路易斯・史蒂文森的《安魂曲》,新人葬禮的儀式流程。M 優雅地朗誦羅伯特·路易斯·史蒂文森的《安魂曲》,人名間隔號統一為「·」
+DLGE 010030A92578B3AD / 0,繁,破折号,員工,What the-- ?!,搞什麼──？,搞什麼——？,破折號統一為「——」
+DLGE 010228D9B73F6080 / 0,繁,破折号,韋伯員工{0},He is certainly no exception.,他──當然不例外,他——當然不例外,破折號統一為「——」
+DLGE 0102DCDB6FD034EF / 0,繁,破折号,龐德,"—I know what I heard.
+I need to get a hold of Greenway.
+He's next.",─我很清楚我聽到了什麼。我得找到格林威，他會是下個目標,——我很清楚我聽到了什麼。我得找到格林威，他會是下個目標,破折號統一為「——」
+DLGE 01042535AAA86DBC / 0,繁,破折号,龐德,Just picked something up - a jewel. Might be worth something.,剛撿到一樣東西──一顆寶石，可能值點錢,剛撿到一樣東西——一顆寶石，可能值點錢,破折號統一為「——」
+DLGE 010AA305D14ACAA2 / 3,繁,破折号,亞丹,"Come on, friend - play or piss off!",快點，朋友──要玩就玩，不玩就滾！,快點，朋友——要玩就玩，不玩就滾！,破折號統一為「——」
+DLGE 010BA2975CD67BD4 / 0,繁,破折号,門羅,"That's it mate, silent but violent!",就是這樣，兄弟──沉默但致命！,就是這樣，兄弟——沉默但致命！,破折號統一為「——」
+DLGE 010BA2975CD67BD4 / 2,繁,破折号,門羅,"Nice, not a sound!",漂亮──一點聲音都沒有！,漂亮——一點聲音都沒有！,破折號統一為「——」
+DLGE 010C69B527E82049 / 1,繁,破折号,敵人,Sniper! Get to cover!,有狙擊手──快找掩護！,有狙擊手——快找掩護！,破折號統一為「——」
+DLGE 010D480064188990 / 0,繁,破折号,格林威,"To disarm the triggering mechanism, take a hold of these catches on either side.
+Now turn them until they're horizontal at the same time.
+And open it.
+Hey presto, we're not dead.","要解除觸發機制，抓住兩邊的卡榫。現在把它們同時轉到水平
+然後打開它
+瞧──我們沒死","要解除觸發機制，抓住兩邊的卡榫。現在把它們同時轉到水平
+然後打開它
+瞧——我們沒死",破折號統一為「——」
+DLGE 011011CA343D79C2 / 0,繁,破折号,龐德,The evidence...,證據──,證據——,破折號統一為「——」
+DLGE 0118065FF2E43998 / 0,繁,破折号,門羅,Uh-,嗯─,嗯——,破折號統一為「——」
+DLGE 011A6DF4B3B6E53D / 0,繁,破折号,曼妮潘妮,"James, this had better be—",詹姆士，最好是──,詹姆士，最好是——,破折號統一為「——」
+DLGE 011AC00F04107FAF / 0,繁,破折号,員工,"And breathe again.
+Remember, you've already done the hardest part, turning up.","再呼吸一次
+記住，你已經完成了最難的部分––
+出席","再呼吸一次
+記住，你已經完成了最難的部分——
+出席",破折號統一為「——」
+DLGE 011D13E4966FD3E1 / 0,繁,破折号,員工{0},"Hey, been told to tell you--",嘿，我奉命告訴你──,嘿，我奉命告訴你——,破折號統一為「——」
+DLGE 011E29291D6268F6 / 0,繁,破折号,保全,"Oh right, yeah, that was it,
+I was talking about me old pal, King Charles getting lost looking for the bathroom.
+So, when I tell him where it is he looks me right in the eye and says 'cheers'.
+Like we were old mates.","哦對，對，就是那個──
+我在說我那位老朋友，查爾斯國王迷路找廁所的事
+所以，當我告訴他廁所在哪裡時，他直視著我的眼睛說「謝謝」，
+好像我們是老朋友一樣","哦對，對，就是那個——
+我在說我那位老朋友，查爾斯國王迷路找廁所的事
+所以，當我告訴他廁所在哪裡時，他直視著我的眼睛說「謝謝」，
+好像我們是老朋友一樣",破折號統一為「——」
+DLGE 0120AED11EC5B9F5 / 0,繁,破折号,龐德,"Stay on point, James, there's nothing down there.",專心點，詹姆士──下面沒東西,專心點，詹姆士——下面沒東西,破折號統一為「——」
+DLGE 01218581C0BDF1F6 / 0,繁,破折号,賓客{0},"Because nobody, especially those here tonight,
+believes she will last much longer.
+She's been rubbing people up the wrong way
+ever since she took up the position.","因為沒人──尤其是今晚在場的那些人──相信她能撐得久
+她從上任的那天開始就得罪了一堆人","因為沒人——尤其是今晚在場的那些人——相信她能撐得久
+她從上任的那天開始就得罪了一堆人",破折號統一為「——」
+DLGE 0122EFCC06127249 / 0,繁,破折号,龐德,"Stay on point, James, explore the place later.",專心點，詹姆士──晚點再逛,專心點，詹姆士——晚點再逛,破折號統一為「——」
+DLGE 0124F317A036E0BF / 0,繁,破折号,龐德,"Alright, you made your point.",好吧──你說得有道理,好吧——你說得有道理,破折號統一為「——」
+DLGE 0129E89BA47585F0 / 0,繁,破折号,艾利斯,"Kevin, pay attention:
+I need - no, I want - you to get on the phone
+to management, smooth things over
+and get them to open up this bar.","凱文，注意聽。我需要──不，我希望
+你打電話給管理層，把事情擺平，讓他們開放這個酒吧","凱文，注意聽。我需要——不，我希望
+你打電話給管理層，把事情擺平，讓他們開放這個酒吧",破折號統一為「——」
+DLGE 012D2D536A576BC7 / 0,繁,破折号,保全{0},"Upstairs on the second floor doing what he does best,
+living like a King, smoking cigarettes and knocking back the bourbon.",樓上二樓，做他最擅長的事──像國王一樣生活，抽菸，喝波本威士忌,樓上二樓，做他最擅長的事——像國王一樣生活，抽菸，喝波本威士忌,破折號統一為「——」
+DLGE 0130396C70489794 / 1,繁,破折号,當地人,"Come over and let's talk danger and desserts --
+every gun you buy from me comes with free ice cream,
+perfect for cooling down in this heat!","快過來，我們來談談危險和甜點──
+你跟我買的每把槍都附贈免費冰淇淋，正好在這大熱天降溫！","快過來，我們來談談危險和甜點——
+你跟我買的每把槍都附贈免費冰淇淋，正好在這大熱天降溫！",破折號統一為「——」
+DLGE 013CA30B4B5C3C85 / 0,繁,破折号,禮賓人員,"One more thing.
+There's a package waiting for you inside your villa.
+It arrived this morning.
+Enjoy your time at The Pearl, Mr. Smythe.","還有一件事──您的別墅裡有您的包裹，今天早上剛到
+史邁斯先生，祝您在「珍珠度假村」玩得愉快","還有一件事——您的別墅裡有您的包裹，今天早上剛到
+史邁斯先生，祝您在「珍珠度假村」玩得愉快",破折號統一為「——」
+DLGE 013E0A9B2BB46171 / 0,繁,破折号,新兵,Ooh.,噢──,噢——,破折號統一為「——」
+DLGE 013E4D2C5FD95274 / 0,繁,破折号,韋伯特務{0},"Not your problem, or mine.
+I'm sure he has a contingency plan in place for things like that,
+so let's leave it to him to handle.","不是你的問題，也不是我的──
+我敢說他對這種事有應變計畫，所以我們就交給他處理吧","不是你的問題，也不是我的——
+我敢說他對這種事有應變計畫，所以我們就交給他處理吧",破折號統一為「——」
+DLGE 014B3462A71F6D85 / 0,繁,破折号,班克羅夫特,"Whitlock and his team deal with the media.
+One thing is secrecy, another subterfuge and public belief,
+and Alistair is the master of misdirection and half-truths.","惠特洛克和他的團隊負責應對媒體。
+保密是一回事，但欺騙大眾又是另一回事
+──而阿利斯泰爾則是引開注意力與片面事實的大師","惠特洛克和他的團隊負責應對媒體。
+保密是一回事，但欺騙大眾又是另一回事
+——而阿利斯泰爾則是引開注意力與片面事實的大師",破折號統一為「——」
+DLGE 0152937946FB5991 / 0,繁,破折号,小販,"And I told you, you'd get it, but if--",我跟你說過你會拿到的，但如果──,我跟你說過你會拿到的，但如果——,破折號統一為「——」
+DLGE 0158907EE61EAD69 / 0,繁,破折号,龐德,"Do yourself a favour, give it up.",幫自己一個忙──放棄吧,幫自己一個忙——放棄吧,破折號統一為「——」
+DLGE 015EDBC6EA58625F / 0,繁,破折号,艾利斯,"I told you: my guests - some very, very hot ones,
+I would like to point out - need drinks,
+lots of drinks, and they needed them an hour ago.","我跟你說過，我的客人──都是些非常、非常性感的客人
+需要酒，非常多的酒，而且他們一個小時前就需要了","我跟你說過，我的客人——都是些非常、非常性感的客人
+需要酒，非常多的酒，而且他們一個小時前就需要了",破折號統一為「——」
+DLGE 016668F9BFC6BB49 / 0,繁,破折号,員工,Excuse me sir. The ladies over there - Honey and Helga - were wondering if you'd like to join them for a drink?,先生，請問一下，那邊的女士──哈妮和赫爾加──想請問您願不願意一起喝一杯？,先生，請問一下，那邊的女士——哈妮和赫爾加——想請問您願不願意一起喝一杯？,破折號統一為「——」
+DLGE 01723A774396F23D / 0,繁,破折号,海盜{0},"Did you see what came in today?
+So much good stuff!
+I saw shotguns, automatics and semi's.
+I thought they were kidding when they told us, but you name it, it was in the container. Boxes stacked like a fortress!","你看到今天進來的貨了嗎？好多好東西！
+我看到霰彈槍、自動步槍和半自動步槍
+他們告訴我的時候我還以為他們在開玩笑，但你說得出來的，貨櫃裡都有──箱子堆得像堡壘一樣！","你看到今天進來的貨了嗎？好多好東西！
+我看到霰彈槍、自動步槍和半自動步槍
+他們告訴我的時候我還以為他們在開玩笑，但你說得出來的，貨櫃裡都有——箱子堆得像堡壘一樣！",破折號統一為「——」
+DLGE 0172FD06B6081668 / 0,繁,破折号,巴錫姆,"Come and take your best shot at winning Basim's big, beautiful prize -- cold hard cash!
+But be warned, the jackpot has never left the table!","快來試試你能不能贏走巴錫姆超大、超漂亮的獎品──現金！
+但要小心，頭獎從來沒被贏走過！","快來試試你能不能贏走巴錫姆超大、超漂亮的獎品——現金！
+但要小心，頭獎從來沒被贏走過！",破折號統一為「——」
+DLGE 0175BF4EB021C29B / 0,繁,破折号,擂台負責人,"And now, the undefeated champion of Aleph.
+He's silent. He's stone. He fights like a man that's been to hell and wrecked the place -
+put your hands together for The Hammer!","現在，阿列夫的不敗冠軍
+他沉默如石，打起架來像個去過地獄又把它夷為平地的人──
+請大家為「鐵鎚」歡呼！","現在，阿列夫的不敗冠軍
+他沉默如石，打起架來像個去過地獄又把它夷為平地的人——
+請大家為「鐵鎚」歡呼！",破折號統一為「——」
+DLGE 01761B769E807623 / 0,繁,破折号,擂台負責人,"And in the opposite corner -
+he's chewed glass, spat nails and they say his abs are carved from concrete. Put
+your hands together for Yahya 'The Dust Devil' Demba!","在對面角落──
+他嚼過玻璃，吐過釘子，據說他的腹肌是用混凝土雕刻的──
+請大家為葉海亞「沙之惡魔」登巴歡呼！","在對面角落——
+他嚼過玻璃，吐過釘子，據說他的腹肌是用混凝土雕刻的——
+請大家為葉海亞「沙之惡魔」登巴歡呼！",破折號統一為「——」
+DLGE 017C865B121AD4F4 / 0,繁,破折号,龐德,Finally something useful!,終於──有用的東西了！,終於——有用的東西了！,破折號統一為「——」
+DLGE 017D4DE7258E10FE / 0,繁,破折号,當地人{0},"Same as everyone else, trying to buy small arms to start a war
+in some part of the world that I don't give a damn about.
+Pushing crypto too from what I've heard. She tried it on Fatma.","跟其他人一樣──想買些小型武器，在世界上某個我一點都不在乎的地方發動戰爭
+聽說還在推銷加密貨幣。她有試圖賣給法特瑪","跟其他人一樣——想買些小型武器，在世界上某個我一點都不在乎的地方發動戰爭
+聽說還在推銷加密貨幣。她有試圖賣給法特瑪",破折號統一為「——」
+DLGE 01818A7477F361CE / 0,繁,破折号,亞丹,No - no way! You cheated! You set me up!,不──不可能！你作弊！你設局陷害我！,不——不可能！你作弊！你設局陷害我！,破折號統一為「——」
+DLGE 018CC271EF74E4BC / 0,繁,破折号,記者{0},"I'm telling you, the even-numbered films in any franchise are always crap. It's like some kind of cosmic law.
+That's why trilogies work. The first film's great, so you come back for the second which is a bit shit,
+but there's enough of the good stuff from the first film that you figure it's worth going to see the third one, which
+– because it's odd-numbered, is great again. So everyone forgets the iffy bits of the second one.","我跟你說，任何系列電影的偶數集都很爛，就像某種宇宙定律一樣
+所以三部曲才行得通，第一集很棒，所以你回來看了第二集，第二集有點爛
+但第一集的好東西夠多，你覺得值得去看第三集，而第三集──
+因為是奇數集── 又變得很棒。所以大家都忘了第二集的缺點","我跟你說，任何系列電影的偶數集都很爛，就像某種宇宙定律一樣
+所以三部曲才行得通，第一集很棒，所以你回來看了第二集，第二集有點爛
+但第一集的好東西夠多，你覺得值得去看第三集，而第三集——
+因為是奇數集—— 又變得很棒。所以大家都忘了第二集的缺點",破折號統一為「——」
+DLGE 019BD4B5EAAAF061 / 0,繁,破折号,海盜{0},I told you - all power and no chin!,我跟你說過──有勇無謀！[嘖],我跟你說過——有勇無謀！[嘖],破折號統一為「——」
+DLGE 019EB24F8CC523C9 / 0,繁,破折号,龐德,Afternoon. Just browsing the boomsticks.,午安──我只是來隨便看看這些霰彈槍。,午安——我只是來隨便看看這些霰彈槍。,破折號統一為「——」
+DLGE 01A33503891AA60A / 0,繁,破折号,敵人{0},"Ah, the emerald mine, huh?",哦──綠寶石礦場那次，對吧？,哦——綠寶石礦場那次，對吧？,破折號統一為「——」
+DLGE 01A65C5A974055C6 / 0,繁,破折号,海盜,"Okay, okay, okay - call me back as soon as you can.",好，好，好──盡快回電給我,好，好，好——盡快回電給我,破折號統一為「——」
+DLGE 01B229DA4BA550BB / 0,繁,破折号,擂台負責人,"And now fight fans, let's hear it for the undefeated champion of Aleph -
+The Hammer!",現在，各位粉絲，讓我們為阿列夫的不敗冠軍──鐵鎚歡呼！,現在，各位粉絲，讓我們為阿列夫的不敗冠軍——鐵鎚歡呼！,破折號統一為「——」
+DLGE 01B3D948D791AD4D / 0,繁,破折号,海盜{0},--between what I make in the ring and what Bawma pays I'll be able to get out of here in about six months.,──我在擂台賺的錢，加上鮑馬付的薪水，大概六個月後我就能離開這裡了,——我在擂台賺的錢，加上鮑馬付的薪水，大概六個月後我就能離開這裡了,破折號統一為「——」
+DLGE 01B6907A210868B8 / 3,繁,破折号,擂台負責人,This is war -- fight!,這是戰爭──開打！,這是戰爭——開打！,破折號統一為「——」
+DLGE 01B6907A210868B8 / 4,繁,破折号,擂台負責人,Alright fighters -- unleash hell!,好了，鬥士們──盡情廝殺吧！,好了，鬥士們——盡情廝殺吧！,破折號統一為「——」
+DLGE 01BBA69E5BF82008 / 1,繁,破折号,常客,"Sorry, what did you say?",抱歉──你說什麼？,抱歉——你說什麼？,破折號統一為「——」
+DLGE 01BBA69E5BF82008 / 2,繁,破折号,常客,"I must be getting old, this music's really loud!",我一定老了──這音樂真大聲！,我一定老了——這音樂真大聲！,破折號統一為「——」
+DLGE 01BC25C5CE8162AF / 0,繁,破折号,艾利斯,"Catchy, right? Crux coined that one. I'm actually trying to copyright it at the moment.
+Wasn't too keen on it at first, but my lady friend over there, she digs it, if you know what I mean.","很貼切，對吧？《關鍵雜誌》取的，我其實正在申請版權
+一開始不太喜歡，但我那位女友──她很喜歡，你懂我意思吧","很貼切，對吧？《關鍵雜誌》取的，我其實正在申請版權
+一開始不太喜歡，但我那位女友——她很喜歡，你懂我意思吧",破折號統一為「——」
+DLGE 01BC7E35451B0A87 / 0,繁,破折号,曼妮潘妮,"What?
+I can't. I'm... well, I'm on a date,
+and you're suspended.
+You'll need to report this to HQ. Go through the proper channels—","什麼？不行。我告訴過你我在約會，而且你被停職了
+你得向總部報告這件事，走正規管道──","什麼？不行。我告訴過你我在約會，而且你被停職了
+你得向總部報告這件事，走正規管道——",破折號統一為「——」
+DLGE 01BEBBD67043913B / 1,繁,破折号,曼妮潘妮,Wha— ugh—,哇──呃──,哇——呃——,破折號統一為「——」
+DLGE 01BEBBD67043913B / 10,繁,破折号,曼妮潘妮,Noth–,沒──,沒——,破折號統一為「——」
+DLGE 01BEBBD67043913B / 2,繁,破折号,曼妮潘妮,Som– thi-,有──點──,有——點——,破折號統一為「——」
+DLGE 01BEBBD67043913B / 7,繁,破折号,曼妮潘妮,Mh—,唔──,唔——,破折號統一為「——」
+DLGE 01CB2E97C7FA568C / 0,繁,破折号,小販,"I know what you need -- a pre-loaded crypto wallet.
+Looks nice and clean. Runs dirty as hell. All you do is plug this in and it steals while you smile.
+Click and collect, my friend. The way of the future!","我知道你需要什麼──一個預載的加密貨幣錢包
+看起來平平無奇，但用起來可是另有玄機
+只要把它插進去，就能笑著收錢
+點擊即得，我的朋友，這就是未來！","我知道你需要什麼——一個預載的加密貨幣錢包
+看起來平平無奇，但用起來可是另有玄機
+只要把它插進去，就能笑著收錢
+點擊即得，我的朋友，這就是未來！",破折號統一為「——」
+DLGE 01CB4890F5C1C61D / 0,繁,破折号,賓客,"Completely drowned me, the blond buffoon!",──那個金髮蠢貨把整杯酒都潑到我身上了！,——那個金髮蠢貨把整杯酒都潑到我身上了！,破折號統一為「——」
+DLGE 01CCE4C6D18F5A57 / 0,繁,破折号,當地人{0},"Saw her over by the fight pit, she stepped in a puddle of blood and teeth
+and had a face like Samba when you slapped him with that fish.",在格鬥場那邊看到她──她踩進一灘血跟牙齒裡，臉色跟森巴被你用那條魚打到的時候一樣難看,在格鬥場那邊看到她——她踩進一灘血跟牙齒裡，臉色跟森巴被你用那條魚打到的時候一樣難看,破折號統一為「——」
+DLGE 01D257B18B51539F / 0,繁,破折号,小販,"Comms, scanners, jammers, walkie talkies, burners and bugs!
+From baby monitors to battlefield tech, I stock it all.
+The signal is clear and the price is always right!","通訊器、掃描器、干擾器、對講機、拋棄式手機和竊聽器──
+從嬰兒監視器到戰場科技，我這裡什麼都有。訊號清楚，價格永遠公道！","通訊器、掃描器、干擾器、對講機、拋棄式手機和竊聽器——
+從嬰兒監視器到戰場科技，我這裡什麼都有。訊號清楚，價格永遠公道！",破折號統一為「——」
+DLGE 01D2CDA246B43FB8 / 0,繁,破折号,擂台負責人,Here he is - The Hammer!,他來了──鐵鎚！,他來了——鐵鎚！,破折號統一為「——」
+DLGE 01D4A3A04E06B297 / 0,繁,破折号,小販,"I've got Indian chai, English breakfast, mountain khat, Somali leaves, I sell it all.
+Come on over and taste a little! Come, come over!",我有印度茶、英式早餐茶、高山阿拉伯茶、索馬利亞茶葉──我什麼都賣。快來嚐一口！來──快來！,我有印度茶、英式早餐茶、高山阿拉伯茶、索馬利亞茶葉——我什麼都賣。快來嚐一口！來——快來！,破折號統一為「——」
+DLGE 01D9ED56C7143C04 / 0,繁,破折号,龐德,"Come on, come on, bloody thing! Don't go anywhere!",快啊，快啊──這鬼東西！你別給我亂跑！,快啊，快啊——這鬼東西！你別給我亂跑！,破折號統一為「——」
+DLGE 01E34117597C8B7F / 0,繁,破折号,當地人{0},--it was a sure thing! He was supposed to win!,─那可是穩贏的！他本來該贏才對！,——那可是穩贏的！他本來該贏才對！,破折號統一為「——」
+DLGE 01E55E728FA87D16 / 0,繁,破折号,龐德,It is. Someone just tried to kill me.,──對。有人剛才想殺我,——對。有人剛才想殺我,破折號統一為「——」
+DLGE 01E6EEFAA15CC2D5 / 0,繁,破折号,Q,"Okay, next item. A sleek upgrade to a timeless classic, the smoke grenade.
+This small-scale, lightweight projectile blocks visibility, leaving an opponent open to attack.
+Go on, have a go.","很好，接下來：經典裝備的全新升級版──煙霧彈
+這種小而輕的投擲物，能遮蔽視線，讓對手露出破綻。試試看吧","很好，接下來：經典裝備的全新升級版——煙霧彈
+這種小而輕的投擲物，能遮蔽視線，讓對手露出破綻。試試看吧",破折號統一為「——」
+DLGE 01E7C65AC5BCD195 / 0,繁,破折号,海盜{0},"When that bitch cut me I knew things were going to get messy.
+Her face when I shot her dog; never heard someone scream so loud.","那婊子劃傷我的時候，我就知道事情會變得很棘手
+我射殺她狗的時候她的表情──從沒聽過有人叫得那麼大聲","那婊子劃傷我的時候，我就知道事情會變得很棘手
+我射殺她狗的時候她的表情——從沒聽過有人叫得那麼大聲",破折號統一為「——」
+DLGE 01E80AA0334F4F9D / 0,繁,破折号,龐德,"Okay James, two containers: B4 or G9. Which one's first?",好吧，詹姆士，兩個貨櫃──B4 或 G9。先去哪個？,好吧，詹姆士，兩個貨櫃——B4 或 G9。先去哪個？,破折號統一為「——」
+DLGE 01EBED6596F5C5A5 / 0,繁,破折号,擂台負責人,"Up next, born from shadow, desert nightmares made flesh;
+these two don't fight fair or clean, put your hands together for the twin terrors -
+The Jnoun!","接下來，從陰影中誕生，沙漠的惡夢化為肉身
+這兩位打架不公平也不乾淨，請大家為雙重恐懼──「邪靈」歡呼！","接下來，從陰影中誕生，沙漠的惡夢化為肉身
+這兩位打架不公平也不乾淨，請大家為雙重恐懼——「邪靈」歡呼！",破折號統一為「——」
+DLGE 01EE920F361FD960 / 2,繁,破折号,敵人,"The sniper, where is he?",狙擊手──他在哪裡？,狙擊手——他在哪裡？,破折號統一為「——」
+DLGE 01EF1FF6D11DFAC9 / 0,繁,破折号,阿里,"Lastly: bids are bound by blood.
+There are no retractions.",最後──出價就跟血契一樣，不能反悔,最後——出價就跟血契一樣，不能反悔,破折號統一為「——」
+DLGE 01F2598465327165 / 0,繁,破折号,亞丹,"All right then, here we go!
+Remember - eyes on the jewel!","好了，開始吧！
+記住──眼睛盯著寶石！","好了，開始吧！
+記住——眼睛盯著寶石！",破折號統一為「——」
+DLGE 01F28ADCA40E1C50 / 0,繁,破折号,海盜{0},"Tell that to Abdoulahi.
+Oh wait, you can't, because he's dead.",去跟阿布杜拉希說啊，噢等等，你不行──因為他死了,去跟阿布杜拉希說啊，噢等等，你不行——因為他死了,破折號統一為「——」
+DLGE 01FB344B263B51D4 / 0,繁,破折号,譯者,"From this day forward, every weapon used by my soldiers - be it a rifle, drone or artillery -
+will come only from the hands of Bawma. An exclusive contract with unlimited volume.","從今天起，我士兵使用的所有武器──無論是步槍、無人機還是火砲──都只會來自鮑馬之手
+一份數量無限的獨家合約","從今天起，我士兵使用的所有武器——無論是步槍、無人機還是火砲——都只會來自鮑馬之手
+一份數量無限的獨家合約",破折號統一為「——」
+LOCR 0116307CABEF4634 / 6B0E31F0,繁,破折号,,"Absolutely no smoking on the cantina balcony of the gala! 
+Director Hamilton","晚宴吧檯區陽台嚴禁吸菸！
+──漢彌爾頓主任","晚宴吧檯區陽台嚴禁吸菸！
+——漢彌爾頓主任",破折號統一為「——」
+LOCR 0116307CABEF4634 / D6C45D3E,繁,破折号,,"Two on-duty guards will be issued with security passes for anyone requiring access on the night. 
+I'll have the names closer to the date. 
+Director Hamilton","當晚安全通行證將發給兩名值班警衛，供任何需要進出的人使用。
+日子快到時會再公布發放人選。
+──漢彌爾頓主任","當晚安全通行證將發給兩名值班警衛，供任何需要進出的人使用。
+日子快到時會再公布發放人選。
+——漢彌爾頓主任",破折號統一為「——」
+LOCR 0116307CABEF4634 / F8F9A61D,繁,破折号,,"Under no circumstances is the power on the main door of the museum to be tampered with! 
+To ensure this the generator needs to remain powered on at all times so we do not cause any disruption to the building's security systems. 
+I'm counting on you, lads. Do not make me look bad! 
+Eugene.","無論發生什麼事，都不准擅自碰博物館大門的電源！
+為此，請務必確保發電機一切運作正常，以免干擾整棟建築的保全系統。
+交給你們了，夥伴，可別讓我難堪！
+──尤金","無論發生什麼事，都不准擅自碰博物館大門的電源！
+為此，請務必確保發電機一切運作正常，以免干擾整棟建築的保全系統。
+交給你們了，夥伴，可別讓我難堪！
+——尤金",破折號統一為「——」
