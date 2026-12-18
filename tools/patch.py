@@ -163,7 +163,7 @@ def uninstall():
     print('已把 packagedefinition 的 patchlevel 改回 0')
 
 
-RELEASE = 'v1.8'  # 发布版本号，发新 Release 前改
+RELEASE = 'v1.9'  # 发布版本号，发新 Release 前改
 PACKAGE = f'007FL-zh-Fix-{RELEASE}.zip'  # 发布给玩家的压缩包，放在 build/；安装说明写在 Release 页面
 
 
