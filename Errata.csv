@@ -24,8 +24,13 @@ LOCR 019ACD7BF6EEE5FD / EBD3BCE0,简,标签或按键,,"{ES_QuickMeleeAttack} twi
 LOCR 01C60F7F0A636F7D / 86D50E2C,简,标签或按键,,Gadgets Online,['Ivy_Setpieces_ExoDamien_GadgetsOnline_D'],装置已上线,显示内部字符串 ID
 DLGE 01002E3BD8CE1EE8 / 0,简,意思错误,敌人{0},"Yeah.
 This one's armed.",是啊，这个人居然有枪,是啊，这个已经激活了,armed 指炸弹已激活，不是“有枪”
+DLGE 0101BBDBAD9BB98F / 0,简,意思错误,平民,No tours today. Move along.,今天谢绝参观，走吧,不好意思，这里不能随便进来,配音与字幕不同，按配音翻译
+DLGE 0101BBDBAD9BB98F / 1,简,意思错误,平民,Okkkk... just get out of here.,好吧......快出去吧,年轻人，我得请你离开,配音与字幕不同，按配音翻译
+DLGE 0101BBDBAD9BB98F / 2,简,意思错误,平民,Okkkk... just get out of here.,好吧......快出去吧,不好意思，我不能让你就这么进来,配音与字幕不同，按配音翻译
+DLGE 0101BBDBAD9BB98F / 3,简,意思错误,平民,What are you on about? Just get out of here.,你在胡扯什么？滚出去,你好，老兄，后面谁都不能进,配音与字幕不同，按配音翻译
 DLGE 010373C17762BCA9 / 0,简,意思错误,海盗,"I suppose now that Aziz is gone, Tahra's back on the market.",既然阿齐兹已经不在了，塔兹应该回到市场了,既然阿齐兹已经不在了，塔赫拉大概又是单身了,back on the market 是“恢复单身”；人名 Tahra 误作“塔兹”
 DLGE 0104908B94642E57 / 0,简,意思错误,钱伯斯,"See you, Bond.",要走了，詹姆斯？,回头见，邦德,原译与英文对不上，应是按旧版台词译的
+DLGE 0105A6FC75F04E14 / 2,简,意思错误,雇佣兵,"Tsk, mm mm, you can not come this way.",啧，不行，你不能从这里走,此路不通,配音与字幕不同，按配音翻译
 DLGE 010616FE4BEC2259 / 0,简,意思错误,邦德,"Of course. THEIA is the future.
 Except... Knightfall wasn't a single isolated incident.
 THEIA made mistakes again and again
@@ -42,6 +47,10 @@ DLGE 010A4B1FD616DDA8 / 0,简,意思错误,邦德,About ready for the mission br
 DLGE 010B04836E3ED263 / 0,简,意思错误,Valhalla,Arming missiles. Twelve per cent complete. Stand by.,导弹武装中。完成12%。待命,导弹激活中。已完成12%。请待命,arming 指武器激活，不是“武装”
 DLGE 010B57EC1E00ABC5 / 3,简,意思错误,平民,"Tourists, eh? Anyway, where was I...?",游客真没礼貌总之，我刚说到哪儿了？,这些游客啊。总之，我刚说到哪儿了？,原文只是“游客嘛”，没有“真没礼貌”，且两句之间缺标点
 DLGE 010CE91914F9251E / 0,简,意思错误,韦伯安保{0},Since he signed with the Foreign Office.,自从他与国防部签约以来,自从他与外交部签约以来,Foreign Office 是外交部
+DLGE 010D29FF23A7CD96 / 0,简,意思错误,平民,"Whatever. Just be quick, ok?",随便了，快点，行吗？,要我叫保安吗？,配音与字幕不同，按配音翻译
+DLGE 010D29FF23A7CD96 / 1,简,意思错误,平民,Bloody hell. Don't let me stop you.,真见鬼了。行了，我不拦着你,真烦人，赶紧走吧,配音与字幕不同，按配音翻译
+DLGE 010D29FF23A7CD96 / 2,简,意思错误,平民,Bloody hell. Don't let me stop you.,真见鬼了。行了，我不拦着你,哦……听着，如果你不走开，我就叫保安了,配音与字幕不同，按配音翻译
+DLGE 010D29FF23A7CD96 / 3,简,意思错误,平民,"Ha, sounds like my Christmas lights. Go ahead, do your thing.",哈，听着跟我家那圣诞彩灯一个德行。行了，干你的活儿吧,保安可不会这么客气。走吧,配音与字幕不同，按配音翻译
 DLGE 010D4A03169EFCF9 / 0,简,意思错误,格林威,More of Damien's men are headed your way.,如果达米安的人正朝你那边去，那就更多了,达米安又有一批手下朝你那边去了,原译“如果……那就更多了”与原文意思不符
 DLGE 010DEAB6E2681555 / 0,简,意思错误,邦德,IDs are in the bag.,身份证件都在袋子里了,身份证件搞定了,in the bag 是“到手了”，不是“在袋子里”
 DLGE 010ECAC45B3AED08 / 0,简,意思错误,海盗{0},"Hey, you wouldn't happen to have spare engine block kicking around?
@@ -106,7 +115,7 @@ DLGE 011B23ED6682CE63 / 0,简,意思错误,军情六处员工{0},Have you met yo
 DLGE 011B3F48EE62AC4D / 0,简,意思错误,平民,No -- is it dangerous?,不。很危险吗？,没见过。很危险吗？,No 在这里回答的是“见没见过”
 DLGE 011BD9B549AE1B87 / 0,简,意思错误,门罗,You shouldn't even be here!,你傲慢又自私,你根本就不该在这儿！,译文与原文无关
 DLGE 011C34C78F8EF27F / 0,简,意思错误,伊索拉,"Eggs and omelets, James. I'll meet you up top.",分头行动，詹姆斯，顶上会合,成大事必有牺牲，詹姆斯。我们顶上会合,Eggs and omelets 意为成事必有代价，不是“分头行动”；与邦德那句统一
-DLGE 011C6CC36CEB11A7 / 5,简,意思错误,邦德,"What, was that it?",刚才那是什么？,什么，就这样？,"What, was that it? 是嫌太简单（1.4.0 新增）"
+DLGE 011C6CC36CEB11A7 / 5,简,意思错误,邦德,"What, was that it?",刚才那是什么？,哦，就这样？,配音与字幕不同，按配音翻译
 DLGE 011DEC168B8E9E63 / 0,简,意思错误,邦德,Better get that mission briefing from Moneypenny.,建议你去找钱班霓拿任务简报,我最好去找钱班霓拿任务简报,邦德在自言自语，不是建议别人
 DLGE 011ED19AF678B86A / 8,简,意思错误,邦德,Sorry. All the time I've got.,抱歉。我有那么多时间,抱歉，我就只有这么点时间,意思是“我只能给这么多时间”，原译意思相反
 DLGE 011F41D7EFAD68D2 / 2,简,意思错误,雇佣兵,Hey! I told you to leave?,嘿！我叫你离开了吗？,嘿！不是叫你离开吗？,原句是责问“我不是叫你走了吗”，原译意思反了
@@ -118,9 +127,17 @@ DLGE 012192CEB51AEB25 / 0,简,意思错误,客人,Oh... they did? What do you th
 你觉得我该怎么办？",后半句问的是“我该怎么办”
 DLGE 0121936E50365ABD / 0,简,意思错误,邦德,"To be fair, I did aim for the barrel.",说句公道话，我瞄准的是枪管,说句公道话，我瞄准的是油桶,barrel 在这里是油桶（下一句是“易爆物品”），不是枪管
 DLGE 0121C8D997F1777A / 0,简,意思错误,邦德,"Looks like I'm getting my hands dirty, then.",看来我只能自己凑了,看来只能我亲自动手了,getting my hands dirty 是亲自动手
+DLGE 01228E8F2801D281 / 0,简,意思错误,雇佣兵,Stop right now! Come here!,马上站住！过来！,先生，你恐怕不该在这儿,配音与字幕不同，按配音翻译
+DLGE 01228E8F2801D281 / 1,简,意思错误,雇佣兵,Stop immediately! What are you doing?,立刻停下！你在干什么？,你！你确定你该在这儿吗？,配音与字幕不同，按配音翻译
+DLGE 01228E8F2801D281 / 2,简,意思错误,雇佣兵,"Hello, can I ask what are you are doing here",你好，请问你在这干什么？,打扰一下，有什么需要帮忙的吗？,配音与字幕不同，按配音翻译
+DLGE 01228E8F2801D281 / 3,简,意思错误,雇佣兵,"Hey, where are you going?",喂！你要去哪？,喂，你在这儿干什么？,配音与字幕不同，按配音翻译
 DLGE 0122BABE0AE03A80 / 0,简,意思错误,平民,How did you get in here?,哦！你真的不能待在这儿,你怎么进来的？,原译与英文对不上，应是按旧版台词译的
 DLGE 0122BABE0AE03A80 / 1,简,意思错误,平民,"Er, you shouldn't be back here.",哦！先生，您是从哪儿冒出来的？,呃，你不该到后面来,原译与英文对不上，应是按旧版台词译的
 DLGE 01231DDD2F6CD0D9 / 0,简,意思错误,邦德,It looks like you're just setting up shop. New office?,看起来你们刚成立新店......办公室,看样子你们才刚安顿下来。这是新办公室？,setting up shop 是“刚开张、刚安顿”，原译“成立新店……办公室”不通
+DLGE 01232439152CED57 / 0,简,意思错误,平民,Excuse me. People can’t just walk back here.,打扰一下，你不能就这么走到后面,你走吧,配音与字幕不同，按配音翻译
+DLGE 01232439152CED57 / 1,简,意思错误,平民,"I need to ask you to leave, young man.",我得请你离开，年轻人,听着，快走,配音与字幕不同，按配音翻译
+DLGE 01232439152CED57 / 2,简,意思错误,平民,"I need to ask you to leave, young man.",我得请你离开，年轻人,出去！,配音与字幕不同，按配音翻译
+DLGE 01232439152CED57 / 3,简,意思错误,平民,Excuse me! I can’t have you just walking in here.,打扰一下！我不能让你就这么走进来,走！,配音与字幕不同，按配音翻译
 DLGE 01238E71656259BE / 0,简,意思错误,格林威,"It's good to be back, but we're not out of the woods just yet.
 Damien brought a small army with him.",回来真好，但我们还没脱离险境，韦伯带来了一支小型军队,回来真好，但我们还没脱离险境，达米安带来了一支小型军队,原文是达米安，不是韦伯
 DLGE 0123C8684A19B2F9 / 0,简,意思错误,军情六处员工,Commander Bond. The bridge is yours.,邦德指挥官，舰桥由您指挥,邦德中校，舰桥交给您了,Commander 是海军军衔“中校”
@@ -144,18 +161,28 @@ with whoever managed to piss Webb off.","拿到了，不过我一点也不担心
 我们这儿人手足够，能把惹恼韦伯的家伙打得满地找牙","是啊，不过我一点也不担心
 我们这儿人手足够，能把惹恼韦伯的家伙打得满地找牙",Yeah 是附和，不是“拿到了”
 DLGE 0129D57A004F4EC4 / 0,简,意思错误,军情六处员工,"Barely. Sprinkler fluid will have to go, that's for certain.",勉强，但洒水器肯定得拆掉,勉强塞得下，不过玻璃水肯定得放掉,Sprinkler fluid 指车上的玻璃水，不是洒水器
+DLGE 012A69285BA72959 / 0,简,意思错误,安保,Hey! You can't come through here.,嘿！你不能从这儿过来,我不想再见到你,配音与字幕不同，按配音翻译
+DLGE 012A69285BA72959 / 2,简,意思错误,安保,"Uh, Leave, now!",呃，马上离开！,别让这事变成麻烦,配音与字幕不同，按配音翻译
+DLGE 012A69285BA72959 / 3,简,意思错误,安保,You can't just wander in here!,你不能就这么走进来！,别再这样了，好吗？,配音与字幕不同，按配音翻译
 DLGE 012C1A33D08DE722 / 0,简,意思错误,平民,Excuse me!? I think you should leave.,请原谅！？我想你应该离开了,喂？！我想你应该离开了,“Excuse me!?”表示不满，不是“请原谅”
+DLGE 012C1A33D08DE722 / 1,简,意思错误,平民,"Uh, buddy, you aren't allowed here.",呃，哥们儿，你不能在这儿,我已经告诉过您了，先生，您不能待在这儿,配音与字幕不同，按配音翻译
 DLGE 012C9595BE409D5B / 0,简,意思错误,邦德,Enjoyed that.,尝尝这个！,真过瘾,Enjoyed that 是说刚才很过瘾
 DLGE 012D2D536A576BC7 / 0,简,意思错误,安保{0},"Upstairs on the second floor doing what he does best,
 living like a King, smoking cigarettes and knocking back the bourbon.",在二楼享受他最拿手的生活——像国王般抽着雪茄，喝着波本,在二楼享受他最拿手的生活——像国王般抽着香烟，喝着波本,cigarettes 是香烟
+DLGE 012FB47AEE86FA3C / 0,简,意思错误,雇佣兵,Stop! You shouldn't be here.,站住！你不应该在这里,你好？请问你在这儿做什么？,配音与字幕不同，按配音翻译
+DLGE 012FB47AEE86FA3C / 1,简,意思错误,雇佣兵,"Excuse me, who are you?!",等等，你是谁？！,喂，你要去哪儿？,配音与字幕不同，按配音翻译
+DLGE 012FB47AEE86FA3C / 2,简,意思错误,雇佣兵,You're in a restricted area!,这里是限制区域！,你好？你没走错地方吧？,配音与字幕不同，按配音翻译
+DLGE 012FB47AEE86FA3C / 3,简,意思错误,雇佣兵,Hey! Why are you over there?,嘿！你在那边干什么？,有什么事吗？,配音与字幕不同，按配音翻译
 DLGE 013061EA524F3EA0 / 0,简,意思错误,韦伯安保{0},You got some sort of a problem?,请你配合工作,你有什么意见吗？,原译“请你配合工作”与原文不符
 DLGE 01308B27D281E645 / 0,简,意思错误,安保,Hell no. Is it dangerous?,不是吧，危险吗？,当然没见过。危险吗？,Hell no 在这里回答的是“见没见过”
 DLGE 013136123F6A239C / 0,简,意思错误,韦伯员工,"Look, hey, if you can't cut the mustard,
 don't get on a helicopter in the middle of the Southern Ocean, am I right?",听着，要是受不了噪音，就别在暴风雪天坐直升机，我说得对不对？,听着，要是没那个本事，就别跑到南大洋中间去坐直升机，我说得对不对？,cut the mustard 是“够格”；Southern Ocean 是南大洋
 DLGE 01320A042883DF8A / 1,简,意思错误,邦德,"Right, Q's waiting.",去吧，Q在等你,对，Q还在等着呢,邦德在自言自语，不是催别人去
+DLGE 0132214C25FA8423 / 0,简,意思错误,雇佣兵,Hey! What happened to him?,喂！他怎么了？,喂！怎么回事？,配音与字幕不同，按配音翻译
 DLGE 0132269CA5191F4D / 0,简,意思错误,Q,Good choice! Just the right side of ostentatious.,选得好！既低调又不失格调,选得好！够气派，又不至于太张扬,原译“低调”与原意相反
 DLGE 013281CC7308704C / 0,简,意思错误,平民,No requests mate. Go back.,没有请求，朋友，回去,不接受点歌，朋友，回去吧,requests 是点歌
 DLGE 0132EEE59FDB6491 / 0,简,意思错误,敌人{0},What the hell!,搞什么鬼！那不是我的猛禽越野车吗？,搞什么鬼！,原文只有 What the hell!，“猛禽越野车”一句没有出处
+DLGE 01338AE1AE6ECDCA / 3,简,意思错误,安保,"Alright, get going.",好了，走吧,我叫你走了,配音与字幕不同，按配音翻译
 DLGE 0133AF40241A3CFC / 0,简,意思错误,安保,No shit. Have a look around.,别瞎说，四下看看吧,不会吧？四下看看吧,No shit 在这里是吃惊，对方随后就让你去看，不是“别瞎说”
 DLGE 0133D32ED8E22F81 / 0,简,意思错误,钱班霓,"Just had Q in my ear.
 Don't use the dart or laser on anyone we need to bug.
@@ -175,7 +202,20 @@ Sure. Give me ten minutes.","我们需要两个人才能让这计策奏效，单
 好的，给我十分钟","我们需要两个人才能让这计策奏效，单独行动的话，成功率怎么样？
 明白了，那我们只能推迟了，我来做一下后续潜入的预测。
 好的，给我十分钟",push it 在这里是推迟行动，下一句“后续潜入”也印证了
+DLGE 0135AF0B2ECB8596 / 0,简,意思错误,平民,You! You're taking the piss mate.,你！朋友你是在耍我吧,你知道我们这里怎么对付偷偷摸摸的人吗？,配音与字幕不同，按配音翻译
+DLGE 0135AF0B2ECB8596 / 1,简,意思错误,平民,You! You're taking the piss mate.,你！朋友你是在耍我吧,你知道我们怎么对付老鼠吗？,配音与字幕不同，按配音翻译
+DLGE 0135AF0B2ECB8596 / 2,简,意思错误,平民,You! You're taking the piss mate.,你！朋友你是在耍我吧,你现在就走,配音与字幕不同，按配音翻译
+DLGE 0135AF0B2ECB8596 / 3,简,意思错误,平民,You! You're taking the piss mate.,你！朋友你是在耍我吧,我不会再重复了，走吧,配音与字幕不同，按配音翻译
+DLGE 013661F07EC99EDF / 0,简,意思错误,平民,"Uh, you shouldn’t really be here.",呃，你真的不应该在这儿,呃……你得离开，就现在,配音与字幕不同，按配音翻译
+DLGE 013661F07EC99EDF / 1,简,意思错误,平民,"Sorry mate, you can't be here.",抱歉朋友，你不能待在这儿,搞什么？你不能就这么走进来！,配音与字幕不同，按配音翻译
+DLGE 013661F07EC99EDF / 2,简,意思错误,平民,Hello!? This area is off limits I'm afraid.,喂！？抱歉，这里禁止入内,喂，马上掉头,配音与字幕不同，按配音翻译
+DLGE 013661F07EC99EDF / 3,简,意思错误,平民,"Ah, sorry, but this area’s off-limits.",啊，抱歉，这里禁止入内,你！你不应该在这儿,配音与字幕不同，按配音翻译
 DLGE 0136DE8A7E162D84 / 1,简,意思错误,庞森比,Why don't you sit down?,你为什么不坐下？,坐下吧,Why don't you 是建议，不是质问
+DLGE 01392E0E12297C56 / 0,简,意思错误,平民,Start moving.,快走,好吧！,配音与字幕不同，按配音翻译
+DLGE 0139382F375A5907 / 0,简,意思错误,平民,Don't be weird.,别这么奇怪,走开,配音与字幕不同，按配音翻译
+DLGE 0139382F375A5907 / 1,简,意思错误,平民,"Go on, keep going.",走吧，继续走,换个地方去吧,配音与字幕不同，按配音翻译
+DLGE 0139382F375A5907 / 2,简,意思错误,平民,I'm not going to change my mind.,我是不会改变主意的,离开这个区域,配音与字幕不同，按配音翻译
+DLGE 0139382F375A5907 / 3,简,意思错误,平民,I see I've made a good friend.,看来我交了个好朋友,继续走,配音与字幕不同，按配音翻译
 DLGE 01399BF07C42E9D1 / 0,简,意思错误,雇佣兵,"No shit. Yeah, have a look around.",别瞎说。好啊，四下看看吧,不会吧？好啊，四下看看吧,No shit 在这里是吃惊，对方随后就让你去看，不是“别瞎说”
 DLGE 0139B4DB12682C5D / 0,简,意思错误,雇佣兵{0},"You should have seen the size of it. That rock was as big as my fist.
 I'm not kidding. It has to be worth a small fortune.
@@ -233,6 +273,9 @@ Ramon's spent millions compensating the families' medical care and expenses over
 是他弟弟劳尔做的这笔交易，
 他当时还以为自己是在造福一方
 拉蒙在过去二十年里花了数百万补偿那些家庭的医疗费用和开销",making a difference 是以为自己在做好事
+DLGE 01411A9976D82862 / 1,简,意思错误,雇佣兵,You! What are you still doing here?,喂！你怎么还在这里？,喂！等一下！,配音与字幕不同，按配音翻译
+DLGE 01411A9976D82862 / 2,简,意思错误,雇佣兵,Didn't I tell you to stay away?,我没叫你离远点吗？,喂，别急着走,配音与字幕不同，按配音翻译
+DLGE 01411A9976D82862 / 3,简,意思错误,雇佣兵,Why am I seeing you here again?,我怎么又在这看见你了？,喂，站住！话还没说完呢,配音与字幕不同，按配音翻译
 DLGE 014332A89A7FDE00 / 0,简,意思错误,邦德,Oi! I need to find Saunders. There's a chance the suspect is dressed as security. That bastard could be hiding right under your noses.,哦！我得找桑德斯，嫌疑人可能打扮成了安保人员，那个混蛋可能就藏在你们眼皮底下,喂！我得找桑德斯，嫌疑人可能打扮成了安保人员，那个混蛋可能就藏在你们眼皮底下,Oi 是招呼人的“喂”
 DLGE 01439DE225FD1A55 / 0,简,意思错误,辛格,"Give her hell, okay?
 We need her to call her handler.",给她点颜色瞧瞧，明白吗？我们得逼她联系指挥官,给她点颜色瞧瞧，明白吗？我们得逼她联系上线,handler 指线人的上线，不是指挥官
@@ -256,6 +299,7 @@ There will be consequences!","你根本不知自己在做什么
 我们绝不接受，这会是两败俱伤！","你根本不知自己在做什么
 我们绝不接受，后果自负！",There will be consequences 是警告对方要承担后果
 DLGE 0147CFFE68A17DE3 / 1,简,意思错误,邦德,End of the line.,穷途末路,到终点了,End of the line 在此是“到终点了”，不是“穷途末路”（1.4.0 新增）
+DLGE 0148CF71B7414FFD / 0,简,意思错误,平民,Out!,出去！,快走！,配音与字幕不同，按配音翻译
 DLGE 014911CEAF472828 / 0,简,意思错误,平民,No shit. Have a look around.,别瞎说。四下看看吧,不会吧？四下看看吧,No shit 在这里是吃惊，对方随后就让你去看，不是“别瞎说”
 DLGE 0149C34BB95833E3 / 0,简,意思错误,邦德,It's a gift.,我是天煞孤星,这是我的天赋,gift 在此指天赋
 DLGE 014A0E7F029A22A5 / 0,简,意思错误,塞琳娜,"Thank you for asking.
@@ -265,9 +309,11 @@ As far as I'm concerned, I have the best job in the world.","多谢问我。我�
 在我看来，我拥有世界上最好的工作","多谢问我。我有两个学位，表现心理学博士和博弈论硕士
 在我看来，我拥有世界上最好的工作",performance psychology 是表现心理学，game theory 是博弈论
 DLGE 014A0F5BC0BEE657 / 0,简,意思错误,员工{0},Please. He likes to drinks as much as the next guy.,拜托，他的酒量和其他人比都还算差的了,拜托，他跟别人一样爱喝酒,原意是他和谁都一样爱喝，不是酒量差
+DLGE 014A43397BB935E9 / 0,简,意思错误,安保,"Oh right, yeah, go on through.",噢，对。是啊，进去吧,好样的。我长话短说,配音与字幕不同，按配音翻译
 DLGE 014C227A6673E6BC / 3,简,意思错误,安保,Stop! You're in a secure zone!,站住！这里是安全区域！,站住！这里是警戒区域！,secure zone 是戒严的禁区，“安全区域”意思反了
 DLGE 014CEB15C8B44DC7 / 5,简,意思错误,雇佣兵,Keep away from that!,给我出来！,离那东西远点！,原译与英文对不上，应是按旧版台词译的
 DLGE 014CF05779861820 / 0,简,意思错误,敌人{0},They are all armed.,他们全都有枪,它们全都已经激活了,armed 指炸弹已激活，不是“有枪”
+DLGE 014DC9067089F2B1 / 3,简,意思错误,平民,Just a bit further.,再往前走一点,快点，我可没一整天时间,配音与字幕不同，按配音翻译
 DLGE 014DF7485EC888B1 / 0,简,意思错误,安保,No shit. Have a look around.,别瞎说，四下看看吧,不会吧？四下看看吧,No shit 在这里是吃惊，对方随后就让你去看，不是“别瞎说”
 DLGE 014EBD0A51BFB9C6 / 0,简,意思错误,Q,"I knew him for 25 years. The good years... and what came after.
 Operation Knightfall changed him. He slipped into darkness.
@@ -288,7 +334,12 @@ and if that's not a reason to celebrate then I don't know what is.","我认识�
 他回来了，比以往任何时候都要鲜活
 多亏了你，他走得轰轰烈烈，而不是在此残喘
 如果这都不值得庆祝，那我真不知道还有什么值得了",Knightfall 是行动代号，“骑陨”生造难懂
+DLGE 014F1E2BF6B160F2 / 0,简,意思错误,安保,"Oh right, yeah, go on through.",噢，对。是啊，进去吧,好样的。我长话短说,配音与字幕不同，按配音翻译
 DLGE 01501EE760F7DF2A / 0,简,意思错误,邦德,If life gives you lemons.,一种见招拆招的概念,生活给你柠檬，你就做柠檬水嘛,原文是谚语 If life gives you lemons（顺势而为），不是“见招拆招的概念”
+DLGE 01503BF09D00E678 / 0,简,意思错误,平民,"Help me out here, I told you already.",帮我个忙，我之前就和你说过了,你还记得这地方，对吧？,配音与字幕不同，按配音翻译
+DLGE 01503BF09D00E678 / 1,简,意思错误,平民,"I'm very busy here, can you please leave?",我这儿非常忙，能请你离开吗？,行了，再见，再也别见了，对吧？,配音与字幕不同，按配音翻译
+DLGE 01503BF09D00E678 / 2,简,意思错误,平民,"I'm very busy here, can you please leave?",我这儿非常忙，能请你离开吗？,听好，这是出口,配音与字幕不同，按配音翻译
+DLGE 01503BF09D00E678 / 3,简,意思错误,平民,Do I need to call security?,需要我叫保安吗？,哦，瞧……出口到了,配音与字幕不同，按配音翻译
 DLGE 0150D81E466EBE90 / 0,简,意思错误,军情六处员工,"Nine hours engaged, 30 to handover. I need an extension. Let me check. I'll get back to you.",已经开始9小时，30小时后交接。我需要延期。我先确认一下，稍后回复你,已经工作9小时，还有30分钟交接。我需要延期。我先确认一下，稍后回复你,30 to handover 是 30 分钟后交接，不是 30 小时
 DLGE 0150D8BEEEE2C3F8 / 1,简,意思错误,安保,Stop! You're in a secure zone!,站住！这里是安全区域！,站住！这里是警戒区域！,secure zone 是戒严的禁区，“安全区域”意思反了
 DLGE 0151F39AE5465295 / 0,简,意思错误,门罗,Backseat driver...,不要一直命令我......,坐后座还指挥开车……,门罗嘀咕后座的克蕾西达给开车的邦德指路，原译像门罗自己被命令
@@ -315,6 +366,13 @@ They want their neo-preppy look back.","嘿，如果你这么担心以斯拉的�
 捐一栋楼给学校，或者至少给赛艇队买些新装备，他们肯定很缺。
 拜托，他们那身新预科风打扮，还停留在00年代呢",原文是挖苦赛艇队的打扮过时
 DLGE 01554AE5591D12BE / 1,简,意思错误,平民,Nearly there.,再往前走一点,快到了,与上一句重复，英文是 Nearly there
+DLGE 01560D30F28AD32C / 0,简,意思错误,安保,Get moving!,快走！,又回来再试一次？,配音与字幕不同，按配音翻译
+DLGE 01560D30F28AD32C / 1,简,意思错误,安保,Get out of here!,滚出去！,我发誓，我刚把你轰出去了！,配音与字幕不同，按配音翻译
+DLGE 01560D30F28AD32C / 2,简,意思错误,安保,Time to go!,该走了！,哦，真是——你怎么还在这儿？,配音与字幕不同，按配音翻译
+DLGE 01560D30F28AD32C / 3,简,意思错误,安保,Get going!,快走！,我不是刚把你赶出去了吗？,配音与字幕不同，按配音翻译
+DLGE 0156D0960BF0D9B8 / 1,简,意思错误,雇佣兵,Hello! Are you in the right place?,你好！请问你有来这里的权限吗？,站住。你不该在这儿,配音与字幕不同，按配音翻译
+DLGE 0156D0960BF0D9B8 / 2,简,意思错误,雇佣兵,Can I help with something!?,你有事吗？！,打扰一下，你是谁？,配音与字幕不同，按配音翻译
+DLGE 0156D0960BF0D9B8 / 3,简,意思错误,雇佣兵,Sir! I don't think you are supposed to be here!,先生！我觉得你不该在这！,这里是禁区,配音与字幕不同，按配音翻译
 DLGE 0157913713EC488E / 0,简,意思错误,邦德,"Got it, thanks.",莲花酒吧，知道了，谢谢,知道了，谢谢,原文没有“莲花酒吧”
 DLGE 0157CB104F383CD6 / 0,简,意思错误,军情六处员工{0},"Friday drinks are scripture. I'll be there with bells on.
 I need a wingman if you're game.",周五的酒局可不是小场合，我一定会盛装出席的，到时我还需要个男伴，你愿意吗？,周五的酒局可不是小场合，我一定会盛装出席的，到时我还需要个帮我搭讪的帮手，你愿意吗？,wingman 是帮忙搭讪的同伴，不是男伴
@@ -326,6 +384,13 @@ Please make yourself comfortable while you wait.","帝王别墅马上就为您�
 DLGE 015860164567D8E1 / 0,简,意思错误,平民,Hell no. Wha- is it dangerous?,才不要，怎么，很危险吗？,当然没见过。怎么，很危险吗？,Hell no 在这里回答的是“见没见过”，不是“要不要”
 DLGE 0159CEEEB747225A / 0,简,意思错误,格林威,"After watching that performance, I think it's clear Ali is our man.
 Shouldn't take too much to twist his arm.",看了那场表演之后，我想阿里绝对是站我们这边，要说服他应该不用费什么力气,看了那场表演之后，我想我们要找的就是阿里，要说服他应该不用费什么力气,Ali is our man 是“我们要找的人就是阿里”
+DLGE 015B8CB027149440 / 0,简,意思错误,平民,"Goodbye, sir.",再见，先生,走吧,配音与字幕不同，按配音翻译
+DLGE 015B8CB027149440 / 1,简,意思错误,平民,Much obliged.,非常感谢,到了,配音与字幕不同，按配音翻译
+DLGE 015B8CB027149440 / 3,简,意思错误,平民,Thank you.,谢谢,回见,配音与字幕不同，按配音翻译
+DLGE 015BBC09372C89A0 / 0,简,意思错误,安保,"You back for another go, then?",你又回来再玩一轮？,给我离远点,配音与字幕不同，按配音翻译
+DLGE 015BBC09372C89A0 / 1,简,意思错误,安保,"I swear, I just threw you out!",我发誓，我刚把你轰出去了！,够了，我不会再警告你了,配音与字幕不同，按配音翻译
+DLGE 015BBC09372C89A0 / 2,简,意思错误,安保,"Oh, for— why are you still here?",哦，真是，你怎么还在这儿？,我已经懒得警告你了,配音与字幕不同，按配音翻译
+DLGE 015BBC09372C89A0 / 3,简,意思错误,安保,Didn't I just throw you out?,我不是刚把你赶出去了吗？,下一步怎么走，想好了,配音与字幕不同，按配音翻译
 DLGE 015C01B377B588A9 / 0,简,意思错误,格林威,"Once. She was a special liaison with the Treasury.
 After Knightfall, I was in a dark place
 and she couldn't handle it.
@@ -336,8 +401,17 @@ Long story not nearly short enough.","爱过，她曾是财政部的特派联络
 骑士陨落事件后我意志消沉，她受不了
 就去了海外工作。我说得有点多了",Knightfall 是行动代号，“骑陨”生造难懂
 DLGE 015C1DC2291E80C8 / 0,简,意思错误,邦德,Ramon took the Q-Trak pretty quickly. What did you have on him?,拉蒙立刻就把Q追踪器拿走了，查到什么了吗？,拉蒙这么快就收下了Q追踪器，你捏着他什么把柄？,have on him 是抓住对方的把柄
+DLGE 015D2D4B87B6677C / 0,简,意思错误,平民,You! You're taking the piss mate.,你！朋友你是在耍我吧,我现在受够了,配音与字幕不同，按配音翻译
+DLGE 015D2D4B87B6677C / 1,简,意思错误,平民,You! You're taking the piss mate.,你！朋友你是在耍我吧,你到底有什么毛病？,配音与字幕不同，按配音翻译
 DLGE 015E2C0B090EB238 / 0,简,意思错误,员工{0},The owner keeps a 1945 Archambeau Rouge in his vault.,老板在他的保险库里保存着一瓶1945年的罗曼尼康帝,老板在他的保险库里保存着一瓶1945年的阿尚博红葡萄酒,原文是虚构酒名 Archambeau Rouge，不是罗曼尼康帝
+DLGE 015E3CBACD442AB7 / 0,简,意思错误,平民,Keep it up.,继续这样,就快到了,配音与字幕不同，按配音翻译
+DLGE 015E3CBACD442AB7 / 1,简,意思错误,平民,Sir? Would you mind? This way.,先生？要不您往这边走？,再往前走一点,配音与字幕不同，按配音翻译
+DLGE 015E3CBACD442AB7 / 2,简,意思错误,平民,Keep walking.,继续走,眼睛向前看,配音与字幕不同，按配音翻译
+DLGE 015E3CBACD442AB7 / 3,简,意思错误,平民,Sir? It's this way. Thank you.,先生？是这边，谢谢,再往前走一点,配音与字幕不同，按配音翻译
+DLGE 015E5DF37AE5B6F9 / 0,简,意思错误,雇佣兵,"Oh right, yeah, go on through.",噢，对。是啊，进去吧,好样的。我长话短说,配音与字幕不同，按配音翻译
 DLGE 015E720954026AB4 / 0,简,意思错误,安保,No shit. Have a look around.,别瞎说，四下看看吧,不会吧？四下看看吧,No shit 在这里是吃惊，对方随后就让你去看，不是“别瞎说”
+DLGE 015E96275E003129 / 0,简,意思错误,平民,You! You're taking the piss mate.,你！老兄你是在耍我吧,最后警告，走开,配音与字幕不同，按配音翻译
+DLGE 015E96275E003129 / 1,简,意思错误,平民,You! You're taking the piss mate.,你！老兄你是在耍我吧,又是你？,配音与字幕不同，按配音翻译
 DLGE 015EA2DA2FD77B7E / 0,简,意思错误,伊索拉,You're only as good as your last job.,你的表现跟上次没两样啊,别人只看你最近一单干得怎么样,原意是只看最近一次表现，不是“跟上次没两样”
 DLGE 015F190CA1919907 / 0,简,意思错误,雇佣兵,Don't move.,保持冷静，我们会解决的,别动,原译与英文对不上，应是按旧版台词译的
 DLGE 015F190CA1919907 / 5,简,意思错误,雇佣兵,Don't move.,保持冷静，我们会解决的,别动,原译与英文对不上，应是按旧版台词译的
@@ -379,8 +453,16 @@ DLGE 0163371FFA030919 / 0,简,意思错误,雇佣兵,No shit. Have a look around
 DLGE 016339DAF8FDAC31 / 4,简,意思错误,克蕾西达,"Wow, this makes your driving look incredible.",哇哦，你的开船技术真不错,哇，跟这比起来，你开车简直是一流水平,是拿来比较对方的车技
 DLGE 0163919358FB6949 / 0,简,意思错误,安保{0},"Well, actually...
 Look I may not make it because I think I might've pulled.",不过......我可能去不了，因为我可能被拉倒了,不过……我可能去不了，因为我好像有艳遇了,pulled 是英式俚语“搭上了人”，原译“被拉倒了”不通
+DLGE 0163E49EAF65888E / 0,简,意思错误,平民,"Very funny. Try the gift shop, sir.",真逗。去礼品店看看吧，先生,好了，那边，你走吧,配音与字幕不同，按配音翻译
+DLGE 0163E49EAF65888E / 1,简,意思错误,平民,"No tours today, sir.",今天不开放参观，先生,瞧，在那边,配音与字幕不同，按配音翻译
+DLGE 0163E49EAF65888E / 2,简,意思错误,平民,"No tours today, sir.",今天不开放参观，先生,请离开吧,配音与字幕不同，按配音翻译
+DLGE 0163E49EAF65888E / 3,简,意思错误,平民,Excuse me. People can’t just walk back here.,打扰一下，你不能就这么走到后面,快点，走吧,配音与字幕不同，按配音翻译
 DLGE 0163E589E68C2AAB / 0,简,意思错误,雇佣兵,No shit. Have a look around.,别瞎说。四下看看吧,不会吧？四下看看吧,No shit 在这里是吃惊，对方随后就让你去看，不是“别瞎说”
 DLGE 0163F76FC887F6D7 / 0,简,意思错误,钱班霓,Ramon's location and vitals are now active.,拉蒙的位置和生命体征现已激活,已经能监测拉蒙的位置和生命体征了,激活的是追踪器，原译说“位置和生命体征激活”不通
+DLGE 016660A34614B96E / 0,简,意思错误,平民,What are you on about? Just get out of here.,你在胡扯什么？滚出去,哦？又是你,配音与字幕不同，按配音翻译
+DLGE 016660A34614B96E / 1,简,意思错误,平民,Really? Oh well I guess you better get on with it.,真的吗？哦，好吧，那你最好快点,先生，我想我跟您说过了，您不能待在这儿,配音与字幕不同，按配音翻译
+DLGE 016660A34614B96E / 2,简,意思错误,平民,Really? Oh well I guess you better get on with it.,真的吗？哦，好吧，那你最好快点,帮帮忙吧，我已经跟你说过了,配音与字幕不同，按配音翻译
+DLGE 016660A34614B96E / 3,简,意思错误,平民,"Whatever. Just be quick, ok?",随便了，快点，行吗？,我这儿忙得很，请你离开好吗？,配音与字幕不同，按配音翻译
 DLGE 0166D1ADE67A641E / 0,简,意思错误,Valhalla,Machine guns armed and ready to fire.,机枪已武装，准备开火,机枪已激活，准备开火,armed 指武器已激活，不是“武装”
 DLGE 016718BF9AA83FC3 / 0,简,意思错误,邦德,Hmm... That thing looks scalable.,唔......那东西看上去是可伸缩的,唔……那东西看上去能爬上去,scalable 在这里是“可攀爬”，不是“可伸缩”
 DLGE 016769C9B6499300 / 0,简,意思错误,邦德,Got it. The command code is Basilisk.,找到了，指令代码是“巴西尔”,找到了，指令代码是“蛇怪”,Basilisk 是蛇怪（与“蛇怪画作”一致），不是人名巴西尔
@@ -398,6 +480,7 @@ DLGE 016E8EB8366088D6 / 0,简,意思错误,邦德,"THEIA makes mistakes.
 And the reason we don't know about it...","THEIA会出错
 而我们不知道原因","THEIA会出错
 而我们之所以不知道……",原句是“我们之所以不知道的原因……”，话没说完
+DLGE 016FF57735DA7A7E / 1,简,意思错误,安保,Out.,出去,怎么又是你。出去！,配音与字幕不同，按配音翻译
 DLGE 01715D533ADD6919 / 0,简,意思错误,达米安,"Oh, James, now you're just trying to --
 trying to provoke me.
 Well, have it your way.",哈，詹姆斯，你是想故意惹我生气吗？你试试看,哈，詹姆斯，你是想故意惹我生气吗？那就随你吧,have it your way 是“随你便”
@@ -406,11 +489,15 @@ DLGE 01718E6F7D9563E7 / 0,简,意思错误,格林威,Operation Knightfall.,骑�
 DLGE 0171A5DF128CB0A5 / 1,简,意思错误,平民,"I need to ask you to leave, young man.",嘿！转身，就现在,年轻人，我得请你离开,原译与英文对不上，应是按旧版台词译的
 DLGE 0171A5DF128CB0A5 / 2,简,意思错误,平民,"Excuse me, I can't have you just walking in here.",嘿！你最好转身,不好意思，我不能让你就这么进来,原译与英文对不上，应是按旧版台词译的
 DLGE 0172CB823C50FA0E / 0,简,意思错误,平民,No requests mate. Go back.,没有请求，朋友，回去,不接受点歌，朋友，回去吧,requests 是点歌
+DLGE 01731EE86221E584 / 0,简,意思错误,平民,"Sounds like my Christmas lights. Go ahead, do your thing.",听着跟我家那圣诞彩灯一个德行。行了，干你的活儿吧,你先请,配音与字幕不同，按配音翻译
+DLGE 01731EE86221E584 / 1,简,意思错误,平民,"Nah, must be a glitch. Go on, have a look.",没有，一定是小故障，去瞧瞧吧,走这边,配音与字幕不同，按配音翻译
+DLGE 01731EE86221E584 / 2,简,意思错误,平民,"No, must be a glitch. Go on, have a look.",没有，一定是小故障，去瞧瞧吧,那走吧,配音与字幕不同，按配音翻译
+DLGE 01731EE86221E584 / 3,简,意思错误,平民,"Okay, take a look around.",好的，四处看看,好，走那边,配音与字幕不同，按配音翻译
 DLGE 0174971D11820D4C / 0,简,意思错误,邦德,"Relax, just here for the weeds.",放轻松，就是来弄点叶子的,放轻松，我只是来除杂草的,weeds 是园子里的杂草，不是大麻
 DLGE 0174C81E2CA8B97D / 0,简,意思错误,韦伯特工,Clearing right side.,开始侦察右侧,正在清查右侧,Clearing 是逐一清查，不是侦察
 DLGE 0174E2E453F4B2DA / 0,简,意思错误,安保,No shit. Have a look around.,别瞎说，四下看看吧,不会吧？四下看看吧,No shit 在这里是吃惊，对方随后就让你去看，不是“别瞎说”
 DLGE 0175098341355150 / 0,简,意思错误,平民,"You remember this place, right?",离这儿远点,你还记得这地方，对吧？,字幕与英文对不上（这组台词错位）
-DLGE 0175098341355150 / 1,简,意思错误,平民,"Right. See you. For good, right?",最后一次了，好吗？,行，再见。这回是永别了吧？,字幕与英文对不上（这组台词错位）
+DLGE 0175098341355150 / 1,简,意思错误,平民,"Right. See you. For good, right?",最后一次了，好吗？,行了，再见，再也别见了，对吧？,字幕与英文对不上（这组台词错位）
 DLGE 0175098341355150 / 2,简,意思错误,平民,Look. This is an exit.,别让我再在这儿抓到你,听着，这儿是出口,字幕与英文对不上（这组台词错位）
 DLGE 0175098341355150 / 3,简,意思错误,平民,Oh look... the exit.,我不想再跟你废话了,哟，你看……出口在这儿,字幕与英文对不上（这组台词错位）
 DLGE 0176DF0DF5DF084F / 0,简,意思错误,平民,"Damn kids. That's the third time this month.
@@ -419,12 +506,24 @@ DLGE 0176F39B44A9D3D7 / 0,简,意思错误,韦伯安保,"Christ!
 Command: We have two operatives down.
 The prisoners have escaped.
 Repeat: The prisoners have escaped.",天哪！指挥部请注意：两名特工已被杀，囚犯现已逃脱，重复：囚犯现已逃脱,天哪！指挥部请注意：两名特工倒下了，囚犯现已逃脱，重复：囚犯现已逃脱,down 只是倒下，没说被杀
+DLGE 01771AFEA31D07B7 / 0,简,意思错误,平民,Do I need to call security? Out!,需要我叫保安吗？出去！,这已经不好笑了,配音与字幕不同，按配音翻译
+DLGE 01771AFEA31D07B7 / 1,简,意思错误,平民,"This is getting a bit tiresome, just leave.",有点烦人了，快走吧,能让我好好干活吗？,配音与字幕不同，按配音翻译
+DLGE 01771AFEA31D07B7 / 2,简,意思错误,平民,"This is getting a bit tiresome, just leave.",有点烦人了，快走吧,以后别再进来了,配音与字幕不同，按配音翻译
+DLGE 01771AFEA31D07B7 / 3,简,意思错误,平民,"Look, I'll call security if you don't go away.",听着，如果你不走开，我就叫保安了,到了，别再进来了,配音与字幕不同，按配音翻译
 DLGE 01771DB9EE4FA890 / 0,简,意思错误,安保,No shit. Have a look around.,别瞎说，四下看看吧,不会吧？四下看看吧,No shit 在这里是吃惊，对方随后就让你去看，不是“别瞎说”
+DLGE 0178530CAA35B37B / 0,简,意思错误,平民,Will you go do this somewhere else?,你能去别处干这事吗？,你不会喜欢接下来发生的事,配音与字幕不同，按配音翻译
+DLGE 0178530CAA35B37B / 1,简,意思错误,平民,"Not telling you again, go!",不想再跟你废话了，走！,我已经警告过你了,配音与字幕不同，按配音翻译
+DLGE 0178530CAA35B37B / 2,简,意思错误,平民,Run along now.,快走吧,你想看看接下来会发生什么吗？,配音与字幕不同，按配音翻译
+DLGE 0178530CAA35B37B / 3,简,意思错误,平民,"Final call, move your ass out.",最后警告一次，快走开,你觉得这是儿戏吗？,配音与字幕不同，按配音翻译
 DLGE 0178D76AA580240E / 0,简,意思错误,平民,Cheers.,谢谢你的理解,谢了,Cheers 只是道谢，不是“谢谢你的理解”
 DLGE 0178D76AA580240E / 1,简,意思错误,平民,Bye.,谢谢您，再见，先生,再见,原文只有 Bye
 DLGE 01798AE2BD32D1A9 / 0,简,意思错误,门罗,"They knew each other though. That much is clear.
 Something to do with an operation called Knightfall.",不过，他们认识彼此，这点我是知道的。他们在一场名为骑陨的行动中有过交集,不过，他们认识彼此，这点我是知道的。他们在一场名为骑士陨落的行动中有过交集,Knightfall 是行动代号，“骑陨”生造难懂
 DLGE 017A2AE8CB98D9C9 / 0,简,意思错误,邦德,"Paper doesn't cut it for me, I'm afraid.",我恐怕还不够好,打纸靶可满足不了我,Paper 指纸靶
+DLGE 017A8B5A186DE697 / 0,简,意思错误,安保,There you go.,这不就得了,我说了离开，就现在！,配音与字幕不同，按配音翻译
+DLGE 017A8B5A186DE697 / 1,简,意思错误,安保,Thanks.,谢谢,现在出去！,配音与字幕不同，按配音翻译
+DLGE 017A8B5A186DE697 / 2,简,意思错误,安保,Much obliged.,非常感谢,走开，马上！,配音与字幕不同，按配音翻译
+DLGE 017A8B5A186DE697 / 3,简,意思错误,安保,Appreciate it.,谢了,滚出去！,配音与字幕不同，按配音翻译
 DLGE 017DA51202864421 / 0,简,意思错误,韦伯安保{0},"Pick up the pace. I don't wanna spend the night cooped up in here.
 I'm already three hours late to a thing.",我会加快速度，可不想整晚关在这儿，已经迟到三小时了,快点儿，我可不想整晚关在这儿，已经迟到三小时了,Pick up the pace 是催对方快点，不是“我会加快速度”
 DLGE 017E482DABE2FDDB / 0,简,意思错误,邦德,"Well if it is, at least we get to go out together with a bang.",往好处想，起码咱俩还能在一起,真是那样的话，至少咱俩也算一起风风光光地走了,go out with a bang 是轰轰烈烈地收场，原译漏了
@@ -432,6 +531,11 @@ DLGE 017E918AF6A50EBA / 0,简,意思错误,平民,No shit. Have a look around.,�
 DLGE 0180A27D06366E0E / 0,简,意思错误,雇佣兵,"Next time, I will gut you.",下次我会抓到你,下次我就把你开膛破肚,gut 是开膛，不是“抓到”
 DLGE 0180C15F95E1FBB0 / 0,简,意思错误,平民,Excuse me!? I think you should leave.,请原谅！？我想你应该离开了,喂？！我想你应该离开了,“Excuse me!?”表示不满，不是“请原谅”
 DLGE 0180D9543A5056D0 / 0,简,意思错误,邦德,Excuse you.,借过一下,真没礼貌,Excuse you 是回敬对方无礼，不是“借过”
+DLGE 018118742C0E0112 / 2,简,意思错误,安保,Stay away from here.,别再回来这里了！,对，没错，离远点,配音与字幕不同，按配音翻译
+DLGE 01813966CA7E7F87 / 0,简,意思错误,安保,Stay the hell away.,给我离远点,快走！,配音与字幕不同，按配音翻译
+DLGE 01813966CA7E7F87 / 1,简,意思错误,安保,That's it. I'm done warning you.,就这样，我警告够了,眼睛向前看,配音与字幕不同，按配音翻译
+DLGE 01813966CA7E7F87 / 2,简,意思错误,安保,I'm past warning you.,我已经警告过你了,继续走,配音与字幕不同，按配音翻译
+DLGE 01813966CA7E7F87 / 3,简,意思错误,安保,Think about your next move.,下一步怎么走，想好了,对，跟我来,配音与字幕不同，按配音翻译
 DLGE 01816757A5253522 / 0,简,意思错误,雇佣兵,I see we've got a slow learner.,我明白了，你反应迟钝,看来有人怎么教都学不会,I see 是“看来”，不是“我明白了”
 DLGE 01817477ABDEB1B9 / 0,简,意思错误,安保,No shit. Have a look around.,别瞎说，四下看看吧,不会吧？四下看看吧,No shit 在这里是吃惊，对方随后就让你去看，不是“别瞎说”
 DLGE 0183602F55A9AE4A / 6,简,意思错误,邦德,Master of disguise. That was easy.,中了，任务完成,伪装大师，轻轻松松,原译与英文对不上，应是按旧版台词译的
@@ -439,7 +543,14 @@ DLGE 0183ECCA26AD6F29 / 0,简,意思错误,邦德,"Oi! Paul Fletcher, hotel secu
 DLGE 018491A696808D89 / 0,简,意思错误,平民,Shall I get the bouncers?,我给你三秒钟时间消失,要我叫保安来吗？,字幕与英文对不上（这组台词错位）
 DLGE 018491A696808D89 / 1,简,意思错误,平民,Piss off!,你真是个蠢货,滚！,字幕与英文对不上（这组台词错位）
 DLGE 0184B5929DF8A6C8 / 0,简,意思错误,军情六处员工{0},Code Vermillion... Good shout. That's going on my watch list.,朱红色警报......好选择，我要把它加进我的重点关注清单,《朱红代码》……好建议，我记下了，回头就看,Code Vermillion 是影视作品名，watch list 是待看清单
+DLGE 01850FED8786128D / 0,简,意思错误,安保,"Go on, keep going.",走吧，继续走,这不就得了,配音与字幕不同，按配音翻译
+DLGE 01850FED8786128D / 1,简,意思错误,安保,Time to move.,该走了,谢谢,配音与字幕不同，按配音翻译
+DLGE 01850FED8786128D / 2,简,意思错误,安保,Go find somewhere else.,找别的地方去,非常感谢,配音与字幕不同，按配音翻译
+DLGE 01850FED8786128D / 3,简,意思错误,安保,You can't hang around here.,你不能在这儿闲逛,谢了,配音与字幕不同，按配音翻译
 DLGE 01875BCF3BF930B5 / 0,简,意思错误,邦德,Sorry fellas. This one's mine.,抱歉各位，这个得怪我,抱歉各位，这艘我要了,This one's mine 是“这艘归我”，不是“得怪我”
+DLGE 0187973A60645C63 / 0,简,意思错误,平民,Sir. I've warned you! Leave!,先生，我警告过您了！离开！,你真的想敬酒不吃吃罚酒吗？,配音与字幕不同，按配音翻译
+DLGE 0187973A60645C63 / 1,简,意思错误,平民,Really! You need to come with me - NOW!,真是的！你得跟我走，马上！,非要我亲手把你弄出去吗？,配音与字幕不同，按配音翻译
+DLGE 0187973A60645C63 / 2,简,意思错误,平民,You can’t be doing this! Leave!,你不能这样！离开！,你在挑战我的耐心,配音与字幕不同，按配音翻译
 DLGE 0188925E31377032 / 0,简,意思错误,邦德,"Oi, you lads got a faulty coffee machine? I was told to take a look, see if I can get it up and running again.",哦，你们这儿咖啡机坏了？有人叫我来看看，能不能让它重新恢复工作,喂，你们这儿咖啡机坏了？有人叫我来看看，能不能让它重新恢复工作,Oi 是招呼人的“喂”
 DLGE 0188C412C6ADE2EE / 0,简,意思错误,邦德,End of the line.,穷途末路,到站了,End of the line 在此是玩笑话“到站了”，不是“穷途末路”
 DLGE 018A63CB26DBF5D2 / 0,简,意思错误,军情六处员工{0},"All performed within tolerance when factoring in the unfolding of events.
@@ -448,16 +559,27 @@ In my opinion it puts M in the clear.","结合事件演变过程分析，所有�
 依我看，这足以排除M的嫌疑",within tolerance 是“在允许范围内”，不是“零容忍”
 DLGE 018BE74914C92E44 / 0,简,意思错误,邦德,Still looking?,好，我马上就搞定,还在找吗？,原文是问句，译文与原文无关
 DLGE 018C816F95128BA9 / 0,简,意思错误,平民,Excuse me!? I think you should leave.,请原谅！？我想你应该离开了,喂？！我想你应该离开了,“Excuse me!?”表示不满，不是“请原谅”
+DLGE 018CB047CD43BA18 / 1,简,意思错误,雇佣兵,I didn't say you could go!,我没说放你走！,喂，你在搞什么？,配音与字幕不同，按配音翻译
+DLGE 018CB047CD43BA18 / 2,简,意思错误,雇佣兵,Hey! You're not free to go!,喂！你不能离开！,我没叫你走吗？,配音与字幕不同，按配音翻译
+DLGE 018CB047CD43BA18 / 3,简,意思错误,雇佣兵,Stop making this worse!,别再火上浇油了！,哦，你又回来了,配音与字幕不同，按配音翻译
+DLGE 018CC212101650E0 / 0,简,意思错误,雇佣兵,Go!,走！,现在就走！,配音与字幕不同，按配音翻译
+DLGE 018CC212101650E0 / 1,简,意思错误,雇佣兵,Out!,出去！,快走！,配音与字幕不同，按配音翻译
+DLGE 018CC212101650E0 / 2,简,意思错误,雇佣兵,Leave now!,马上离开！,请便,配音与字幕不同，按配音翻译
+DLGE 018CC212101650E0 / 3,简,意思错误,雇佣兵,Get out!,出去！,快走！,配音与字幕不同，按配音翻译
 DLGE 018D9CD59A674061 / 0,简,意思错误,邦德,"Oh, you know. High treason. Fraud. Conspiracy to commit murder.
 Slap-on-the-wrist stuff, really.",喔，不过是叛国罪、欺诈、谋杀未遂，真的都是小打小闹,喔，不过是叛国罪、欺诈、合谋杀人，真的都是小打小闹,conspiracy to commit murder 是合谋杀人
 DLGE 018EB539B9FAF4AC / 0,简,意思错误,邦德,"Oi! Bawma sent me. I see three men and one table. Good security, or just bad maths?",哇！巴瓦马派我来的，我看到三个人和一张桌子。这算安保严密呢，还是数学没学好？,喂！巴瓦马派我来的，我看到三个人和一张桌子。这算安保严密呢，还是数学没学好？,Oi 是招呼人的“喂”
 DLGE 018F6B7B7938A993 / 2,简,意思错误,邦德,What a great set of wheels.,这轮胎可真带劲,这车可真带劲,set of wheels 是俚语，指车，不是轮胎
+DLGE 01903C372B2747DD / 1,简,意思错误,安保,"Stay away, I mean it",离远点，我是认真的,滚出去！,配音与字幕不同，按配音翻译
+DLGE 01903C372B2747DD / 2,简,意思错误,安保,Don't make this a problem.,别让这事变成麻烦,该走了！,配音与字幕不同，按配音翻译
+DLGE 01903C372B2747DD / 3,简,意思错误,安保,"Don't do this again, alright?",别再这样了，好吗？,快走！,配音与字幕不同，按配音翻译
 DLGE 01927BD46E915A30 / 0,简,意思错误,军情六处员工{0},"I don't understand any of that stuff. The fact is that Webb got it.
 And we have to act accordingly. I'm with M on this one.","我完全不理解你说的以上。事实上，韦伯已经到手了，而我们必须行动
 这次我支持M","这些东西我完全不懂。事实上，韦伯已经到手了，而我们必须行动
 这次我支持M",原译语句不通
 DLGE 0192D7B5B8AA6A0C / 0,简,意思错误,邦德,"Stay put. Don't try anything stupid.
 That's my department.",别乱动，也别干傻事。那是我的部门,别乱动，也别干傻事。干傻事是我的专长,That's my department 是“那是我的活儿”
+DLGE 01933AD41DE03238 / 2,简,意思错误,平民,"Ay señor per- sir, please leave. Now.",嘿，先生，请离开，马上,天哪——先生，请离开。马上,配音与字幕不同，按配音翻译
 DLGE 01938D644277E03E / 0,简,意思错误,洛尔卡,"Theresa.
 Okay then, you asked for it.
 Well, algae are inherently more efficient
@@ -471,6 +593,9 @@ to the act of photosynthesis.","我叫特蕾莎
 DLGE 0193B008D66BAA7D / 0,简,意思错误,客人{0},"Funny thing is,
 watch any of his speeches and you get the feeling
 the man is truly passionate about humanity.",有趣的是，看他那些著名的TED演讲，你会觉得他是真心热爱人类,有趣的是，看他那些著名的演讲，你会觉得他是真心热爱人类,原文没提 TED
+DLGE 01945A4C08D14605 / 1,简,意思错误,雇佣兵,Hey! Wait!,喂！等一下！,你！你怎么还在这儿？,配音与字幕不同，按配音翻译
+DLGE 01945A4C08D14605 / 2,简,意思错误,雇佣兵,Hey! Not so fast!,喂，别急着走！,我没叫你离远点吗？,配音与字幕不同，按配音翻译
+DLGE 01945A4C08D14605 / 3,简,意思错误,雇佣兵,"Oi stop, we're not done talking.",喂，站住！我们还没说完,我怎么又在这儿看到你了？,配音与字幕不同，按配音翻译
 DLGE 0195D779CE7344E8 / 0,简,意思错误,军情六处员工{0},"God, no. Just link the result for the archives.",真要命，把结果链接发给档案库就行了,老天，没有。把结果链接发给档案库就行了,"God, no 是否定回答，原译漏了“没有”"
 DLGE 01960B9D88D9A6B9 / 0,简,意思错误,敌人,Hostile!,有敌意！,有敌人！,Hostile 是发现敌人时的喊话
 DLGE 0197FBDC2015A063 / 0,简,意思错误,平民,Excuse me!? I think you should leave.,请原谅！？我想你应该离开了,喂？！我想你应该离开了,“Excuse me!?”表示不满，不是“请原谅”
@@ -491,6 +616,7 @@ If you're flirting with her, you're not watching your post, which means you're p
 这意味着你在拿我老板尼古拉斯·韦伯爵士的安保冒险",singles mixer 是单身联谊会
 DLGE 01A067DA302DD07F / 0,简,意思错误,安保,Hell no. Is it dangerous?,不是吧，危险吗？,当然没见过。危险吗？,Hell no 在这里回答的是“见没见过”
 DLGE 01A08B99B901064F / 0,简,意思错误,邦德,"Came down a bit hard, there.",下来时不太自然,刚才落地有点重,原译“下来时不太自然”意思不对
+DLGE 01A0B47AEB820999 / 0,简,意思错误,安保,"Have a good day, sir.",祝您今天愉快，先生,谢谢您，先生。媒体区从正门进去，直接上楼。祝您愉快,配音与字幕不同，按配音翻译
 DLGE 01A1BB458D20A96D / 3,简,意思错误,雇佣兵,"Hang on mate! This area is closed, who are you?",等等，哥们！这里是封闭区域，你去哪？,等等，哥们！这里是封闭区域，你是谁？,who are you 是“你是谁”
 DLGE 01A295C90002FD96 / 0,简,意思错误,邦德,"I'm a glorified hood ornament.
 What could I possibly have to pout about?",我只是个摆设的花瓶，有什么好撅嘴的？,说白了我就是个车头立标，有什么好撅嘴的？,hood ornament 是车头立标，邦德扮司机自嘲，原译丢了车的意象
@@ -502,6 +628,10 @@ Well, have it your way.","拜托......
 你再试试","拜托……
 哈，你是想故意惹我生气吗？挺能说啊，
 那就随你吧",have it your way 是“随你便”
+DLGE 01A4602C3AE5D9A1 / 0,简,意思错误,安保,You need to come with me now!,你得跟我走，马上！,走吧，继续走,配音与字幕不同，按配音翻译
+DLGE 01A4602C3AE5D9A1 / 1,简,意思错误,安保,Do I have to throw you out?,非要我把你赶出去吗？,该走了,配音与字幕不同，按配音翻译
+DLGE 01A4602C3AE5D9A1 / 2,简,意思错误,安保,You looking for a rough exit?,你想被粗暴地赶出去吗？,换个地方去吧,配音与字幕不同，按配音翻译
+DLGE 01A4602C3AE5D9A1 / 3,简,意思错误,安保,"I told you, you can't be here.",我跟你说过，你不能待在这儿,你不能在这儿闲逛,配音与字幕不同，按配音翻译
 DLGE 01A477151868868A / 0,简,意思错误,海盗{0},"No, no they won't.
 That thing must be worth a fortune.","不会，他们肯定不会难以置信，
 那东西一定值一大笔钱","不，他们肯定不会，
@@ -526,7 +656,12 @@ It's not rocket science.","伊万卡，看着我。
 从左到右：鱼餐叉、餐叉、沙拉叉，面包盘在上方，黄油刀朝11点钟方向，没那么难的",fish fork 是吃鱼用的餐叉，鱼叉是捕鱼工具
 DLGE 01A780D0222EDA29 / 0,简,意思错误,平民,No shit. Have a look around.,别瞎说，四下看看吧,不会吧？四下看看吧,No shit 在这里是吃惊，对方随后就让你去看，不是“别瞎说”
 DLGE 01A781F67B9B77E9 / 2,简,意思错误,安保,Can we keep some distance?,我们能跟上节奏吗？,能保持一点距离吗？,keep some distance 是保持距离，不是“跟上节奏”
+DLGE 01A7979C1CFA0B74 / 0,简,意思错误,平民,"Okay, take a look around.",好的，四处看看,走吧,配音与字幕不同，按配音翻译
+DLGE 01A7979C1CFA0B74 / 1,简,意思错误,平民,"Well, you're not lost anymore.",行了，你现在不迷路了,原路返回,配音与字幕不同，按配音翻译
+DLGE 01A7979C1CFA0B74 / 2,简,意思错误,平民,"Well, you're not lost anymore.",行了，你现在不迷路了,你知道路,配音与字幕不同，按配音翻译
+DLGE 01A7979C1CFA0B74 / 3,简,意思错误,平民,"Very funny. Try the gift shop, sir.",真逗。去礼品店看看吧，先生,走吧,配音与字幕不同，按配音翻译
 DLGE 01A8F5CC340EE338 / 0,简,意思错误,军情六处员工{0},Ah... so it wasn't a terrorist strike. It was a heist. The plot thickens.,"啊......所以是恐怖袭击,是场抢劫案。剧情变复杂了",啊……所以不是恐怖袭击，是场抢劫案。剧情变复杂了,wasn't 漏了否定，意思相反；半角逗号改为全角
+DLGE 01A9AC769D9BC67C / 0,简,意思错误,安保,"No way, you're kidding.",不可能，你在开玩笑,哇，你在开玩笑吧？,配音与字幕不同，按配音翻译
 DLGE 01AAE083BEF8A4AC / 0,简,意思错误,海盗{0},That's another one clear. We're ready for the next one.,四号码头已清空，准备接下一艘,又清完一艘，可以接下一艘了,原文没有“四号码头”
 DLGE 01AAF576AD4F5D50 / 0,简,意思错误,平民,Hell no. Is it dangerous?,不是吧，危险吗？,当然没见过。危险吗？,Hell no 在这里回答的是“见没见过”
 DLGE 01AB414E8E6DC776 / 1,简,意思错误,平民,"Sir, I thought I told you, you can't be here.",嗯！？你怎么又回来了？,先生，我跟您说过了，您不能待在这儿,原译与英文对不上，应是按旧版台词译的
@@ -538,6 +673,10 @@ My guy tore off half his ear; didn't even flinch.","错得离谱！你押的那�
 我押的人撕掉他半只耳朵眼皮都没眨","可不是！你押的那小子穿着丝绸短裤像袋肉泥似的倒下，
 我押的人撕掉他半只耳朵，眼皮都没眨",Too right you did 是附和对方，原译意思反了；silk 是丝绸
 DLGE 01AF48D9DB7B2D69 / 0,简,意思错误,邦德,Not to worry. I'll tuck him back in.,别担心，我会把他拉回来的,别担心，我会让他再睡回去的,tuck him back in 是让他接着睡，不是“拉回来”
+DLGE 01AF56AE6EDDC9ED / 0,简,意思错误,平民,I don't think I'll miss you...,我觉得我不会想你的......,下一步怎么走，想好了,配音与字幕不同，按配音翻译
+DLGE 01AF56AE6EDDC9ED / 1,简,意思错误,平民,I'm sick of being patient with you.,我对你已经失去耐心了,你是想挨揍吧,配音与字幕不同，按配音翻译
+DLGE 01AF56AE6EDDC9ED / 2,简,意思错误,平民,Think you might stay away this time?,这次你能离远点吗？,我受够了,配音与字幕不同，按配音翻译
+DLGE 01AF56AE6EDDC9ED / 3,简,意思错误,平民,"Out, and stay out.",出去，别回来了,离这儿远点,配音与字幕不同，按配音翻译
 DLGE 01B00E5259C1D32C / 0,简,意思错误,邦德,"So you two were friends?
 Before Operation Knightfall, before all of this.
 That's what it looked like in the picture of the two of you.","你们俩以前是朋友吗？
@@ -561,13 +700,22 @@ You should've seen the guy's face when he first stood up. Lit up like a Christma
 你真该看看他第一次站起来时那表情，整个人亮得跟圣诞树似的","他们在下面干的活真是神了。
 他们请来做测试的退伍老兵奥蒂斯，在直升机坠毁于叙利亚时脊椎断了。
 你真该看看他第一次站起来时那表情，整个人亮得跟圣诞树似的",vet 在这里是退伍军人，不是兽医
+DLGE 01B4BC75E383D7F8 / 0,简,意思错误,平民,Don’t just stand there.,别光站在那啊,走开，马上！,配音与字幕不同，按配音翻译
 DLGE 01B581E29423CE37 / 0,简,意思错误,邦德,Something tells me this place does not feature on the security budget.,我感觉这个地方不在国防预算内,我感觉这个地方不在国家安全预算内,security budget 是安全预算，不是国防预算
 DLGE 01B5B07BD865E824 / 2,简,意思错误,格林威,I'd rather not stand here while you take all bloody day.,好吧？,你要磨蹭一整天，我可不想在这儿干站着,原译与英文对不上，应是按旧版台词译的
+DLGE 01B66E8700C1147E / 0,简,意思错误,平民,"Ok, that way.",好，走那边,好了，快走,配音与字幕不同，按配音翻译
+DLGE 01B66E8700C1147E / 1,简,意思错误,平民,Exit's back there.,出口在后面,好了，走吧,配音与字幕不同，按配音翻译
+DLGE 01B66E8700C1147E / 3,简,意思错误,平民,Out. Quickly.,出去，快点,您走吧，先生,配音与字幕不同，按配音翻译
 DLGE 01B67EC685218B22 / 0,简,意思错误,安保,No shit. Have a look around.,别瞎说，四下看看吧,不会吧？四下看看吧,No shit 在这里是吃惊，对方随后就让你去看，不是“别瞎说”
+DLGE 01B7A2E6BF28F585 / 0,简,意思错误,安保,"I said leave, now!",我说了离开，就现在！,快走！,配音与字幕不同，按配音翻译
+DLGE 01B7A2E6BF28F585 / 1,简,意思错误,安保,Get out! Now!,出去！现在！,快走！,配音与字幕不同，按配音翻译
+DLGE 01B7A2E6BF28F585 / 3,简,意思错误,安保,Get out of here!,滚出去！,快点！,配音与字幕不同，按配音翻译
 DLGE 01B8628B4BC301A3 / 0,简,意思错误,邦德,That might be pushing it. What next?,"好得差点死了。
 接下来做什么？","这么说有点勉强了。
 接下来做什么？",That might be pushing it 是“这说法有点勉强”
 DLGE 01B9FCFEC535B1E4 / 3,简,意思错误,雇佣兵,You wanna leave face first?,你想先离开吗？,你想脸朝下被扔出去吗？,face first 是脸先着地，不是“先离开”
+DLGE 01BA46E0C8AE9F72 / 0,简,意思错误,安保,Move it!,快走！,喂，你不能从这儿过,配音与字幕不同，按配音翻译
+DLGE 01BA46E0C8AE9F72 / 1,简,意思错误,安保,Get going!,快走！,呃……你从哪儿来的？,配音与字幕不同，按配音翻译
 DLGE 01BA84EC5829F00B / 0,简,意思错误,Q,"So, one more round of prototyping on the pen, quick as you can.",手绘原型再做一轮，越快越好,那支笔的原型再做一轮，越快越好,原文说的是笔的原型，不是“手绘”
 DLGE 01BB4F8CFCA07BC9 / 0,简,意思错误,M,"Bright's a survivor.
 We came to an understanding.
@@ -582,12 +730,18 @@ Everybody wins.","布莱特是过来人
 我作证说他只是交友不慎，
 而他不再找我麻烦，还把我们的预算翻倍
 算是双赢",survivor 指他善于自保，不是“过来人”
+DLGE 01BBF6BFD3378C26 / 0,简,意思错误,平民,"Was I in any way unclear last time, sir?",先生，我上次没说清楚吗？,你？！你是蠢还是倔？,配音与字幕不同，按配音翻译
+DLGE 01BBF6BFD3378C26 / 1,简,意思错误,平民,Oh? You again?!,哦？又是你？！,你！我说过了——出去！,配音与字幕不同，按配音翻译
+DLGE 01BBF6BFD3378C26 / 2,简,意思错误,平民,Excuse me! Sir. I warned you once before. You can't be here.,打扰了！先生，我之前警告过您一次，您不能待在这儿,又回来再试一次？,配音与字幕不同，按配音翻译
+DLGE 01BBF6BFD3378C26 / 3,简,意思错误,平民,What! You were asked to keep out of here.,什么！已经请你离开这里了,我警告过你，你不能待在这儿,配音与字幕不同，按配音翻译
 DLGE 01BC457966726310 / 0,简,意思错误,纳什,"Aye, overlooking the dance floor.",嗨，就是舞池上方的那个,对，就是舞池上方的那个,Aye 是“对”
 DLGE 01BC8D4582DD0558 / 0,简,意思错误,平民,"Look, it’s that way.",我要你出去，现在！,瞧，在那边,原译与英文对不上，应是按旧版台词译的
 DLGE 01BC8D4582DD0558 / 1,简,意思错误,平民,Just leave please.,该走了，快走！,请离开吧,原译与英文对不上，应是按旧版台词译的
 DLGE 01BC8D4582DD0558 / 2,简,意思错误,平民,"Come on, move it.",这里不需要你，走！,快点，走吧,原译与英文对不上，应是按旧版台词译的
+DLGE 01BCC25F45415F9B / 0,简,意思错误,邦德,"Oh, disgraceful.",哦，那可太糟了,真不像话,配音与字幕不同，按配音翻译
 DLGE 01BD8757B7235257 / 0,简,意思错误,雇佣兵,No shit. Have a look around.,别瞎说。四下看看吧,不会吧？四下看看吧,No shit 在这里是吃惊，对方随后就让你去看，不是“别瞎说”
 DLGE 01BD889003348362 / 0,简,意思错误,邦德,Could have flipped Ali on my own.,阿里我一个人就能对付,阿里我一个人也能策反,flip 是让人倒戈
+DLGE 01BE8740083786F9 / 0,简,意思错误,雇佣兵,"Oh right, yeah, go on through.",噢，对。是啊，进去吧,好样的。我长话短说,配音与字幕不同，按配音翻译
 DLGE 01BEDF85C0A98A99 / 0,简,意思错误,钱班霓,"They served together as 00's.
 Right up until Operation Knightfall.",他们曾经是00计划的同僚，直到骑陨行动,他们曾经是00计划的同僚，直到骑士陨落行动,Knightfall 是行动代号，“骑陨”生造难懂
 DLGE 01BF2636F48EB103 / 0,简,意思错误,洗衣工{0},"How about you try the magic word, asshole.",你怎么不试试自己来洗，混蛋,求人不会说个“请”字吗，混蛋,magic word 指“请”字，原译与英文对不上
@@ -609,10 +763,18 @@ Asset-profiles and the various approach risk-assessments
 set up for THEIA compile. I have a good feeling about this one.","11点开会，向指挥官做简报，线人档案和各种接触风险评估
 都已汇入THEIA系统，我对这次行动很有信心","11点开会，向联络员做简报，线人档案和各种接触风险评估
 都已汇入THEIA系统，我对这次行动很有信心",handler 指联络员，不是指挥官
+DLGE 01C1409B315139EA / 0,简,意思错误,雇佣兵,Move it.,快走,走！,配音与字幕不同，按配音翻译
+DLGE 01C1409B315139EA / 1,简,意思错误,雇佣兵,"Alright, on you go.",好了，你走吧,出去！,配音与字幕不同，按配音翻译
+DLGE 01C1409B315139EA / 2,简,意思错误,雇佣兵,After you.,你先请,马上离开,配音与字幕不同，按配音翻译
+DLGE 01C1409B315139EA / 3,简,意思错误,雇佣兵,"Right, get moving.",好了，快走,滚出去！,配音与字幕不同，按配音翻译
 DLGE 01C1811B97F93736 / 0,简,意思错误,雇佣兵,Hell no. Is it dangerous?,不是吧，危险吗？,当然没见过。危险吗？,Hell no 在这里回答的是“见没见过”
 DLGE 01C1859B61E20B12 / 0,简,意思错误,特种空勤团,Pull-ups! Focus!,俯卧撑！专心点！,引体向上！专心点！,Pull-ups 是引体向上，不是俯卧撑
 DLGE 01C1859B61E20B12 / 1,简,意思错误,特种空勤团,"Next, pull-ups! Go, go, go!",接下来是俯卧撑！快点快点快点！,接下来是引体向上！快点快点快点！,pull-ups 是引体向上
 DLGE 01C1859B61E20B12 / 2,简,意思错误,特种空勤团,More pull-ups! Now!,继续做俯卧撑！动起来！,继续做引体向上！动起来！,pull-ups 是引体向上，不是俯卧撑
+DLGE 01C19F6143BB301F / 0,简,意思错误,安保,Move it!,快走！,你得跟我走，马上！,配音与字幕不同，按配音翻译
+DLGE 01C19F6143BB301F / 1,简,意思错误,安保,"Oi, keep your eyes forward.",喂，眼睛向前看,非要我把你扔出去吗？,配音与字幕不同，按配音翻译
+DLGE 01C19F6143BB301F / 2,简,意思错误,安保,Keep going.,继续走,你想被粗暴地请走吗？,配音与字幕不同，按配音翻译
+DLGE 01C19F6143BB301F / 3,简,意思错误,安保,"That's right, stick with me.",对，跟我来,我跟你说过，你不能待在这儿,配音与字幕不同，按配音翻译
 DLGE 01C1AA76AFD53B09 / 0,简,意思错误,邦德,"Someone's got a way with words.
 You know, I think I left those with my assistant. I'll be right back.",呵，话没必要说绝。我把那些东西落在助理那儿了，我去去就回,嚯，真会说话。我把那些东西落在助理那儿了，我去去就回,Someone's got a way with words 是“真会说话”
 DLGE 01C26B9C49BAC2FB / 5,简,意思错误,军情六处员工,Looking good.,顶级,看着不错,英文已改为 Looking good，译文未更新
@@ -638,6 +800,10 @@ DLGE 01D1A024C9F59061 / 0,简,意思错误,格林威,"And everyone still standin
 Why, Bond, we'll make a spy of you yet.",全员安然无恙，为什么？邦德。看来让你成为真正的间谍是早晚的事了,全员安然无恙。哎呀，邦德，看来让你成为真正的间谍是早晚的事了,句首的 Why 是感叹词，不是问“为什么”
 DLGE 01D1CFB1E7551B9C / 1,简,意思错误,安保,You want to go head first?,你想随便冲进去？,你想头朝下被扔出去吗？,head first 是头先着地，不是“冲进去”
 DLGE 01D1E8F0240C05F6 / 0,简,意思错误,韦伯安保,I'm up! I'm up!,上来了！上来了！,我起来了！我起来了！,I'm up 是醒了、起来了，不是“上来了”
+DLGE 01D25FB6146CAA4C / 0,简,意思错误,平民,Oh? You again?!,哦？又是你？！,谢了,配音与字幕不同，按配音翻译
+DLGE 01D25FB6146CAA4C / 1,简,意思错误,平民,Sir. I thought I told you. You can't BE here.,先生，我想我跟您说过了，您不能待在这儿,非常感谢，先生,配音与字幕不同，按配音翻译
+DLGE 01D25FB6146CAA4C / 2,简,意思错误,平民,Sir. I thought I told you. You can't BE here.,先生，我想我跟您说过了，您不能待在这儿,谢谢,配音与字幕不同，按配音翻译
+DLGE 01D25FB6146CAA4C / 3,简,意思错误,平民,"Help me out here, I told you already.",帮我个忙，我之前就和你说过了,谢谢您，先生,配音与字幕不同，按配音翻译
 DLGE 01D27C6BADA3654D / 0,简,意思错误,客人{0},"[Chuckles] I'm never very far away
 thanks to that marvellous piece of technology.",多亏了这项神奇的技术，我总在看医生,多亏了这项神奇的技术，我其实一直都在,原文是“有这技术在，我从没真正离开”，与看医生无关
 DLGE 01D2F8B880A3C99F / 0,简,意思错误,平民,"I should kick you out for this, really.",再往前走一点,说真的，就凭这个我该把你轰出去,原译与英文对不上，应是按旧版台词译的
@@ -651,8 +817,14 @@ Whatever ""it"" is.","邦德，务必完成你的事
 不过，对那小子手下留情，因为我不太相信他知道什么“内情”
 但还不知道“内情”到底是什么",doubt 是“不相信”，原译“很怀疑他知道”意思反了
 DLGE 01D439672B5334E2 / 0,简,意思错误,格林威,More has been asked of lesser men.,更少的人被要求做更多的事,比你差的人都接过更难的差事,lesser men 是能力不如你的人
+DLGE 01D52E1E8889382E / 0,简,意思错误,安保,"Oh right, yeah, go on through.",噢，对。是啊，进去吧,好样的。我长话短说,配音与字幕不同，按配音翻译
 DLGE 01D5D205C8A12539 / 0,简,意思错误,客人{0},"Oh, I've seen her. Hard not to. I mean, have you seen that thong? She wears it like it's part of the dress code around here.",噢，我注意到她了，很难不注意到我是说，你看到那臀线了吗？她穿得像是这里的着装规范,噢，我注意到她了，很难不注意到。我是说，你看到那条丁字裤了吗？她穿得像是这里的着装规范,thong 是丁字裤；两句之间也缺标点
+DLGE 01D681ADCC6DED7D / 0,简,意思错误,雇佣兵,"Oh right, yeah, go on through.",噢，对。是啊，进去吧,好样的。我长话短说,配音与字幕不同，按配音翻译
 DLGE 01D74D8F8AFC3646 / 0,简,意思错误,平民,No shit. Have a look around.,别瞎说，四下看看吧,不会吧？四下看看吧,No shit 在这里是吃惊，对方随后就让你去看，不是“别瞎说”
+DLGE 01D85E108FB675D8 / 0,简,意思错误,雇佣兵,Go now!,现在就走！,快走！,配音与字幕不同，按配音翻译
+DLGE 01D85E108FB675D8 / 1,简,意思错误,雇佣兵,Let's move!,快走！,好了，你走吧,配音与字幕不同，按配音翻译
+DLGE 01D85E108FB675D8 / 2,简,意思错误,雇佣兵,Go ahead!,走吧！,你先请,配音与字幕不同，按配音翻译
+DLGE 01D85E108FB675D8 / 3,简,意思错误,雇佣兵,Move!,闪开！,好了，快走,配音与字幕不同，按配音翻译
 DLGE 01D87333271F9C49 / 0,简,意思错误,平民,"Last time, ok.",快走开,最后一次，听到没,原译与英文对不上，应是按旧版台词译的
 DLGE 01D87333271F9C49 / 1,简,意思错误,平民,"Alright, bye.",我快没耐心了,好了，再见,原译与英文对不上，应是按旧版台词译的
 DLGE 01D87AFD15F74FAC / 0,简,意思错误,雇佣兵,We do. But I want my money. Today.,今天把事情处理完，我就去拿你欠我的枪款,是有。但我今天就要拿到我的钱,原译多出“枪款”等英文和繁中都没有的内容
@@ -661,7 +833,9 @@ DLGE 01D8FC4FE3210D83 / 2,简,意思错误,平民,Excuse me!? I think you should
 DLGE 01D92FC9288D67A3 / 0,简,意思错误,雇佣兵,"About bloody time.
 Took em almost three weeks to replace the last one.",老天，这也太快了！他们花了将近三周才换好最后一台,总算来了。上一台他们花了将近三周才换好,About bloody time 是“总算来了”，原译照搬了同组另一句；the last one 指上一台
 DLGE 01D98DE38E58E6C8 / 0,简,意思错误,Valhalla,Missiles armed and loaded.,导弹已武装并装载,导弹已激活并装填完毕,armed 指武器已激活，不是“武装”
+DLGE 01D99EA9EB0C2039 / 0,简,意思错误,安保,Move!,快走！,快走，不然我就动手了！,配音与字幕不同，按配音翻译
 DLGE 01DA455EEE65922A / 0,简,意思错误,邦德,"Yeah, and mine. I'm gonna take a look around. You stay here.",你也是，我去四处看看，你守在这儿,是啊，我也一样。我去四处看看，你守在这儿,and mine 指说话人自己，不是“你也是”
+DLGE 01DB74C397C4B7B4 / 3,简,意思错误,安保,"So, you're ready for the hard way out?",所以你非要我来硬的？,你马上就会尝到苦头了,配音与字幕不同，按配音翻译
 DLGE 01DBC7266108874F / 0,简,意思错误,摊主,"Tracksuits, tuxedos, whatever you need to look dangerous, I can do it!",运动服、燕尾服，想要多危险就有多时髦，我都能搞定！,运动服、礼服，想要多危险就有多时髦，我都能搞定！,tuxedo 是无尾礼服，不是燕尾服
 DLGE 01DC0B6FCB04F17B / 0,简,意思错误,洗衣工{0},Get off my back. I said I'll handle it.,你今天火气不小啊，我不是说了我会搞定吗？,别烦我了，我不是说了我会搞定吗？,Get off my back 是叫对方别烦，不是说对方火气大
 DLGE 01DC96CC12244F30 / 0,简,意思错误,客人{0},"Remember the time he called that sous chef a donkey?
@@ -669,6 +843,9 @@ That was a hoot.
 Can't wait to see what sort of treats he comes up with for the menu.",记得他骂那个蠢货“灵魂栓塞”吗？笑死人了，等不及看他设计什么菜单了,记得他骂那个副主厨是“驴子”吗？笑死人了，等不及看他设计什么菜单了,原文是骂副主厨是 donkey
 DLGE 01DCBD89E3DAE801 / 0,简,意思错误,平民,Much obliged sir.,永别了,多谢了，先生,原译与英文对不上，应是按旧版台词译的
 DLGE 01DCBD89E3DAE801 / 2,简,意思错误,平民,"Thank you, sir.",这不就得了,谢谢您，先生,原译与英文对不上，应是按旧版台词译的
+DLGE 01DCFCBF26B19F98 / 0,简,意思错误,平民,"Yeah, not supposed to be here right, on you go.",对，你不该在这儿，走吧,别再回来了！,配音与字幕不同，按配音翻译
+DLGE 01DCFCBF26B19F98 / 1,简,意思错误,平民,People think they can just wander anywhere they want.,这些人以为自己可以随便乱逛,你最好离远点！,配音与字幕不同，按配音翻译
+DLGE 01DCFCBF26B19F98 / 3,简,意思错误,平民,"Don't mind me, eh?",当我不存在，是吧？,快走开！,配音与字幕不同，按配音翻译
 DLGE 01DDC25B7CD1FB7D / 0,简,意思错误,安保,Hell no. Is it dangerous?,不是吧，危险吗？,当然没见过。危险吗？,Hell no 在这里回答的是“见没见过”
 DLGE 01DE0530D7F23AA7 / 1,简,意思错误,邦德,Good lad.,祝你好运,好小子,Good lad 是夸对方，不是“祝你好运”
 DLGE 01DE295390B65B2A / 0,简,意思错误,军情六处员工{0},"Yeah, Quasar is building a geo-engineering monopoly and plans to make trillions
@@ -682,6 +859,10 @@ who redeems herself and leaves the path of violence behind.","是啊，“类星
 超级风暴、洪水和农作物歉收中赚取数万亿
 总之，爆炸了，高潮发生在一艘太阳能飞艇上，
 布利斯在坠落之际被那个火辣的黑客活动家所救，她完成了自我救赎，从此远离了暴力",geo-engineering 是地球工程
+DLGE 01DE994553C251A7 / 0,简,意思错误,平民,On your way mate.,快走吧，朋友,需要我重复吗？,配音与字幕不同，按配音翻译
+DLGE 01DE994553C251A7 / 1,简,意思错误,平民,I can't let you back in.,我不能让你再进去了,别让我再说一遍,配音与字幕不同，按配音翻译
+DLGE 01DE994553C251A7 / 2,简,意思错误,平民,I'm not going to change my mind.,我是不会改变主意的,你怎么还在这儿？,配音与字幕不同，按配音翻译
+DLGE 01DE994553C251A7 / 3,简,意思错误,平民,Why are you still here?,你怎么还在这儿？,你就是不听，是吧？,配音与字幕不同，按配音翻译
 DLGE 01DF22AD7029BB8B / 0,简,意思错误,Q,"Splendid.
 Ronson, step into the red square. Bond, step into the blue circle.",很好。朗森，请站到红色圆圈里，邦德，站到蓝色圆圈里,很好。朗森，请站到红色方框里，邦德，站到蓝色圆圈里,red square 是红色方框
 DLGE 01DFD657EB7747D2 / 0,简,意思错误,军情六处员工{0},"Yeah, this one's a mini-series called Quasar. Eco spy thriller sort of thing.
@@ -697,10 +878,20 @@ So, MI6 sends Bliss undercover with the extinctionists to unravel their organiza
 于是军情六处派布利斯潜入灭绝主义者组织，摸清他们的底细",geo-engineering 是地球工程；extinctionist 统一为“灭绝主义者”
 DLGE 01E108C6715818BE / 0,简,意思错误,安保,"Is there anything you need us to do to ensure Ramon's safety, or is that tracker he took enough?",为确保拉蒙的安全，我们还需要采取什么措施吗？让他戴着那个追踪器就够了？,为确保拉蒙的安全，我们还需要采取什么措施吗？还是靠他吞下的那个追踪器就够了？,拉蒙是吞下了追踪器，不是戴着
 DLGE 01E1B131CE259B4D / 0,简,意思错误,邦德,"Q, what do you know of Operation Knightfall?",Q，你对“骑陨行动”了解多少？,Q，你对“骑士陨落行动”了解多少？,Knightfall 是行动代号，“骑陨”生造难懂
+DLGE 01E370AC7AE25700 / 0,简,意思错误,平民,Excuse me! I can’t have you just walking in here.,打扰一下！我不能让你就这么走进来,再往前走一点,配音与字幕不同，按配音翻译
+DLGE 01E370AC7AE25700 / 1,简,意思错误,平民,Hello. No one's allowed back here mate.,老兄，后面不允许任何人进来,瞧瞧你，还参观上了,配音与字幕不同，按配音翻译
+DLGE 01E370AC7AE25700 / 2,简,意思错误,平民,Hello. Noones allowed back here mate.,老兄，后面不允许任何人进来,我可闲着呢，是吧？,配音与字幕不同，按配音翻译
+DLGE 01E370AC7AE25700 / 3,简,意思错误,平民,Oh? You again?!,哦？又是你？！,请继续走,配音与字幕不同，按配音翻译
 DLGE 01E422B42597C618 / 0,简,意思错误,安保,No shit. Have a look around.,别瞎说，四下看看吧,不会吧？四下看看吧,No shit 在这里是吃惊，对方随后就让你去看，不是“别瞎说”
+DLGE 01E4C72DE7B1302C / 1,简,意思错误,雇佣兵,Hey! What are you up to?,喂！你在搞什么鬼？,我没说你可以走,配音与字幕不同，按配音翻译
+DLGE 01E4C72DE7B1302C / 2,简,意思错误,雇佣兵,Didn't I tell you to move along?,我没叫你走吗？,喂，你还不能走,配音与字幕不同，按配音翻译
+DLGE 01E4C72DE7B1302C / 3,简,意思错误,雇佣兵,Oh! You're back.,噢！你回来了,别把事情搞得更糟,配音与字幕不同，按配音翻译
 DLGE 01E5A202AE7610A2 / 2,简,意思错误,平民,Continuing on from before...,在之前继续......,接着刚才说的……,原译“在之前继续”不通
+DLGE 01E5FC002DE93C85 / 0,简,意思错误,平民,"Do. Thank you, sir.",好的，谢谢您，先生,赶紧吧,配音与字幕不同，按配音翻译
 DLGE 01E61D2D8AFF325D / 0,简,意思错误,安保,No shit. Have a look around.,别瞎说，四下看看吧,不会吧？四下看看吧,No shit 在这里是吃惊，对方随后就让你去看，不是“别瞎说”
 DLGE 01E68E18C997CC19 / 0,简,意思错误,安保,Farewell.,永别了,再见,Farewell 在此是普通道别，不是“永别”
+DLGE 01EA94B94987F916 / 0,简,意思错误,平民,You! You're taking the piss mate.,你！老兄你是在耍我吧,你到底有什么毛病？,配音与字幕不同，按配音翻译
+DLGE 01EA94B94987F916 / 1,简,意思错误,平民,You! You're taking the piss mate.,你！老兄你是在耍我吧,你知道我们怎么对付老鼠吗？,配音与字幕不同，按配音翻译
 DLGE 01EB06B2F2A37EFE / 0,简,意思错误,韦伯特工{0},"You said it, pal. But unfortunately for you and me, me 'ol mucker, it's got to be done. Look at it this way, at least she'll get to go out with a bang.","这话没错，老兄
 可惜了，我们哥俩还是得把活干了
 往好处想，至少她死之前还能再来一场","这话没错，老兄
@@ -735,9 +926,16 @@ DLGE 01EDC2B02C2A0900 / 3,简,意思错误,雇佣兵,You just give me a reason.,
 DLGE 01EDC2B02C2A0900 / 6,简,意思错误,雇佣兵,"You're done now, mate.",别动,你完了，老兄,原译是同组另一句台词，顺序错开了
 DLGE 01EDC2B02C2A0900 / 7,简,意思错误,雇佣兵,Think carefully about your next move.,停手！,下一步怎么走，想清楚了,原译是同组另一句台词，顺序错开了
 DLGE 01EDC2B02C2A0900 / 8,简,意思错误,雇佣兵,You just give me a reason.,投降吧！,你给我个理由试试,原译是同组另一句台词，顺序错开了
+DLGE 01EDF267FABAEBF8 / 0,简,意思错误,平民,Back here. Again.,又到后面了,别再这样了，好吗？,配音与字幕不同，按配音翻译
+DLGE 01EDF267FABAEBF8 / 1,简,意思错误,平民,Here we are again.,又见面了,我不会再告诉你第二遍了,配音与字幕不同，按配音翻译
+DLGE 01EDF267FABAEBF8 / 2,简,意思错误,平民,"Right. See you. For good, right?",行了，再见，再也别见了，对吧？,最后一次了，好吗？,配音与字幕不同，按配音翻译
+DLGE 01EDF267FABAEBF8 / 3,简,意思错误,平民,Look. This is an exit.,听好，这是出口,我警告够了，别进来,配音与字幕不同，按配音翻译
 DLGE 01EECC7830A6D61E / 0,简,意思错误,克蕾西达,"I highly doubt that 009 has spent his exile selling insurances.
 I'd say it's none of our business.",我强烈怀疑009在流亡期间卖保险，我建议别搅和进去,我可不信009在流亡期间是在卖保险，我建议别搅和进去,highly doubt 是“很不相信”，原译“强烈怀疑”意思反了
 DLGE 01F0229CF4B9DFDE / 0,简,意思错误,嫉妒的男友,"Cop that, smart arse.",收到，你就会贫嘴,吃我一招，自作聪明的家伙,Cop that 是“接招”，不是“收到”
+DLGE 01F08D6AF86F8AFE / 1,简,意思错误,雇佣兵,"You, are you sure you belong here?",你，你确定自己该在这吗？,喂，你在那边干什么？,配音与字幕不同，按配音翻译
+DLGE 01F08D6AF86F8AFE / 2,简,意思错误,雇佣兵,Excuse me! Can I help you with something?,打扰一下！需要帮忙吗？,马上站住！过来！,配音与字幕不同，按配音翻译
+DLGE 01F08D6AF86F8AFE / 3,简,意思错误,雇佣兵,Hey what are you doing here?,嘿！你在这儿干什么？,立刻停下！你在干什么？,配音与字幕不同，按配音翻译
 DLGE 01F0A886C46DCB8D / 1,简,意思错误,雇佣兵,Stand down.,老兄，你完了,住手,原译是同组另一句台词，顺序错开了
 DLGE 01F0A886C46DCB8D / 2,简,意思错误,雇佣兵,Surrender yourself.,下一步怎么走，想清楚了,投降吧,原译是同组另一句台词，顺序错开了
 DLGE 01F0A886C46DCB8D / 3,简,意思错误,雇佣兵,Don't move.,你给我个理由试试,别动,原译是同组另一句台词，顺序错开了
@@ -2817,8 +3015,6 @@ DLGE 010112284F9AA482 / 0,简,省略号,敌人{0},Jeez...,天哪......,天哪…
 DLGE 01012CF978B2C06D / 0,简,省略号,Q,"Hell of a thing, what happened.
 I'm so sorry you must carry it with you.",发生这样的事让人好难受......真难为你了，要独自承受这些,发生这样的事让人好难受……真难为你了，要独自承受这些,省略号统一为“……”
 DLGE 010191132A0DF851 / 0,简,省略号,安保,You... Did you do this?,你......这是你干的吗？,你……这是你干的吗？,省略号统一为“……”
-DLGE 0101BBDBAD9BB98F / 1,简,省略号,平民,Okkkk... just get out of here.,好吧......快出去吧,好吧……快出去吧,省略号统一为“……”
-DLGE 0101BBDBAD9BB98F / 2,简,省略号,平民,Okkkk... just get out of here.,好吧......快出去吧,好吧……快出去吧,省略号统一为“……”
 DLGE 01020858DD96082F / 0,简,省略号,邦德,"Ok, no time to hesitate.
 Those people need my help.","好吧......没时间犹豫了
 那些人需要我的救援","好吧……没时间犹豫了
@@ -4836,7 +5032,6 @@ DLGE 01AEDCBC47934352 / 0,简,省略号,达米安,You hogging all the fun.,.....
 DLGE 01AF02A91327E33B / 0,简,省略号,雇佣兵,Um... Ron Masterson. ID number 96-485.,嗯......罗恩·马斯特森，ID号96-485,嗯……罗恩·马斯特森，ID号96-485,省略号统一为“……”
 DLGE 01AF21C56E0B3B96 / 1,简,省略号,平民,Huh? Really... I guess you better run along.,呵？真的吗......我想你最好快走吧,呵？真的吗……我想你最好快走吧,省略号统一为“……”
 DLGE 01AF21C56E0B3B96 / 3,简,省略号,平民,Huh? I'm sorry I am very busy. But... good luck?,哈？抱歉，我很忙，不过......祝你好运？,哈？抱歉，我很忙，不过……祝你好运？,省略号统一为“……”
-DLGE 01AF56AE6EDDC9ED / 0,简,省略号,平民,I don't think I'll miss you...,我觉得我不会想你的......,我觉得我不会想你的……,省略号统一为“……”
 DLGE 01AF789E37D316D4 / 0,简,省略号,客人,"Oh, you know what I meant to tell you?
 When I went for my run this morning along the beach,
 the sun was coming up over the water.
@@ -5860,7 +6055,6 @@ DLGE 011846C83B9279A4 / 3,简,问叹号,平民,What!? You can't be here!,什么�
 DLGE 011CE56E29167828 / 3,简,问叹号,安保,You!? Are you thick or just stubborn?,你！？你是蠢还是倔？,你？！你是蠢还是倔？,问叹号统一为“？！”
 DLGE 012D0ACF66AFD4D3 / 0,简,问叹号,平民,"You what!? Right, you need to leave, ok?",你说什么！？行了，你该走了，明白吗？,你说什么？！行了，你该走了，明白吗？,问叹号统一为“？！”
 DLGE 01314507F04FA867 / 2,简,问叹号,平民,"You what!? Right, you need to leave, ok?",你说什么！？行了，你该走了，明白吗？,你说什么？！行了，你该走了，明白吗？,问叹号统一为“？！”
-DLGE 013661F07EC99EDF / 2,简,问叹号,平民,Hello!? This area is off limits I'm afraid.,喂！？抱歉，这里禁止入内,喂？！抱歉，这里禁止入内,问叹号统一为“？！”
 DLGE 013ABEC260222B94 / 3,简,问叹号,平民,"You what!? Right, you need to leave, ok?",你说什么！？行了，你该走了，明白吗？,你说什么？！行了，你该走了，明白吗？,问叹号统一为“？！”
 DLGE 013DAE3CF0B19261 / 0,简,问叹号,平民,Excuse me!?,借过！？,借过？！,问叹号统一为“？！”
 DLGE 013E6E3C25E9FD06 / 1,简,问叹号,平民,I'll just stand here then!?,那我就在这儿站着！？,那我就在这儿站着？！,问叹号统一为“？！”
@@ -5972,12 +6166,21 @@ LOCR 018D94E35C8F5183 / FBEC6724,繁,标签或按键,,Arid Explorer​​,['UI_U
 LOCR 01C60F7F0A636F7D / 86D50E2C,繁,标签或按键,,Gadgets Online,['Ivy_Setpieces_ExoDamien_GadgetsOnline_D'],裝置已上線,顯示內部字串 ID
 DLGE 01002E3BD8CE1EE8 / 0,繁,意思错误,敵人{0},"Yeah.
 This one's armed.",是啊，這個人居然有槍,是啊，這個已經啟動了,armed 指炸彈已啟動，不是「有槍」
+DLGE 0101BBDBAD9BB98F / 0,繁,意思错误,平民,No tours today. Move along.,今天不開放參觀。請離開。,不好意思，這裡不能隨便進來。,配音與字幕不同，按配音翻譯
+DLGE 0101BBDBAD9BB98F / 1,繁,意思错误,平民,Okkkk... just get out of here.,這是怎樣... 快離開這裡。,年輕人，我得請你離開。,配音與字幕不同，按配音翻譯
+DLGE 0101BBDBAD9BB98F / 2,繁,意思错误,平民,Okkkk... just get out of here.,這是怎樣... 快離開這裡。,不好意思，我不能讓你就這樣走進來。,配音與字幕不同，按配音翻譯
+DLGE 0101BBDBAD9BB98F / 3,繁,意思错误,平民,What are you on about? Just get out of here.,你在胡扯什麼？快離開這裡。,哈囉，老兄，後面誰都不能進來。,配音與字幕不同，按配音翻譯
 DLGE 0104908B94642E57 / 0,繁,意思错误,錢伯斯,"See you, Bond.",你要離開啦，詹姆士？,回頭見，龐德,原譯與英文對不上，應是依舊版台詞翻譯的
+DLGE 0105A6FC75F04E14 / 2,繁,意思错误,傭兵,"Tsk, mm mm, you can not come this way.",嘖嘖，不行，你不能進去。,你不能走這邊。,配音與字幕不同，按配音翻譯
 DLGE 0107D662BEF6484C / 0,繁,意思错误,平民,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
 DLGE 0109EC69DDC890AE / 0,繁,意思错误,傭兵,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
 DLGE 010A01E2240DD5C6 / 3,繁,意思错误,平民,"Ok, that way.",怎麼來，就怎麼出去。,好，走那邊,原譯與英文對不上，應是依舊版台詞翻譯的
 DLGE 010A4B1FD616DDA8 / 0,繁,意思错误,龐德,About ready for the mission brief?,拿到掩護身分了？,準備好聽任務簡報了嗎？,原譯與英文對不上，應是依舊版台詞翻譯的
 DLGE 010CE91914F9251E / 0,繁,意思错误,韋伯保全{0},Since he signed with the Foreign Office.,從他跟國防部簽約起就開始了,從他跟外交部簽約起就開始了,Foreign Office 是外交部，不是國防部
+DLGE 010D29FF23A7CD96 / 0,繁,意思错误,平民,"Whatever. Just be quick, ok?",隨便啦。動作快點，好嗎？,要我叫保全嗎？,配音與字幕不同，按配音翻譯
+DLGE 010D29FF23A7CD96 / 1,繁,意思错误,平民,Bloody hell. Don't let me stop you.,見鬼了，請便吧。,真煩人，快走吧。,配音與字幕不同，按配音翻譯
+DLGE 010D29FF23A7CD96 / 2,繁,意思错误,平民,Bloody hell. Don't let me stop you.,見鬼了，請便吧。,喔……聽著，如果你不走，我就叫保全。,配音與字幕不同，按配音翻譯
+DLGE 010D29FF23A7CD96 / 3,繁,意思错误,平民,"Ha, sounds like my Christmas lights. Go ahead, do your thing.",哈，聽起來像我的聖誕燈飾。去吧，做你的事。,保全可不會這麼客氣。走吧。,配音與字幕不同，按配音翻譯
 DLGE 010FC601E9F31BA0 / 0,繁,意思错误,韋伯員工{0},"Clocked one myself back in 22.
 I tell you, it was strange to see that screen go dark when THEIA's plug got pulled.","我在 22 年也輪過一次
 跟你說，當時忒伊亞被拔掉插頭、螢幕整個黑掉的時候，真的很詭異","22 年我自己也查到過一件
@@ -6021,18 +6224,49 @@ We have enough on our plates with the Afrikaan deal happening today.","嗯對啊
 DLGE 0119C15ADA3F0C94 / 0,繁,意思错误,保全,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
 DLGE 011A64F21F301B58 / 0,繁,意思错误,平民,We don't have time for this.,走吧，先生。你自己心裡有數。,我們沒時間耗在這上面,原譯與英文對不上，應是依舊版台詞翻譯的
 DLGE 011A64F21F301B58 / 1,繁,意思错误,平民,"Like, mate? What are you doing?",你還真不放棄，是吧。,我說老兄，你在幹嘛？,原譯與英文對不上，應是依舊版台詞翻譯的
-DLGE 011C6CC36CEB11A7 / 5,繁,意思错误,龐德,"What, was that it?",剛剛那是？,什麼，就這樣？,"What, was that it? 是嫌太簡單"
+DLGE 011C6CC36CEB11A7 / 5,繁,意思错误,龐德,"What, was that it?",剛剛那是？,哦，就這樣？,配音與字幕不同，按配音翻譯
 DLGE 012089750CE0F5E9 / 0,繁,意思错误,傭兵,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
+DLGE 01228E8F2801D281 / 0,繁,意思错误,傭兵,Stop right now! Come here!,停住！給我過來！,先生，你應該不能待在這裡吧。,配音與字幕不同，按配音翻譯
+DLGE 01228E8F2801D281 / 1,繁,意思错误,傭兵,Stop immediately! What are you doing?,站住！你在幹嘛？,你！你確定你該待在這裡嗎？,配音與字幕不同，按配音翻譯
+DLGE 01228E8F2801D281 / 2,繁,意思错误,傭兵,"Hello, can I ask what are you are doing here",哈囉，可以請問你在這裡做什麼嗎？,不好意思，需要幫忙嗎？,配音與字幕不同，按配音翻譯
+DLGE 01228E8F2801D281 / 3,繁,意思错误,傭兵,"Hey, where are you going?",喂，你要去哪？,喂，你在這裡做什麼？,配音與字幕不同，按配音翻譯
 DLGE 0122BABE0AE03A80 / 0,繁,意思错误,平民,How did you get in here?,喔！你真的不能待在這裡。,你是怎麼進來的？,原譯與英文對不上，應是依舊版台詞翻譯的
 DLGE 0122BABE0AE03A80 / 1,繁,意思错误,平民,"Er, you shouldn't be back here.",喔！先生，你是從哪冒出來的？,呃，你不該到後面來,原譯與英文對不上，應是依舊版台詞翻譯的
+DLGE 01232439152CED57 / 0,繁,意思错误,平民,Excuse me. People can’t just walk back here.,不好意思。人不能隨便走進這裡。,走吧。,配音與字幕不同，按配音翻譯
+DLGE 01232439152CED57 / 1,繁,意思错误,平民,"I need to ask you to leave, young man.",年輕人，我必須請你離開。,聽著，快走。,配音與字幕不同，按配音翻譯
+DLGE 01232439152CED57 / 2,繁,意思错误,平民,"I need to ask you to leave, young man.",年輕人，我必須請你離開。,滾出去！,配音與字幕不同，按配音翻譯
+DLGE 01232439152CED57 / 3,繁,意思错误,平民,Excuse me! I can’t have you just walking in here.,不好意思！我不能讓你隨便走進來。,快走！,配音與字幕不同，按配音翻譯
 DLGE 01238E71656259BE / 0,繁,意思错误,格林威,"It's good to be back, but we're not out of the woods just yet.
 Damien brought a small army with him.",能回來真好，但我們還沒脫離險境。韋伯帶了一小支軍隊,能回來真好，但我們還沒脫離險境。達米安帶了一小支軍隊,原文是達米安，不是韋伯
 DLGE 0125B27F2DCCA9B7 / 0,繁,意思错误,龐德,Alright? Ali said I could take a look around operations. We just bought at the auction.,別擔心！阿里說我可以參觀一下這裡的運作，我們剛在拍賣會談過了。,你好啊！阿里說我可以參觀一下這裡的運作，我們剛在拍賣會上買下了。,Alright? 是英式打招呼，不是「別擔心」；bought 是買下，不是「談過」
+DLGE 012A69285BA72959 / 0,繁,意思错误,保全,Hey! You can't come through here.,喂！你不能走這邊。,我不想再看到你了。,配音與字幕不同，按配音翻譯
+DLGE 012A69285BA72959 / 2,繁,意思错误,保全,"Uh, Leave, now!",呃，馬上離開！,別讓這件事變得很難看。,配音與字幕不同，按配音翻譯
+DLGE 012A69285BA72959 / 3,繁,意思错误,保全,You can't just wander in here!,你不能隨隨便便走進來！,別再這樣了，好嗎？,配音與字幕不同，按配音翻譯
+DLGE 012C1A33D08DE722 / 1,繁,意思错误,平民,"Uh, buddy, you aren't allowed here.",呃，兄弟，你不能待在這。,我已經跟你說過了，先生，你不能待在這裡。,配音與字幕不同，按配音翻譯
+DLGE 012FB47AEE86FA3C / 0,繁,意思错误,傭兵,Stop! You shouldn't be here.,站住！你不該出現在這。,哈囉？請問你在這裡做什麼？,配音與字幕不同，按配音翻譯
+DLGE 012FB47AEE86FA3C / 1,繁,意思错误,傭兵,"Excuse me, who are you?!",不好意思，你是哪位？！,喂，你要去哪裡？,配音與字幕不同，按配音翻譯
+DLGE 012FB47AEE86FA3C / 2,繁,意思错误,傭兵,You're in a restricted area!,你闖入了管制區！,哈囉？你沒走錯地方吧？,配音與字幕不同，按配音翻譯
+DLGE 012FB47AEE86FA3C / 3,繁,意思错误,傭兵,Hey! Why are you over there?,喂！你在那裡做什麼？,有什麼事嗎？,配音與字幕不同，按配音翻譯
+DLGE 0132214C25FA8423 / 0,繁,意思错误,傭兵,Hey! What happened to him?,喂！他怎麼了？,喂，怎麼回事？,配音與字幕不同，按配音翻譯
 DLGE 0132EEE59FDB6491 / 0,繁,意思错误,敵人{0},What the hell!,什麼鬼！那是我的猛禽越野車嗎？,什麼鬼！,原文只有 What the hell!，「猛禽越野車」一句沒有出處
+DLGE 01338AE1AE6ECDCA / 3,繁,意思错误,保全,"Alright, get going.",好了，快走人。,都叫你離開了。,配音與字幕不同，按配音翻譯
 DLGE 0133AF40241A3CFC / 0,繁,意思错误,保全,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
 DLGE 0133D32ED8E22F81 / 0,繁,意思错误,曼妮潘妮,"Just had Q in my ear.
 Don't use the dart or laser on anyone we need to bug.
 They can interfere with the Q-Trak's functionality.",剛收到 Q 的指示。 別對竊聽對象使用飛鏢或雷射，那會影響 Q 追蹤器的功能,剛收到 Q 的指示。別對要放追蹤器的對象使用飛鏢或雷射，那會影響 Q 追蹤器的功能,bug 在這裡是放置 Q 追蹤器，不是竊聽
+DLGE 0135AF0B2ECB8596 / 0,繁,意思错误,平民,You! You're taking the piss mate.,你！你在耍我嗎，朋友。,你知道我們怎麼對付潛入者的嗎？,配音與字幕不同，按配音翻譯
+DLGE 0135AF0B2ECB8596 / 1,繁,意思错误,平民,You! You're taking the piss mate.,你！你在耍我嗎，朋友。,你知道我們怎麼處理老鼠嗎？,配音與字幕不同，按配音翻譯
+DLGE 0135AF0B2ECB8596 / 2,繁,意思错误,平民,You! You're taking the piss mate.,你！你在耍我嗎，朋友。,你得離開了，快。,配音與字幕不同，按配音翻譯
+DLGE 0135AF0B2ECB8596 / 3,繁,意思错误,平民,You! You're taking the piss mate.,你！你在耍我嗎，朋友。,我才不重複第二遍，快走吧。,配音與字幕不同，按配音翻譯
+DLGE 013661F07EC99EDF / 0,繁,意思错误,平民,"Uh, you shouldn’t really be here.",呃，你真的不該待在這裡。,呃……請你馬上離開。,配音與字幕不同，按配音翻譯
+DLGE 013661F07EC99EDF / 1,繁,意思错误,平民,"Sorry mate, you can't be here.",抱歉朋友，你不能待在這。,搞什麼……你不能隨隨便便晃進來！,配音與字幕不同，按配音翻譯
+DLGE 013661F07EC99EDF / 2,繁,意思错误,平民,Hello!? This area is off limits I'm afraid.,哈囉！？此區域禁止進入，抱歉。,喂，馬上掉頭。,配音與字幕不同，按配音翻譯
+DLGE 013661F07EC99EDF / 3,繁,意思错误,平民,"Ah, sorry, but this area’s off-limits.",啊，抱歉，但此區域禁止進入。,你！你不該出現在這。,配音與字幕不同，按配音翻譯
+DLGE 01392E0E12297C56 / 0,繁,意思错误,平民,Start moving.,動起來。,好了！,配音與字幕不同，按配音翻譯
+DLGE 0139382F375A5907 / 0,繁,意思错误,平民,Don't be weird.,別怪裡怪氣的。,快走開。,配音與字幕不同，按配音翻譯
+DLGE 0139382F375A5907 / 1,繁,意思错误,平民,"Go on, keep going.",去吧，繼續走。,換個地方去吧。,配音與字幕不同，按配音翻譯
+DLGE 0139382F375A5907 / 2,繁,意思错误,平民,I'm not going to change my mind.,我是不會改變心意的。,離開這個區域。,配音與字幕不同，按配音翻譯
+DLGE 0139382F375A5907 / 3,繁,意思错误,平民,I see I've made a good friend.,看來我交到了一個好朋友。,繼續走。,配音與字幕不同，按配音翻譯
 DLGE 01399BF07C42E9D1 / 0,繁,意思错误,傭兵,"No shit. Yeah, have a look around.",還用說，嗯，四處看看吧。,不會吧？嗯，四處看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
 DLGE 0139B4DB12682C5D / 0,繁,意思错误,傭兵{0},"You should have seen the size of it. That rock was as big as my fist.
 I'm not kidding. It has to be worth a small fortune.
@@ -6048,12 +6282,23 @@ DLGE 0139CAE503A84568 / 6,繁,意思错误,保全,"Smart answer. Follow me, suns
 DLGE 013AFB8A5C1A4DAE / 0,繁,意思错误,平民,See ya.,我們又回到這裡了。,回頭見,字幕與英文對不上（這組台詞錯位）
 DLGE 013AFB8A5C1A4DAE / 1,繁,意思错误,平民,Stay out.,你記得這地方吧？,別進來,字幕與英文對不上（這組台詞錯位）
 DLGE 0140208C59727EFB / 4,繁,意思错误,龐德,Suits me.,很有說服力。大概吧。,挺適合我的,Suits me 是「挺適合我」，不是「很有說服力」
+DLGE 01411A9976D82862 / 1,繁,意思错误,傭兵,You! What are you still doing here?,你！你怎麼還在這裡？,喂！等等！,配音與字幕不同，按配音翻譯
+DLGE 01411A9976D82862 / 2,繁,意思错误,傭兵,Didn't I tell you to stay away?,我不是叫你走開了嗎？,喂，別急著走。,配音與字幕不同，按配音翻譯
+DLGE 01411A9976D82862 / 3,繁,意思错误,傭兵,Why am I seeing you here again?,為什麼你又出現在這裡了？,喂，站住！話還沒說完呢。,配音與字幕不同，按配音翻譯
 DLGE 01439DE225FD1A55 / 0,繁,意思错误,辛格,"Give her hell, okay?
 We need her to call her handler.",好好給她下馬威吧。要想辦法讓她打給她的指揮官,好好給她下馬威吧。要想辦法讓她打給她的上線,handler 指線人的上線，不是指揮官
+DLGE 0148CF71B7414FFD / 0,繁,意思错误,平民,Out!,出去！,快走！,配音與字幕不同，按配音翻譯
 DLGE 014911CEAF472828 / 0,繁,意思错误,平民,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
+DLGE 014A43397BB935E9 / 0,繁,意思错误,保全,"Oh right, yeah, go on through.",喔對，好，進去吧。,好樣的。我長話短說。,配音與字幕不同，按配音翻譯
 DLGE 014CF05779861820 / 0,繁,意思错误,敵人{0},They are all armed.,他們全都有,它們全都已經啟動了,armed 指炸彈已啟動，不是「有槍」
+DLGE 014DC9067089F2B1 / 3,繁,意思错误,平民,Just a bit further.,再往前一點就到了。,快點，我可沒一整天的時間。,配音與字幕不同，按配音翻譯
 DLGE 014DF7485EC888B1 / 0,繁,意思错误,保全,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
+DLGE 014F1E2BF6B160F2 / 0,繁,意思错误,保全,"Oh right, yeah, go on through.",喔對，好，進去吧。,好樣的。我長話短說。,配音與字幕不同，按配音翻譯
 DLGE 01501EE760F7DF2A / 0,繁,意思错误,龐德,If life gives you lemons.,一種見招拆招的概念,人生給你檸檬，就拿來做檸檬汁吧,原文是諺語 If life gives you lemons（順勢而為），不是「見招拆招的概念」
+DLGE 01503BF09D00E678 / 0,繁,意思错误,平民,"Help me out here, I told you already.",你也幫幫忙，我已經跟你說過了。,你記得這地方吧？,配音與字幕不同，按配音翻譯
+DLGE 01503BF09D00E678 / 1,繁,意思错误,平民,"I'm very busy here, can you please leave?",我很忙，能不能請你離開？,行。再見。這次是真的再見了吧？,配音與字幕不同，按配音翻譯
+DLGE 01503BF09D00E678 / 2,繁,意思错误,平民,"I'm very busy here, can you please leave?",我很忙，能不能請你離開？,看。這是出口。,配音與字幕不同，按配音翻譯
+DLGE 01503BF09D00E678 / 3,繁,意思错误,平民,Do I need to call security?,要我叫保全嗎？,喔看哪……出口到了。,配音與字幕不同，按配音翻譯
 DLGE 015375B36503A3CF / 0,繁,意思错误,傭兵,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
 DLGE 015532E0BA32A879 / 0,繁,意思错误,賓客{0},"Look, if you're so worried about Ezra's interview, can't you,
 you know... grease the wheels a little? Donate a wing.
@@ -6066,10 +6311,33 @@ They want their neo-preppy look back.","聽著，你要是這麼擔心伊斯拉�
 推他一把嗎？捐棟教學樓也好啊
 或者至少給划船校隊買套像樣的新制服吧
 他們真的很需要。拜託，那身新潮學院風打扮根本就是從 20 年前穿越來的",原文是挖苦划船隊的打扮過時，不是要恢復舊風格
+DLGE 01560D30F28AD32C / 0,繁,意思错误,保全,Get moving!,快點走人！,又回來再試一次？,配音與字幕不同，按配音翻譯
+DLGE 01560D30F28AD32C / 1,繁,意思错误,保全,Get out of here!,給我滾出去！,我明明才剛把你扔出去！,配音與字幕不同，按配音翻譯
+DLGE 01560D30F28AD32C / 2,繁,意思错误,保全,Time to go!,該走了！,喔，真是——你怎麼還在這裡？,配音與字幕不同，按配音翻譯
+DLGE 01560D30F28AD32C / 3,繁,意思错误,保全,Get going!,快滾！,我不是才剛把你趕出去嗎？,配音與字幕不同，按配音翻譯
+DLGE 0156D0960BF0D9B8 / 1,繁,意思错误,傭兵,Hello! Are you in the right place?,哈囉！你是不是走錯地方了？,站住。你不該在這裡。,配音與字幕不同，按配音翻譯
+DLGE 0156D0960BF0D9B8 / 2,繁,意思错误,傭兵,Can I help with something!?,需要幫忙嗎！？,不好意思，你是哪位？,配音與字幕不同，按配音翻譯
+DLGE 0156D0960BF0D9B8 / 3,繁,意思错误,傭兵,Sir! I don't think you are supposed to be here!,先生！這不是你該來的地方吧！,你闖入了管制區。,配音與字幕不同，按配音翻譯
 DLGE 0157913713EC488E / 0,繁,意思错误,龐德,"Got it, thanks.",蓮花酒吧，知道了，謝謝,知道了，謝謝,原文沒有「蓮花酒吧」
 DLGE 0157E67FD3B5FD26 / 0,繁,意思错误,韋伯特務{0},"[Laughs] That's a good one, must remember it.",這種獎勵還是留給別人吧,哈哈，這個笑話不錯，我得記下來,原譯是另一句台詞
+DLGE 015B8CB027149440 / 0,繁,意思错误,平民,"Goodbye, sir.",再見，先生。,去吧。,配音與字幕不同，按配音翻譯
+DLGE 015B8CB027149440 / 1,繁,意思错误,平民,Much obliged.,感激不盡。,到了。,配音與字幕不同，按配音翻譯
+DLGE 015B8CB027149440 / 3,繁,意思错误,平民,Thank you.,謝謝你。,再見。,配音與字幕不同，按配音翻譯
+DLGE 015BBC09372C89A0 / 0,繁,意思错误,保全,"You back for another go, then?",你還不死心啊？,給我離遠一點。,配音與字幕不同，按配音翻譯
+DLGE 015BBC09372C89A0 / 1,繁,意思错误,保全,"I swear, I just threw you out!",我明明才剛把你扔出去！,夠了，我不會再警告你了。,配音與字幕不同，按配音翻譯
+DLGE 015BBC09372C89A0 / 2,繁,意思错误,保全,"Oh, for— why are you still here?",搞什麼... 你怎麼還在這裡？,懶得再警告你了。,配音與字幕不同，按配音翻譯
+DLGE 015BBC09372C89A0 / 3,繁,意思错误,保全,Didn't I just throw you out?,我不是才剛把你轟出去嗎？,下一步給我想清楚了。,配音與字幕不同，按配音翻譯
 DLGE 015C1DC2291E80C8 / 0,繁,意思错误,龐德,Ramon took the Q-Trak pretty quickly. What did you have on him?,拉蒙很快就拿了 Q 追蹤器。你對他做了什麼？,拉蒙很快就拿了 Q 追蹤器。你抓到他什麼把柄？,have on him 是抓住對方的把柄
+DLGE 015D2D4B87B6677C / 0,繁,意思错误,平民,You! You're taking the piss mate.,你！你在耍我嗎，朋友。,我受夠這一切了。,配音與字幕不同，按配音翻譯
+DLGE 015D2D4B87B6677C / 1,繁,意思错误,平民,You! You're taking the piss mate.,你！你在耍我嗎，朋友。,你到底有什麼問題？,配音與字幕不同，按配音翻譯
+DLGE 015E3CBACD442AB7 / 0,繁,意思错误,平民,Keep it up.,走快點。,快到了。,配音與字幕不同，按配音翻譯
+DLGE 015E3CBACD442AB7 / 1,繁,意思错误,平民,Sir? Would you mind? This way.,先生？可以請你配合嗎？走這邊。,再往前一點就到了。,配音與字幕不同，按配音翻譯
+DLGE 015E3CBACD442AB7 / 2,繁,意思错误,平民,Keep walking.,滾遠點。,眼睛看前面。,配音與字幕不同，按配音翻譯
+DLGE 015E3CBACD442AB7 / 3,繁,意思错误,平民,Sir? It's this way. Thank you.,先生？是走這邊。謝謝。,再往前一點就到了。,配音與字幕不同，按配音翻譯
+DLGE 015E5DF37AE5B6F9 / 0,繁,意思错误,傭兵,"Oh right, yeah, go on through.",喔對，好，進去吧。,好樣的。我長話短說。,配音與字幕不同，按配音翻譯
 DLGE 015E720954026AB4 / 0,繁,意思错误,保全,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
+DLGE 015E96275E003129 / 0,繁,意思错误,平民,You! You're taking the piss mate.,你！你在耍我嗎，朋友。,最後警告，走開。,配音與字幕不同，按配音翻譯
+DLGE 015E96275E003129 / 1,繁,意思错误,平民,You! You're taking the piss mate.,你！你在耍我嗎，朋友。,又是你？,配音與字幕不同，按配音翻譯
 DLGE 015F190CA1919907 / 0,繁,意思错误,傭兵,Don't move.,保持冷靜，我們會解決這件事。,別動,原譯與英文對不上，應是依舊版台詞翻譯的
 DLGE 015F190CA1919907 / 5,繁,意思错误,傭兵,Don't move.,保持冷靜，我們會解決這件事。,別動,原譯與英文對不上，應是依舊版台詞翻譯的
 DLGE 016043B6BD5F2AD4 / 0,繁,意思错误,平民,Do I need to call security?,你真要我把事情鬧大？,要我叫保全嗎？,原譯與英文對不上，應是依舊版台詞翻譯的
@@ -6088,35 +6356,91 @@ Why? What happened between them?","他不可能會說。聽我說
 為什麼？他們之間發生了什麼事？",Big if 是「這可難說」，不是「他不可能會說」
 DLGE 01628B35435CFBFE / 0,繁,意思错误,保全,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
 DLGE 0163371FFA030919 / 0,繁,意思错误,傭兵,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
+DLGE 0163E49EAF65888E / 0,繁,意思错误,平民,"Very funny. Try the gift shop, sir.",真幽默，去禮品店看看吧，先生。,行，那邊。走吧。,配音與字幕不同，按配音翻譯
+DLGE 0163E49EAF65888E / 1,繁,意思错误,平民,"No tours today, sir.",今天不開放參觀，先生。,瞧，在那邊。,配音與字幕不同，按配音翻譯
+DLGE 0163E49EAF65888E / 2,繁,意思错误,平民,"No tours today, sir.",今天不開放參觀，先生。,請離開就好。,配音與字幕不同，按配音翻譯
+DLGE 0163E49EAF65888E / 3,繁,意思错误,平民,Excuse me. People can’t just walk back here.,不好意思。人不能隨便走進這裡。,快點，走吧。,配音與字幕不同，按配音翻譯
 DLGE 0163E589E68C2AAB / 0,繁,意思错误,傭兵,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
+DLGE 016660A34614B96E / 0,繁,意思错误,平民,What are you on about? Just get out of here.,你在胡扯什麼？快離開這裡。,喔？又是你。,配音與字幕不同，按配音翻譯
+DLGE 016660A34614B96E / 1,繁,意思错误,平民,Really? Oh well I guess you better get on with it.,真的嗎？好吧，我想你最好快點去辦正事。,先生。我想我說過了，你真的不能待在這裡。,配音與字幕不同，按配音翻譯
+DLGE 016660A34614B96E / 2,繁,意思错误,平民,Really? Oh well I guess you better get on with it.,真的嗎？好吧，我想你最好快點去辦正事。,幫幫忙吧，我已經跟你說過了。,配音與字幕不同，按配音翻譯
+DLGE 016660A34614B96E / 3,繁,意思错误,平民,"Whatever. Just be quick, ok?",隨便啦。動作快點，好嗎？,我這裡很忙，可以請你離開嗎？,配音與字幕不同，按配音翻譯
 DLGE 016718BF9AA83FC3 / 0,繁,意思错误,龐德,Hmm... That thing looks scalable.,這東西看起來可以延展,嗯……那東西看起來爬得上去,scalable 在這裡是「可攀爬」，不是「可延展」
 DLGE 016B892F10459E41 / 0,繁,意思错误,賓客,I don't think so.,先生，請退後,我看不行,原譯與英文對不上，應是依舊版台詞翻譯的
+DLGE 016FF57735DA7A7E / 1,繁,意思错误,保全,Out.,出去。,怎麼又是你。出去！,配音與字幕不同，按配音翻譯
 DLGE 017175A38C57B2D2 / 0,繁,意思错误,曼妮潘妮,"First floor, east wing. Staff offices.",在一樓，東側，員工辦公室,在二樓，東側，員工辦公室,英式 first floor 是二樓；同一房間的另一條提示寫的是 upper floor
 DLGE 0171A5DF128CB0A5 / 1,繁,意思错误,平民,"I need to ask you to leave, young man.",嘿！轉過來，快一點。,年輕人，我得請你離開,原譯與英文對不上，應是依舊版台詞翻譯的
 DLGE 0171A5DF128CB0A5 / 2,繁,意思错误,平民,"Excuse me, I can't have you just walking in here.",嘿！你最好轉過身。,不好意思，我不能讓你就這樣進來,原譯與英文對不上，應是依舊版台詞翻譯的
+DLGE 01731EE86221E584 / 0,繁,意思错误,平民,"Sounds like my Christmas lights. Go ahead, do your thing.",跟我家的聖誕燈飾沒兩樣。去吧，做你的事。,你先請。,配音與字幕不同，按配音翻譯
+DLGE 01731EE86221E584 / 1,繁,意思错误,平民,"Nah, must be a glitch. Go on, have a look.",不，應該是系統出錯吧。你去看看吧。,這邊請。,配音與字幕不同，按配音翻譯
+DLGE 01731EE86221E584 / 2,繁,意思错误,平民,"No, must be a glitch. Go on, have a look.",沒有，應該是系統出錯吧。你去看看吧。,來吧。,配音與字幕不同，按配音翻譯
+DLGE 01731EE86221E584 / 3,繁,意思错误,平民,"Okay, take a look around.",好，你四處看看吧。,好了，走那邊。,配音與字幕不同，按配音翻譯
 DLGE 0174E2E453F4B2DA / 0,繁,意思错误,保全,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
 DLGE 0175098341355150 / 0,繁,意思错误,平民,"You remember this place, right?",遠離這裡。,你還記得這地方吧？,字幕與英文對不上（這組台詞錯位）
-DLGE 0175098341355150 / 1,繁,意思错误,平民,"Right. See you. For good, right?",最後一次，好嗎？,好，再見。這次是永別了吧？,字幕與英文對不上（這組台詞錯位）
+DLGE 0175098341355150 / 1,繁,意思错误,平民,"Right. See you. For good, right?",最後一次，好嗎？,行。再見。這次是真的再見了吧？,字幕與英文對不上（這組台詞錯位）
 DLGE 0175098341355150 / 2,繁,意思错误,平民,Look. This is an exit.,別再讓我逮到你。,聽著，這裡是出口,字幕與英文對不上（這組台詞錯位）
 DLGE 0175098341355150 / 3,繁,意思错误,平民,Oh look... the exit.,我已經說到不想說了。,喲，你看……出口在這,字幕與英文對不上（這組台詞錯位）
 DLGE 0176DF0DF5DF084F / 0,繁,意思错误,平民,"Damn kids. That's the third time this month.
 Go on, have a look. Better safe than sorry.",好吧，動作快，這裡可不能隨便進來。,該死的小鬼，這個月都第三次了。去看看吧，小心為上,原譯與英文對不上，應是依舊版台詞翻譯的
+DLGE 01771AFEA31D07B7 / 0,繁,意思错误,平民,Do I need to call security? Out!,需要我叫保全嗎？出去！,這已經不好笑了。,配音與字幕不同，按配音翻譯
+DLGE 01771AFEA31D07B7 / 1,繁,意思错误,平民,"This is getting a bit tiresome, just leave.",這開始讓人有點煩了，快走。,可以讓我好好工作嗎？,配音與字幕不同，按配音翻譯
+DLGE 01771AFEA31D07B7 / 2,繁,意思错误,平民,"This is getting a bit tiresome, just leave.",這開始讓人有點煩了，快走。,以後別再進來了。,配音與字幕不同，按配音翻譯
+DLGE 01771AFEA31D07B7 / 3,繁,意思错误,平民,"Look, I'll call security if you don't go away.",聽著，如果你不走，我就叫保全。,到了，別再進來了。,配音與字幕不同，按配音翻譯
 DLGE 01771DB9EE4FA890 / 0,繁,意思错误,保全,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
+DLGE 0178530CAA35B37B / 0,繁,意思错误,平民,Will you go do this somewhere else?,你能不能去別的地方弄？,接下來發生的事你不會喜歡的。,配音與字幕不同，按配音翻譯
+DLGE 0178530CAA35B37B / 1,繁,意思错误,平民,"Not telling you again, go!",我不想再說第二遍，快走！,我已經警告過你了。,配音與字幕不同，按配音翻譯
+DLGE 0178530CAA35B37B / 2,繁,意思错误,平民,Run along now.,快走吧。,想看看接下來會怎樣嗎？,配音與字幕不同，按配音翻譯
+DLGE 0178530CAA35B37B / 3,繁,意思错误,平民,"Final call, move your ass out.",最後通牒，給我滾出去。,你當這是兒戲啊？,配音與字幕不同，按配音翻譯
 DLGE 0178D76AA580240E / 0,繁,意思错误,平民,Cheers.,謝謝體諒。,謝了,Cheers 只是道謝，不是「謝謝體諒」
 DLGE 0178D76AA580240E / 1,繁,意思错误,平民,Bye.,謝謝，再見了，先生。,再見,原文只有 Bye
+DLGE 017A8B5A186DE697 / 0,繁,意思错误,保全,There you go.,這就對了。,我叫你離開，快！,配音與字幕不同，按配音翻譯
+DLGE 017A8B5A186DE697 / 1,繁,意思错误,保全,Thanks.,先這樣。,快給我滾出去！,配音與字幕不同，按配音翻譯
+DLGE 017A8B5A186DE697 / 2,繁,意思错误,保全,Much obliged.,謝謝。,快走開！,配音與字幕不同，按配音翻譯
+DLGE 017A8B5A186DE697 / 3,繁,意思错误,保全,Appreciate it.,多謝配合。,給我滾出去！,配音與字幕不同，按配音翻譯
 DLGE 017DA51202864421 / 0,繁,意思错误,韋伯保全{0},"Pick up the pace. I don't wanna spend the night cooped up in here.
 I'm already three hours late to a thing.",我會加快速度。我不想整晚都關在這裡。我已經遲到三小時了,快一點。我不想整晚都關在這裡。我已經遲到三小時了,Pick up the pace 是催對方快點，不是「我會加快速度」
 DLGE 017E918AF6A50EBA / 0,繁,意思错误,平民,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
 DLGE 0180D9543A5056D0 / 0,繁,意思错误,龐德,Excuse you.,不好意思。,真沒禮貌,Excuse you 是回敬對方無禮，不是「不好意思」
+DLGE 018118742C0E0112 / 2,繁,意思错误,保全,Stay away from here.,別回來了！,對，沒錯，離遠一點。,配音與字幕不同，按配音翻譯
+DLGE 01813966CA7E7F87 / 0,繁,意思错误,保全,Stay the hell away.,給我離遠一點。,快走！,配音與字幕不同，按配音翻譯
+DLGE 01813966CA7E7F87 / 1,繁,意思错误,保全,That's it. I'm done warning you.,夠了，我不會再警告你了。,眼睛看前面。,配音與字幕不同，按配音翻譯
+DLGE 01813966CA7E7F87 / 2,繁,意思错误,保全,I'm past warning you.,懶得再警告你了。,繼續走。,配音與字幕不同，按配音翻譯
+DLGE 01813966CA7E7F87 / 3,繁,意思错误,保全,Think about your next move.,下一步給我想清楚了。,沒錯，跟緊我。,配音與字幕不同，按配音翻譯
 DLGE 01817477ABDEB1B9 / 0,繁,意思错误,保全,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
 DLGE 0181F1A5082C41E0 / 0,繁,意思错误,克蕾希妲,"Well done, Bond.
 Now we just need Monroe to scare the socks off her so she calls her boss.",龐德，我看到我們的女孩了。她在寄物處後面,做得好，龐德。現在只需要門羅把她嚇個半死，讓她打給老闆,原譯是另一句台詞
 DLGE 0183602F55A9AE4A / 6,繁,意思错误,龐德,Master of disguise. That was easy.,賓果，大功告成。,偽裝大師，輕輕鬆鬆,原譯與英文對不上，應是依舊版台詞翻譯的
 DLGE 018491A696808D89 / 0,繁,意思错误,平民,Shall I get the bouncers?,你還有三秒鐘的時間消失。,要我叫保全來嗎？,字幕與英文對不上（這組台詞錯位）
 DLGE 018491A696808D89 / 1,繁,意思错误,平民,Piss off!,你是個白痴。,滾！,字幕與英文對不上（這組台詞錯位）
+DLGE 01850FED8786128D / 0,繁,意思错误,保全,"Go on, keep going.",去吧，繼續走。,這就對了。,配音與字幕不同，按配音翻譯
+DLGE 01850FED8786128D / 1,繁,意思错误,保全,Time to move.,該走人了。,謝了。,配音與字幕不同，按配音翻譯
+DLGE 01850FED8786128D / 2,繁,意思错误,保全,Go find somewhere else.,給我去別的地方。,感激不盡。,配音與字幕不同，按配音翻譯
+DLGE 01850FED8786128D / 3,繁,意思错误,保全,You can't hang around here.,你不能在這附近逗留。,多謝配合。,配音與字幕不同，按配音翻譯
+DLGE 0187973A60645C63 / 0,繁,意思错误,平民,Sir. I've warned you! Leave!,先生。我警告過你了！離開！,你真想敬酒不吃吃罰酒？,配音與字幕不同，按配音翻譯
+DLGE 0187973A60645C63 / 1,繁,意思错误,平民,Really! You need to come with me - NOW!,真的！你必須跟我走—— 快！,非要我親手把你弄出去嗎？,配音與字幕不同，按配音翻譯
+DLGE 0187973A60645C63 / 2,繁,意思错误,平民,You can’t be doing this! Leave!,你不能這樣！離開！,你在考驗我的耐性。,配音與字幕不同，按配音翻譯
+DLGE 018CB047CD43BA18 / 1,繁,意思错误,傭兵,I didn't say you could go!,我沒說你可以走！,喂，你在搞什麼？,配音與字幕不同，按配音翻譯
+DLGE 018CB047CD43BA18 / 2,繁,意思错误,傭兵,Hey! You're not free to go!,喂！不准離開！,我不是叫你離開嗎？,配音與字幕不同，按配音翻譯
+DLGE 018CB047CD43BA18 / 3,繁,意思错误,傭兵,Stop making this worse!,別把情況搞得更糟！,喔，你又回來了。,配音與字幕不同，按配音翻譯
+DLGE 018CC212101650E0 / 0,繁,意思错误,傭兵,Go!,快走！,快滾！,配音與字幕不同，按配音翻譯
+DLGE 018CC212101650E0 / 1,繁,意思错误,傭兵,Out!,出去！,動起來！,配音與字幕不同，按配音翻譯
+DLGE 018CC212101650E0 / 2,繁,意思错误,傭兵,Leave now!,馬上離開！,請便。,配音與字幕不同，按配音翻譯
+DLGE 018CC212101650E0 / 3,繁,意思错误,傭兵,Get out!,滾出去！,快走！,配音與字幕不同，按配音翻譯
+DLGE 01903C372B2747DD / 1,繁,意思错误,保全,"Stay away, I mean it",離遠一點，我沒在說笑。,給我滾出去！,配音與字幕不同，按配音翻譯
+DLGE 01903C372B2747DD / 2,繁,意思错误,保全,Don't make this a problem.,別把事情搞複雜了。,該走了！,配音與字幕不同，按配音翻譯
+DLGE 01903C372B2747DD / 3,繁,意思错误,保全,"Don't do this again, alright?",別再這樣了，好嗎？,快滾！,配音與字幕不同，按配音翻譯
+DLGE 01933AD41DE03238 / 2,繁,意思错误,平民,"Ay señor per- sir, please leave. Now.",哎，先生... 先生，請離開。現在。,天啊——先生，請離開。現在就走。,配音與字幕不同，按配音翻譯
+DLGE 01945A4C08D14605 / 1,繁,意思错误,傭兵,Hey! Wait!,喂！等等！,你！你怎麼還在這裡？,配音與字幕不同，按配音翻譯
+DLGE 01945A4C08D14605 / 2,繁,意思错误,傭兵,Hey! Not so fast!,喂！別急著走！,我不是叫你走開了嗎？,配音與字幕不同，按配音翻譯
+DLGE 01945A4C08D14605 / 3,繁,意思错误,傭兵,"Oi stop, we're not done talking.",喂，站住，我們還有話要聊。,為什麼你又出現在這裡了？,配音與字幕不同，按配音翻譯
 DLGE 0195D779CE7344E8 / 0,繁,意思错误,MI6 員工{0},"God, no. Just link the result for the archives.",天啊，沒有。只要為了檔案室的加一個結果的連結就好,天啊，沒有。只要把結果的連結存進檔案室就好,原譯語句不通
+DLGE 01A0B47AEB820999 / 0,繁,意思错误,保全,"Have a good day, sir.",祝您順心，先生。,謝謝您，先生。媒體區從正門進去，直接上樓。祝您順心。,配音與字幕不同，按配音翻譯
 DLGE 01A295C90002FD96 / 0,繁,意思错误,龐德,"I'm a glorified hood ornament.
 What could I possibly have to pout about?",我就是個光鮮亮麗的花瓶而已，有什麼好不高興的？,說穿了我就是個車頭立標，有什麼好不高興的？,hood ornament 是車頭立標，龐德扮司機自嘲，原譯丟了車的意象
+DLGE 01A4602C3AE5D9A1 / 0,繁,意思错误,保全,You need to come with me now!,現在就跟我走！,去吧，繼續走。,配音與字幕不同，按配音翻譯
+DLGE 01A4602C3AE5D9A1 / 1,繁,意思错误,保全,Do I have to throw you out?,要我把你扔出去嗎？,該走人了。,配音與字幕不同，按配音翻譯
+DLGE 01A4602C3AE5D9A1 / 2,繁,意思错误,保全,You looking for a rough exit?,你想橫著出去？,換個地方去吧。,配音與字幕不同，按配音翻譯
+DLGE 01A4602C3AE5D9A1 / 3,繁,意思错误,保全,"I told you, you can't be here.",我說過了，你不能來這裡。,你不能在這附近逗留。,配音與字幕不同，按配音翻譯
 DLGE 01A74367E9D6664E / 3,繁,意思错误,員工,"Ivanka, look at me.
 From left to right: fish fork, dinner fork, salad fork.
 Bread plate above with the butter knife facing eleven o'clock.
@@ -6126,22 +6450,45 @@ It's not rocket science.","伊凡卡，看著我
 從左到右是魚餐叉、主餐叉、沙拉叉。麵包盤放上方，而且奶油刀要朝著 11 點鐘方向
 這又不是什麼很複雜的學問",fish fork 是吃魚用的餐叉，魚叉是捕魚工具
 DLGE 01A780D0222EDA29 / 0,繁,意思错误,平民,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
+DLGE 01A7979C1CFA0B74 / 0,繁,意思错误,平民,"Okay, take a look around.",好，你四處看看吧。,走吧。,配音與字幕不同，按配音翻譯
+DLGE 01A7979C1CFA0B74 / 1,繁,意思错误,平民,"Well, you're not lost anymore.",你這下沒迷路了吧。,走原路。,配音與字幕不同，按配音翻譯
+DLGE 01A7979C1CFA0B74 / 2,繁,意思错误,平民,"Well, you're not lost anymore.",你這下沒迷路了吧。,你知道路的。,配音與字幕不同，按配音翻譯
+DLGE 01A7979C1CFA0B74 / 3,繁,意思错误,平民,"Very funny. Try the gift shop, sir.",真幽默，去禮品店看看吧，先生。,我們走吧。,配音與字幕不同，按配音翻譯
+DLGE 01A9AC769D9BC67C / 0,繁,意思错误,保全,"No way, you're kidding.",不會吧，說笑的吧。,哇，開玩笑的吧？,配音與字幕不同，按配音翻譯
 DLGE 01AAE083BEF8A4AC / 0,繁,意思错误,海盜{0},That's another one clear. We're ready for the next one.,四號碼頭淨空，準備下一個,又清完一艘，準備下一艘,原文沒有「四號碼頭」
 DLGE 01AB414E8E6DC776 / 1,繁,意思错误,平民,"Sir, I thought I told you, you can't be here.",欸！？你怎麼這麼快就回來了？,先生，我跟您說過了，您不能待在這裡,原譯與英文對不上，應是依舊版台詞翻譯的
 DLGE 01AB414E8E6DC776 / 3,繁,意思错误,平民,"I'm very busy here, can you please leave.",喔，天—— 為什麼你還在這裡？,我這裡很忙，請你離開好嗎,原譯與英文對不上，應是依舊版台詞翻譯的
+DLGE 01AF56AE6EDDC9ED / 0,繁,意思错误,平民,I don't think I'll miss you...,我想我不會想念你的...,下一步給我想清楚了。,配音與字幕不同，按配音翻譯
+DLGE 01AF56AE6EDDC9ED / 1,繁,意思错误,平民,I'm sick of being patient with you.,我對你的耐性已經用完了。,你是想討打吧。,配音與字幕不同，按配音翻譯
+DLGE 01AF56AE6EDDC9ED / 2,繁,意思错误,平民,Think you might stay away this time?,這次能乖乖離遠一點嗎？,我受夠這一切了。,配音與字幕不同，按配音翻譯
+DLGE 01AF56AE6EDDC9ED / 3,繁,意思错误,平民,"Out, and stay out.",出去，別再進來。,離這裡遠一點。,配音與字幕不同，按配音翻譯
 DLGE 01B1FCF8F58746A3 / 0,繁,意思错误,辛格,"Yeah. She communicated with Pike on a rotating com protocol,
 and I assume she'll use the same thing with her handler.
 But I got Pike's phone cloned, so it shouldn't be a problem.","對。她之前跟派克聯絡都會定期變換通訊裝置，我猜她跟指揮官也是一樣
 我已經複製了派克的手機，所以應該沒問題","對。她之前跟派克聯絡都會定期變換通訊裝置，我猜她跟上線也是一樣
 我已經複製了派克的手機，所以應該沒問題",handler 指線人的上線，不是指揮官
+DLGE 01B4BC75E383D7F8 / 0,繁,意思错误,平民,Don’t just stand there.,別只是站在那。,快走開！,配音與字幕不同，按配音翻譯
 DLGE 01B581E29423CE37 / 0,繁,意思错误,龐德,Something tells me this place does not feature on the security budget.,我有預感這個地方沒有列在國防預算裡,我有預感這個地方沒有列在安全預算裡,security budget 是安全預算，不是國防預算
 DLGE 01B5B07BD865E824 / 2,繁,意思错误,格林威,I'd rather not stand here while you take all bloody day.,開心了？,你要拖一整天的話，我可不想在這裡乾站著,原譯與英文對不上，應是依舊版台詞翻譯的
+DLGE 01B66E8700C1147E / 0,繁,意思错误,平民,"Ok, that way.",好了，走那邊。,行了，動起來。,配音與字幕不同，按配音翻譯
+DLGE 01B66E8700C1147E / 1,繁,意思错误,平民,Exit's back there.,出口在後面。,行了，走吧。,配音與字幕不同，按配音翻譯
+DLGE 01B66E8700C1147E / 3,繁,意思错误,平民,Out. Quickly.,出去。快點。,快走吧，先生。,配音與字幕不同，按配音翻譯
 DLGE 01B67EC685218B22 / 0,繁,意思错误,保全,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
+DLGE 01B7A2E6BF28F585 / 0,繁,意思错误,保全,"I said leave, now!",我叫你離開，快！,快走！,配音與字幕不同，按配音翻譯
+DLGE 01B7A2E6BF28F585 / 1,繁,意思错误,保全,Get out! Now!,滾出去！快點！,快滾！,配音與字幕不同，按配音翻譯
+DLGE 01B7A2E6BF28F585 / 3,繁,意思错误,保全,Get out of here!,給我滾出去！,腳步加快！,配音與字幕不同，按配音翻譯
+DLGE 01BA46E0C8AE9F72 / 0,繁,意思错误,保全,Move it!,快走開！,喂，你不能從這裡過。,配音與字幕不同，按配音翻譯
+DLGE 01BA46E0C8AE9F72 / 1,繁,意思错误,保全,Get going!,快滾！,呃……你是從哪冒出來的？,配音與字幕不同，按配音翻譯
+DLGE 01BBF6BFD3378C26 / 0,繁,意思错误,平民,"Was I in any way unclear last time, sir?",先生，我上次還說得不夠清楚嗎？,又是你！你是聽不懂還是故意裝傻？,配音與字幕不同，按配音翻譯
+DLGE 01BBF6BFD3378C26 / 1,繁,意思错误,平民,Oh? You again?!,喔？又是你？！,你！我說過了——出去！,配音與字幕不同，按配音翻譯
+DLGE 01BBF6BFD3378C26 / 2,繁,意思错误,平民,Excuse me! Sir. I warned you once before. You can't be here.,不好意思！先生。我之前警告過你了。你不能待在這裡。,又回來再試一次？,配音與字幕不同，按配音翻譯
+DLGE 01BBF6BFD3378C26 / 3,繁,意思错误,平民,What! You were asked to keep out of here.,什麼！我已經叫你離這裡遠點了。,我警告過你了，你不能來這裡。,配音與字幕不同，按配音翻譯
 DLGE 01BC457966726310 / 0,繁,意思错误,奈許,"Aye, overlooking the dance floor.",嘿，從這裡可以俯瞰舞池,對，從這裡可以俯瞰舞池,Aye 是「對」
 DLGE 01BC8D4582DD0558 / 0,繁,意思错误,平民,"Look, it’s that way.",我要你馬上給我出去！,瞧，在那邊,原譯與英文對不上，應是依舊版台詞翻譯的
 DLGE 01BC8D4582DD0558 / 1,繁,意思错误,平民,Just leave please.,該走了，動起來！,請離開吧,原譯與英文對不上，應是依舊版台詞翻譯的
 DLGE 01BC8D4582DD0558 / 2,繁,意思错误,平民,"Come on, move it.",你結束了，走吧！,快點，走吧,原譯與英文對不上，應是依舊版台詞翻譯的
 DLGE 01BD8757B7235257 / 0,繁,意思错误,傭兵,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
+DLGE 01BE8740083786F9 / 0,繁,意思错误,傭兵,"Oh right, yeah, go on through.",喔對，好，進去吧。,好樣的。我長話短說。,配音與字幕不同，按配音翻譯
 DLGE 01BFB8254D3E12C4 / 0,繁,意思错误,傭兵,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
 DLGE 01C01418FD218526 / 0,繁,意思错误,MI6 員工{0},"Meeting at eleven o'clock to brief handler.
 Asset-profiles and the various approach risk-assessments
@@ -6150,20 +6497,55 @@ set up for THEIA compile. I have a good feeling about this one.","11 點對指�
 我對這次行動很有信心","11 點開會，向聯絡人做簡報
 線人檔案與各行動計劃的風險評估已提供給忒伊亞編譯
 我對這次行動很有信心",handler 指聯絡人，不是指揮官
+DLGE 01C1409B315139EA / 0,繁,意思错误,傭兵,Move it.,走開。,快走！,配音與字幕不同，按配音翻譯
+DLGE 01C1409B315139EA / 1,繁,意思错误,傭兵,"Alright, on you go.",好了，快走吧。,出去！,配音與字幕不同，按配音翻譯
+DLGE 01C1409B315139EA / 2,繁,意思错误,傭兵,After you.,你先。,馬上給我離開。,配音與字幕不同，按配音翻譯
+DLGE 01C1409B315139EA / 3,繁,意思错误,傭兵,"Right, get moving.",好了，動起來。,給我滾出去！,配音與字幕不同，按配音翻譯
+DLGE 01C19F6143BB301F / 0,繁,意思错误,保全,Move it!,快走開！,現在就跟我走！,配音與字幕不同，按配音翻譯
+DLGE 01C19F6143BB301F / 1,繁,意思错误,保全,"Oi, keep your eyes forward.",喂，眼睛看前面。,非要我把你扔出去嗎？,配音與字幕不同，按配音翻譯
+DLGE 01C19F6143BB301F / 2,繁,意思错误,保全,Keep going.,繼續走。,你想橫著出去？,配音與字幕不同，按配音翻譯
+DLGE 01C19F6143BB301F / 3,繁,意思错误,保全,"That's right, stick with me.",沒錯，跟緊我。,我說過了，你不能來這裡。,配音與字幕不同，按配音翻譯
 DLGE 01C26B9C49BAC2FB / 5,繁,意思错误,MI6 員工,Looking good.,很上流階級,看起來不錯,英文已改為 Looking good，譯文未更新
 DLGE 01CB1EE064F60E13 / 0,繁,意思错误,傭兵,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
+DLGE 01D25FB6146CAA4C / 0,繁,意思错误,平民,Oh? You again?!,喔？又是你？！,謝啦。,配音與字幕不同，按配音翻譯
+DLGE 01D25FB6146CAA4C / 1,繁,意思错误,平民,Sir. I thought I told you. You can't BE here.,先生。我想我說過了，你真的不能待在這裡。,感激不盡，先生。,配音與字幕不同，按配音翻譯
+DLGE 01D25FB6146CAA4C / 2,繁,意思错误,平民,Sir. I thought I told you. You can't BE here.,先生。我想我說過了，你真的不能待在這裡。,謝了。,配音與字幕不同，按配音翻譯
+DLGE 01D25FB6146CAA4C / 3,繁,意思错误,平民,"Help me out here, I told you already.",你也幫幫忙，我已經跟你說過了。,謝謝你，先生。,配音與字幕不同，按配音翻譯
 DLGE 01D2F8B880A3C99F / 0,繁,意思错误,平民,"I should kick you out for this, really.",再往前一點就到了。,說真的，就憑這個我該把你轟出去,原譯與英文對不上，應是依舊版台詞翻譯的
 DLGE 01D2F8B880A3C99F / 1,繁,意思错误,平民,"At least you haven't been sick anywhere, yet",差不多到了。,好在你還沒吐得到處都是……暫時,原譯與英文對不上，應是依舊版台詞翻譯的
+DLGE 01D52E1E8889382E / 0,繁,意思错误,保全,"Oh right, yeah, go on through.",喔對，好，進去吧。,好樣的。我長話短說。,配音與字幕不同，按配音翻譯
+DLGE 01D681ADCC6DED7D / 0,繁,意思错误,傭兵,"Oh right, yeah, go on through.",喔對，好，進去吧。,好樣的。我長話短說。,配音與字幕不同，按配音翻譯
 DLGE 01D74D8F8AFC3646 / 0,繁,意思错误,平民,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
+DLGE 01D85E108FB675D8 / 0,繁,意思错误,傭兵,Go now!,快滾！,快走！,配音與字幕不同，按配音翻譯
+DLGE 01D85E108FB675D8 / 1,繁,意思错误,傭兵,Let's move!,動起來！,行了，走吧。,配音與字幕不同，按配音翻譯
+DLGE 01D85E108FB675D8 / 2,繁,意思错误,傭兵,Go ahead!,去啊！,你先請。,配音與字幕不同，按配音翻譯
+DLGE 01D85E108FB675D8 / 3,繁,意思错误,傭兵,Move!,快走！,行了，動起來。,配音與字幕不同，按配音翻譯
 DLGE 01D87333271F9C49 / 0,繁,意思错误,平民,"Last time, ok.",走開就對了。,最後一次，聽到沒,原譯與英文對不上，應是依舊版台詞翻譯的
 DLGE 01D87333271F9C49 / 1,繁,意思错误,平民,"Alright, bye.",我快要失去耐心了。,好了，再見,原譯與英文對不上，應是依舊版台詞翻譯的
 DLGE 01D92FC9288D67A3 / 0,繁,意思错误,傭兵,"About bloody time.
 Took em almost three weeks to replace the last one.",終於來了！之前韋伯那台可是拖了快三週才修好。,終於來了！上一台他們可是拖了快三週才換好。,the last one 指上一台，原譯照搬了同組另一句的「韋伯那台」
+DLGE 01D99EA9EB0C2039 / 0,繁,意思错误,保全,Move!,讓開！,快走，不然我就動手了！,配音與字幕不同，按配音翻譯
 DLGE 01DB391E3619E26C / 0,繁,意思错误,保全{0},Pulled what? A muscle?,釣什麼？你要出海嗎？,拉傷了什麼？肌肉？,pulled 是拉傷，接上文瑜伽課拉傷
+DLGE 01DB74C397C4B7B4 / 3,繁,意思错误,保全,"So, you're ready for the hard way out?",那要我動手把你請出去嗎？,準備吃苦頭吧。,配音與字幕不同，按配音翻譯
 DLGE 01DCBD89E3DAE801 / 0,繁,意思错误,平民,Much obliged sir.,別了。,多謝了，先生,原譯與英文對不上，應是依舊版台詞翻譯的
 DLGE 01DCBD89E3DAE801 / 2,繁,意思错误,平民,"Thank you, sir.",這就對了。,謝謝您，先生,原譯與英文對不上，應是依舊版台詞翻譯的
+DLGE 01DCFCBF26B19F98 / 0,繁,意思错误,平民,"Yeah, not supposed to be here right, on you go.",對，這裡不是你該待的地方，走吧。,別再回來了！,配音與字幕不同，按配音翻譯
+DLGE 01DCFCBF26B19F98 / 1,繁,意思错误,平民,People think they can just wander anywhere they want.,有些人以為哪裡都能隨便亂闖。,你最好離遠一點！,配音與字幕不同，按配音翻譯
+DLGE 01DCFCBF26B19F98 / 3,繁,意思错误,平民,"Don't mind me, eh?",別把我當空氣，好嗎？,快滾吧你！,配音與字幕不同，按配音翻譯
 DLGE 01DE0530D7F23AA7 / 1,繁,意思错误,龐德,Good lad.,祝你好運。,好小子,Good lad 是誇對方，不是「祝你好運」
+DLGE 01DE994553C251A7 / 0,繁,意思错误,平民,On your way mate.,快走吧，朋友。,還要我重複一遍嗎？,配音與字幕不同，按配音翻譯
+DLGE 01DE994553C251A7 / 1,繁,意思错误,平民,I can't let you back in.,我不能再讓你進去了。,別讓我再說一遍。,配音與字幕不同，按配音翻譯
+DLGE 01DE994553C251A7 / 2,繁,意思错误,平民,I'm not going to change my mind.,我是不會改變心意的。,你怎麼還在這裡？,配音與字幕不同，按配音翻譯
+DLGE 01DE994553C251A7 / 3,繁,意思错误,平民,Why are you still here?,你怎麼還在這裡？,你根本沒在聽嘛？,配音與字幕不同，按配音翻譯
+DLGE 01E370AC7AE25700 / 0,繁,意思错误,平民,Excuse me! I can’t have you just walking in here.,不好意思！我不能讓你隨便走進來。,再往前一點就到了。,配音與字幕不同，按配音翻譯
+DLGE 01E370AC7AE25700 / 1,繁,意思错误,平民,Hello. No one's allowed back here mate.,哈囉。朋友，這後面禁止進入。,瞧瞧你，還參觀起來了。,配音與字幕不同，按配音翻譯
+DLGE 01E370AC7AE25700 / 2,繁,意思错误,平民,Hello. Noones allowed back here mate.,哈囉。這後面禁止進入。,我可閒著呢，是吧？,配音與字幕不同，按配音翻譯
+DLGE 01E370AC7AE25700 / 3,繁,意思错误,平民,Oh? You again?!,喔？又是你？！,請繼續走。,配音與字幕不同，按配音翻譯
 DLGE 01E422B42597C618 / 0,繁,意思错误,保全,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
+DLGE 01E4C72DE7B1302C / 1,繁,意思错误,傭兵,Hey! What are you up to?,喂！你想做什麼？,我沒說你可以走。,配音與字幕不同，按配音翻譯
+DLGE 01E4C72DE7B1302C / 2,繁,意思错误,傭兵,Didn't I tell you to move along?,我不是叫你離開嗎？,喂，你還不能走。,配音與字幕不同，按配音翻譯
+DLGE 01E4C72DE7B1302C / 3,繁,意思错误,傭兵,Oh! You're back.,噢！又是你。,別把事情搞得更糟。,配音與字幕不同，按配音翻譯
+DLGE 01E5FC002DE93C85 / 0,繁,意思错误,平民,"Do. Thank you, sir.",請便。謝謝你，先生。,快點吧。,配音與字幕不同，按配音翻譯
 DLGE 01E61D2D8AFF325D / 0,繁,意思错误,保全,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
 DLGE 01E99F3686987284 / 0,繁,意思错误,伊索拉,"I'm sure there's an upgrade station around here somewhere.
 But you must do the heavy lifting again.
@@ -6171,6 +6553,8 @@ This place will be crawling with management types like Lindsey back there.
 I can't risk being seen.","我肯定這附近有個升降機，不過重活還得你來做
 這地方很快就會擠滿像剛才琳西那種管理層的人，我不能冒著風險被人看見","我肯定這附近有個升級站，不過重活還得你來做
 這地方很快就會擠滿像剛才琳西那種管理層的人，我不能冒著風險被人看見",upgrade station 是升級站，不是升降機
+DLGE 01EA94B94987F916 / 0,繁,意思错误,平民,You! You're taking the piss mate.,你！你在耍我嗎，朋友。,你到底有什麼問題？,配音與字幕不同，按配音翻譯
+DLGE 01EA94B94987F916 / 1,繁,意思错误,平民,You! You're taking the piss mate.,你！你在耍我嗎，朋友。,你知道我們怎麼處理老鼠嗎？,配音與字幕不同，按配音翻譯
 DLGE 01EB535A6863E660 / 0,繁,意思错误,傭兵,No shit. Have a look around.,還用說，你自己看看吧。,不會吧？你自己看看吧。,No shit 在這裡是吃驚，對方隨後就讓你去看，不是「還用說」
 DLGE 01EBDCA08D244FE2 / 0,繁,意思错误,格林威,"We need nothing this man has to offer.
 Yes, this is just the boon that M's been looking for
@@ -6187,6 +6571,13 @@ DLGE 01EDC2B02C2A0900 / 3,繁,意思错误,傭兵,You just give me a reason.,投
 DLGE 01EDC2B02C2A0900 / 6,繁,意思错误,傭兵,"You're done now, mate.",你不准動。,朋友，你這下完蛋了。,原譯與另一組台詞對調了
 DLGE 01EDC2B02C2A0900 / 7,繁,意思错误,傭兵,Think carefully about your next move.,退下！,仔細考慮你下一步要怎麼做。,原譯與另一組台詞對調了
 DLGE 01EDC2B02C2A0900 / 8,繁,意思错误,傭兵,You just give me a reason.,投降吧！,你儘管給我個動手的理由。,原譯與另一組台詞對調了
+DLGE 01EDF267FABAEBF8 / 0,繁,意思错误,平民,Back here. Again.,你到底要回來幾次。,別再這樣了，好嗎？,配音與字幕不同，按配音翻譯
+DLGE 01EDF267FABAEBF8 / 1,繁,意思错误,平民,Here we are again.,我們又回到這裡了。,我不會再說第二遍。,配音與字幕不同，按配音翻譯
+DLGE 01EDF267FABAEBF8 / 2,繁,意思错误,平民,"Right. See you. For good, right?",行。再見。這次是真的再見了吧？,最後一次，好嗎？,配音與字幕不同，按配音翻譯
+DLGE 01EDF267FABAEBF8 / 3,繁,意思错误,平民,Look. This is an exit.,看。這是出口。,懶得跟你說了，給我離遠點。,配音與字幕不同，按配音翻譯
+DLGE 01F08D6AF86F8AFE / 1,繁,意思错误,傭兵,"You, are you sure you belong here?",你確定你有來對地方嗎？,喂，你在那邊做什麼？,配音與字幕不同，按配音翻譯
+DLGE 01F08D6AF86F8AFE / 2,繁,意思错误,傭兵,Excuse me! Can I help you with something?,不好意思！有什麼需要幫忙的嗎？,馬上站住！過來！,配音與字幕不同，按配音翻譯
+DLGE 01F08D6AF86F8AFE / 3,繁,意思错误,傭兵,Hey what are you doing here?,喂，你在這裡幹嘛？,立刻停下！你在做什麼？,配音與字幕不同，按配音翻譯
 DLGE 01F0A886C46DCB8D / 1,繁,意思错误,傭兵,Stand down.,朋友，你這下完蛋了。,退下！,原譯與另一組台詞對調了
 DLGE 01F0A886C46DCB8D / 2,繁,意思错误,傭兵,Surrender yourself.,仔細考慮你下一步要怎麼做。,投降吧！,原譯與另一組台詞對調了
 DLGE 01F0A886C46DCB8D / 3,繁,意思错误,傭兵,Don't move.,你儘管給我個動手的理由。,你不准動。,原譯與另一組台詞對調了
@@ -6864,8 +7255,6 @@ DLGE 0100864CEC84EE95 / 0,繁,省略号、多余空格,MI6 員工{0},So... it's 
 DLGE 0100A32A64F45301 / 0,繁,省略号,龐德,Need a way out. Now...,得想辦法逃出這裡...,得想辦法逃出這裡……,刪節號統一為「……」
 DLGE 010112284F9AA482 / 0,繁,省略号,敵人{0},Jeez...,天啊...,天啊……,刪節號統一為「……」
 DLGE 010191132A0DF851 / 0,繁,省略号、多余空格,保全,You... Did you do this?,你... 這是你幹的嗎？,你……這是你幹的嗎？,刪節號統一為「……」；刪去全形標點前後的空格
-DLGE 0101BBDBAD9BB98F / 1,繁,省略号、多余空格,平民,Okkkk... just get out of here.,這是怎樣... 快離開這裡。,這是怎樣……快離開這裡。,刪節號統一為「……」；刪去全形標點前後的空格
-DLGE 0101BBDBAD9BB98F / 2,繁,省略号、多余空格,平民,Okkkk... just get out of here.,這是怎樣... 快離開這裡。,這是怎樣……快離開這裡。,刪節號統一為「……」；刪去全形標點前後的空格
 DLGE 01020858DD96082F / 0,繁,省略号、多余空格,龐德,"Ok, no time to hesitate.
 Those people need my help.",好... 沒時間猶豫了。 那些人需要我的幫忙,好……沒時間猶豫了。那些人需要我的幫忙,刪節號統一為「……」；刪去全形標點前後的空格
 DLGE 0102108549A66C4E / 0,繁,省略号,安檢員,"What a mess.
@@ -8053,7 +8442,6 @@ DLGE 015B4C33B8F69E17 / 2,繁,省略号,傭兵,Let's get back to it...,回到剛
 DLGE 015B4C33B8F69E17 / 3,繁,省略号,傭兵,"So, where were we...",好，剛剛說到哪...,好，剛剛說到哪……,刪節號統一為「……」
 DLGE 015B656D78F35F50 / 0,繁,省略号、多余空格,達米安,Seriously. Right now?,真假... 偏偏在這種時候？,真假……偏偏在這種時候？,刪節號統一為「……」；刪去全形標點前後的空格
 DLGE 015BBB81073EF140 / 1,繁,省略号、多余空格,保全,What the? Did you do this?,搞什麼... 這是你幹的嗎？,搞什麼……這是你幹的嗎？,刪節號統一為「……」；刪去全形標點前後的空格
-DLGE 015BBC09372C89A0 / 2,繁,省略号、多余空格,保全,"Oh, for— why are you still here?",搞什麼... 你怎麼還在這裡？,搞什麼……你怎麼還在這裡？,刪節號統一為「……」；刪去全形標點前後的空格
 DLGE 015BF1E039E0447D / 2,繁,省略号、多余空格,平民,Please... Sir. Keep moving. Thank you.,拜託... 先生。請繼續走。謝謝。,拜託……先生。請繼續走。謝謝。,刪節號統一為「……」；刪去全形標點前後的空格
 DLGE 015C0E605F574FA2 / 0,繁,省略号,平民,What? No...,什麼？沒有...,什麼？沒有……,刪節號統一為「……」
 DLGE 015C3A0B4A4D4D51 / 0,繁,省略号,龐德,I never would have thought...,真是沒想到...,真是沒想到……,刪節號統一為「……」
@@ -8665,7 +9053,6 @@ DLGE 0192CA031D0EB785 / 0,繁,省略号,敵人,Huh...?,嗯...?,嗯……?,刪節
 DLGE 0192D4DE1FAD276C / 0,繁,省略号、多余空格,平民,Um... I didn't see anybody.,呃... 我誰都沒看到。,呃……我誰都沒看到。,刪節號統一為「……」；刪去全形標點前後的空格
 DLGE 0192E4D9B239475E / 0,繁,省略号、多余空格,龐德,Dammit... What about missiles?,該死... 那飛彈呢？,該死……那飛彈呢？,刪節號統一為「……」；刪去全形標點前後的空格
 DLGE 01930CEDBF0F6841 / 0,繁,省略号、多余空格,平民,Um... okay then. You can have a look.,呃... 好吧，你自己看看吧。,呃……好吧，你自己看看吧。,刪節號統一為「……」；刪去全形標點前後的空格
-DLGE 01933AD41DE03238 / 2,繁,省略号、多余空格,平民,"Ay señor per- sir, please leave. Now.",哎，先生... 先生，請離開。現在。,哎，先生……先生，請離開。現在。,刪節號統一為「……」；刪去全形標點前後的空格
 DLGE 01938F907F92A6BC / 0,繁,省略号,海盜,Nothing stays fixed here with all the salt water and sand...,在這裡，海水和沙子會讓所有東西都壞掉...,在這裡，海水和沙子會讓所有東西都壞掉……,刪節號統一為「……」
 DLGE 0193972B7B08F52D / 0,繁,省略号、多余空格,龐德,That tells me... absolutely nothing.,這... 完全沒有回答我的問題,這……完全沒有回答我的問題,刪節號統一為「……」；刪去全形標點前後的空格
 DLGE 01939E19B97FE46E / 0,繁,省略号、多余空格,龐德,"There's an event...
@@ -9071,7 +9458,6 @@ DLGE 01AEDCBC47934352 / 0,繁,省略号,達米安,You hogging all the fun.,...�
 DLGE 01AF02A91327E33B / 0,繁,省略号、多余空格、间隔号,傭兵,Um... Ron Masterson. ID number 96-485.,呃... 羅恩・馬斯特森。員工編號 96-485。,呃……羅恩·馬斯特森。員工編號 96-485。,刪節號統一為「……」；刪去全形標點前後的空格；人名間隔號統一為「·」
 DLGE 01AF21C56E0B3B96 / 1,繁,省略号、多余空格,平民,Huh? Really... I guess you better run along.,嗯？是喔... 那你還是快走吧。,嗯？是喔……那你還是快走吧。,刪節號統一為「……」；刪去全形標點前後的空格
 DLGE 01AF21C56E0B3B96 / 3,繁,省略号、多余空格,平民,Huh? I'm sorry I am very busy. But... good luck?,嗯？抱歉我忙不過來。只能... 祝你好運？,嗯？抱歉我忙不過來。只能……祝你好運？,刪節號統一為「……」；刪去全形標點前後的空格
-DLGE 01AF56AE6EDDC9ED / 0,繁,省略号,平民,I don't think I'll miss you...,我想我不會想念你的...,我想我不會想念你的……,刪節號統一為「……」
 DLGE 01AF789E37D316D4 / 0,繁,省略号,賓客,"Oh, you know what I meant to tell you?
 When I went for my run this morning along the beach,
 the sun was coming up over the water.
@@ -10135,7 +10521,6 @@ DLGE 012BE7D91ACEB6CE / 0,繁,问叹号,金斯利,"You do? That's amazing!
 What do you do there? I bet it's something important.",真的嗎！？好厲害！那你是做什麼的？一定是很重要的工作,真的嗎？！好厲害！那你是做什麼的？一定是很重要的工作,問驚嘆號統一為「？！」
 DLGE 012C1A33D08DE722 / 0,繁,问叹号,平民,Excuse me!? I think you should leave.,不好意思！？我想你該離開了。,不好意思？！我想你該離開了。,問驚嘆號統一為「？！」
 DLGE 012E2E239E307216 / 3,繁,问叹号,平民,You what!? You should run along.,你說什麼！？快滾吧。,你說什麼？！快滾吧。,問驚嘆號統一為「？！」
-DLGE 013661F07EC99EDF / 2,繁,问叹号,平民,Hello!? This area is off limits I'm afraid.,哈囉！？此區域禁止進入，抱歉。,哈囉？！此區域禁止進入，抱歉。,問驚嘆號統一為「？！」
 DLGE 0138CEB62CBAA88D / 3,繁,问叹号,平民,"What!? Sorry, I don't have time for this.",什麼！？抱歉，我沒空。,什麼？！抱歉，我沒空。,問驚嘆號統一為「？！」
 DLGE 013DAE3CF0B19261 / 0,繁,问叹号,平民,Excuse me!?,不好意思！？,不好意思？！,問驚嘆號統一為「？！」
 DLGE 013E6E3C25E9FD06 / 1,繁,问叹号,平民,I'll just stand here then!?,那我就站這喔！？,那我就站這喔？！,問驚嘆號統一為「？！」
@@ -10147,7 +10532,6 @@ DLGE 0147C772C7628C10 / 0,繁,问叹号,保全,You again!? You can't come in.,�
 DLGE 014AC17B78759D88 / 0,繁,问叹号,席琳娜,huh!?,蛤！？,蛤？！,問驚嘆號統一為「？！」
 DLGE 014AC17B78759D88 / 5,繁,问叹号,席琳娜,What!?,什麼！？,什麼？！,問驚嘆號統一為「？！」
 DLGE 014C29861A1FD316 / 2,繁,问叹号,傭兵,You again!? You can't come in.,又是你！？你不能進去。,又是你？！你不能進去。,問驚嘆號統一為「？！」
-DLGE 0156D0960BF0D9B8 / 2,繁,问叹号,傭兵,Can I help with something!?,需要幫忙嗎！？,需要幫忙嗎？！,問驚嘆號統一為「？！」
 DLGE 015701020EFD989B / 0,繁,问叹号,平民,Really!? Well I think you should move along.,是嗎！？你差不多該離開了。,是嗎？！你差不多該離開了。,問驚嘆號統一為「？！」
 DLGE 015BC83EC7E1F38B / 0,繁,问叹号,平民,What!? Out!,什麼！？出去！,什麼？！出去！,問驚嘆號統一為「？！」
 DLGE 015F5B391867F296 / 1,繁,问叹号,保全,What!? Explain yourself!,什麼！？給我解釋清楚！,什麼？！給我解釋清楚！,問驚嘆號統一為「？！」
