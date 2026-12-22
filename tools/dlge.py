@@ -1,4 +1,16 @@
-"""DLGE（对白 / 剧情字幕）解析与重建。格式见 docs/TECHNICAL.md。"""
+r"""DLGE（对白 / 剧情字幕）解析与重建。
+
+8 字节头，之后是元素序列，末尾 u16 根节点引用。每个元素首字节为类型：
+  1 台词      u8 multi；multi=1 时 u32 var_ref, nvar, extra；u32 soundtag, wavname, unk2；
+              16 种语言 × { i32 wav_ref（multi 且 ≠-1 时再跟 nvar-1 个 i32）, u8 flag, i32 ffx_ref, u32 len + 密文 }
+  2 Random    u32 a, b, n；n × {u16 ref, u32 c, u32 weight}
+  3 Switch    u32 key, default, n；n × {u16 ref, u32 m, m × u32}
+  4 Sequence  u32 a, b, n；n × {u16 ref, u32 c}
+
+字幕明文是元数据（说话人 ID、说话人名、颜色、类别等，用 \\ 分隔）加一个或多个 //(起,止)\\正文（单位秒）：
+  //[CIVMRM04]\\//{Civilian}\\//##B3B3B3#\\//||\\//%DX_NPC_Story%\\//^1^\\//(0,30)\\Keep moving.
+有正文的字幕都带时间轴，也有只带元数据的；各语言分段不同。说话人名里可能嵌有 {0}，修改时要保留。
+"""
 import struct, re
 from glacier import decode_str, encode_str
 
@@ -79,10 +91,7 @@ def build(d):
 
 
 def split_segments(text):
-    """字幕 → (元数据前缀, [(时间, 正文), ...])。
-
-    过场等字幕可按时间分成几段：元数据后跟若干个 //(起,止)\\\\正文。
-    没有时间轴时元数据到最后一个分隔符为止，返回 [(None, 正文)]。join_segments 是其逆运算。"""
+    """字幕 → (元数据前缀, [(时间, 正文), ...])；没有时间轴时时间为 None。join_segments 是其逆运算。"""
     if not text.startswith('//') or SEP not in text:
         return '', [(None, text)]
     ms = list(TIMING.finditer(text))

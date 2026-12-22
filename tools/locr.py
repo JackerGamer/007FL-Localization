@@ -1,4 +1,7 @@
-"""LOCR（界面文本）解析与重建。格式见 docs/TECHNICAL.md。"""
+"""LOCR（界面文本）解析与重建。
+
+版本字节（0 或 1）+ 16 个 u32 语言块偏移；语言块为 u32 条目数，每条 u32 hash、u32 长度、密文、0x00。
+"""
 import struct
 from glacier import decode_str, encode_str
 

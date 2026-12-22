@@ -1,0 +1,69 @@
+﻿类别,英文,简中,繁中,说明
+玩法,Agency / Instinct,特工能力,行動力,同一种资源；指军情六处时另译
+玩法,Bluff,虚张声势,唬弄,
+玩法,Lure,引诱,引誘,
+玩法,Focus,专注,專注,指技能时
+玩法,Takedown,击倒,擊倒,不是“处决”
+玩法,Finisher,终结技,終結技,
+玩法,Parry,招架,招架,
+玩法,Charge,冲锋,衝鋒突擊,近战动作
+玩法,Grab rush,擒抱冲锋,抓攫衝刺,
+玩法,Opportunity,机会,機會,
+玩法,TacSim,战术模拟系统,戰術模擬系統,
+玩法,Escalation,事态升级,升級任務,战术模拟系统的模式
+玩法,Tier N,第N级,第 N 階,
+玩法,Licence to kill,杀人执照,殺人執照,
+装置和武器,Gadget,装置,裝置,
+装置和武器,Q-Watch,Q博士腕表,Q 手錶,
+装置和武器,Q-Lens,Q眼镜,Q 鏡片,
+装置和武器,G2 Glasses,G2眼镜,G2 眼鏡,
+装置和武器,Dart phone,飞镖手机,飛鏢手機,
+装置和武器,Laser strap,激光带,雷射手繩,
+装置和武器,Flash mine,闪光雷,閃光地雷,
+装置和武器,Smoke pod,烟雾弹,煙霧彈,
+装置和武器,Shockwave camera,冲击波摄像头,衝擊波攝影機,
+装置和武器,Missile pen,导弹钢笔,飛彈筆,简中对白可用“导弹笔”
+装置和武器,Resource swap,资源替换,資源切換,
+装置和武器,Service pistol,制式手枪,配槍,简中对白和任务目标可用“配枪”
+装置和武器,Osato,奥萨托,大里,
+装置和武器,Zukovsky,祖科夫斯基,祖科夫斯基,
+装置和武器,Storm burst AR,风暴突击步枪,風暴點放突擊步槍,
+人物和敌人,James Bond,詹姆斯·邦德,詹姆士·龐德,
+人物和敌人,Moneypenny,钱班霓,曼妮潘妮,
+人物和敌人,Greenway,格林威,格林威,
+人物和敌人,Isola,伊索拉,伊索拉,
+人物和敌人,Cressida,克蕾西达,克蕾希妲,
+人物和敌人,Damien Webb,达米安·韦伯,達米安·韋伯,
+人物和敌人,Sir Nicholas,尼古拉斯爵士,尼可拉斯爵士,
+人物和敌人,Murto,穆尔托,莫托,
+人物和敌人,Bawma,巴瓦马,鮑馬,
+人物和敌人,Basil,巴西尔,貝索,
+人物和敌人,Selina Tan,塞琳娜·谭,席琳娜·譚,
+人物和敌人,Ramon Hernandez,拉蒙·埃尔南德斯,拉蒙·赫南德茲,
+人物和敌人,St. John Smythe,辛金·斯迈思,聖約翰·史邁斯,
+人物和敌人,Wreckie,破坏王,小破壞,
+人物和敌人,recruit,学员,新人,00 计划的受训者
+人物和敌人,MI6 Handler,军情六处联络员,MI6 聯絡人,线人的 handler 译“上线”
+人物和敌人,Foreign Secretary,外交大臣,外交大臣,
+人物和敌人,Android,仿生人,人形機器人,繁中敌人名用此译，泛指可用“機器人”
+人物和敌人,Tank,重装兵,重裝兵,
+人物和敌人,Specialist,特战专家,特種兵,敌人类型；挑战名里译“专家”／“專家”
+人物和敌人,Watcher,监视者,監視者,
+组织、地点和行动,MI6,军情六处,MI6,
+组织、地点和行动,Q-Lab,Q实验室,Q 實驗室,
+组织、地点和行动,Webb Industries,韦伯工业,韋伯工業,
+组织、地点和行动,THEIA,THEIA,忒伊亞,
+组织、地点和行动,HYPERION,HYPERION,海柏利昂,
+组织、地点和行动,Valhalla,Valhalla,瓦爾哈拉,
+组织、地点和行动,Scorpius,天蝎座,天蠍星,
+组织、地点和行动,Knightfall,骑士陨落,騎士隕落,
+组织、地点和行动,Aleph,阿列夫,阿列夫,
+组织、地点和行动,Transworld,环球,寰宇,
+组织、地点和行动,Tranquillity cave,静谧洞穴,靜心洞窟,
+组织、地点和行动,Emperor Villa / Suite,帝王别墅,帝王別墅,
+组织、地点和行动,Silo,竖井,豎井,HYPERION 内
+组织、地点和行动,Utility area,设备区,設備區,不是公用区
+组织、地点和行动,The garden party,花园派对,花園派對,
+组织、地点和行动,In at the deep end,初试水深,深入險境,
+组织、地点和行动,A night out,夜间出行,狂歡夜,
+组织、地点和行动,Uninvited,不速之客,不速之客,

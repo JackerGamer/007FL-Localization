@@ -3,7 +3,7 @@
 用法（项目根目录）:  python -I tools/check.py [> check.txt]
 规则:
   原文已变  登记时的原译（was / was_speaker）与当前原文不同或条目已消失：游戏更新后要重新确认
-  缺失      英文有内容、中文为空（未使用的台词除外）
+  缺失      英文有内容、中文为空
   占位符    {0}、<br/>、%s 等标记与英文不一致
   乱码      替换符、控制字符
   未翻译    没有中文且与英文相同，或带英文方括号标注
@@ -63,7 +63,7 @@ def problems(e, lang='cn'):
     en, cn = e['en'], e['cn']
     out = []
     if en.strip() and not cn.strip():
-        return [] if e.get('unused') else [('缺失', '')]
+        return [('缺失', '')]
     if not cn:
         return []
     a = collections.Counter(map(norm_ph, RE_PH.findall(en)))

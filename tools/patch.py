@@ -9,9 +9,9 @@
 import os, sys, re, shutil, struct, collections
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-sys.dont_write_bytecode = True  # 不在 tools/ 下生成 __pycache__
+sys.dont_write_bytecode = True
 import glacier, locr, dlge, fix, check
-from glacier import LANG_CN, LANG_TC
+from glacier import LANG_EN, LANG_CN, LANG_TC
 
 ROOT = os.path.normpath(os.path.join(HERE, '..'))
 BUILD = os.path.join(ROOT, 'build')
@@ -19,7 +19,7 @@ RUNTIME = os.path.join(glacier.GAME, 'Runtime')
 PKGDEF = os.path.join(RUNTIME, 'packagedefinition.txt')
 PARTITION = {0: 'super', 1: 'base'}  # chunk 编号 → packagedefinition 中的分区名
 PATCH_LEVEL = 1
-SLOT = {'cn': LANG_CN, 'tc': LANG_TC}  # 简中、繁中在资源里的语言槽位；同一资源两种语言一起写
+SLOT = {'cn': LANG_CN, 'tc': LANG_TC}  # 语言槽位
 
 
 def load_changes():
@@ -58,6 +58,8 @@ def apply_dlge(data, ch):
             meta = dlge.set_meta_field(meta, '{', '}', v['speaker'])
         if 'cn' in v:  # 多段字幕按行拆回各段，时间轴不变
             new = v['cn'].split('\n')
+            if segs == [(None, '')]:  # 原来只有元数据：正文必须带时间轴，沿用英文的
+                segs = dlge.split_segments(d['elements'][int(k)]['langs'][LANG_EN]['text'])[1]
             if len(new) != len(segs):
                 raise ValueError(f'DLGE {k}: 译文 {len(new)} 段，原字幕 {len(segs)} 段')
             segs = [(t, s) for (t, _), s in zip(segs, new)]
@@ -164,7 +166,7 @@ def uninstall():
 
 
 RELEASE = 'v1.9'  # 发布版本号，发新 Release 前改
-PACKAGE = f'007FL-zh-Fix-{RELEASE}.zip'  # 发布给玩家的压缩包，放在 build/；安装说明写在 Release 页面
+PACKAGE = f'007FL-zh-Fix-{RELEASE}.zip'
 
 
 def package():

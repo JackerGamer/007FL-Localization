@@ -1,11 +1,17 @@
-"""Glacier 2 通用部分：rpkg 读取、XOR、LZ4、XTEA、密钥与游戏路径。格式说明见 docs/TECHNICAL.md。"""
+"""Glacier 2 通用部分：rpkg 读取、XOR、LZ4、XTEA、密钥与游戏路径。
+
+RPKG v2：文件头 0x19 字节（2KPR、u32 1、u8 chunk 编号、u8 chunk 类型、u8 patch 编号、2 字节、u32 资源数、
+u32 hash 表大小、u32 信息表大小），patch 包随后多一个删除列表（u32 数量 + u64 hash）。
+  hash 表每项  u64 hash、u64 offset、u32 size（bit31 表示 XOR，低位是 LZ4 压缩后大小，0 为未压缩）
+  信息表每项   类型（四字符码反序）、引用表大小、解包后大小、显存相关两项（LOCR / DLGE 都是 0xFFFFFFFF），再接引用表
+"""
 import os, struct, zlib
 
 GAME = os.environ.get('FL_GAME_DIR', r'D:\SteamLibrary\steamapps\common\007 First Light')
 CHUNKS = [os.path.join(GAME, 'Runtime', f'chunk{i}.rpkg') for i in (0, 1)]
 
-# LOCR / DLGE 中的语言槽位（共 16 个，见 docs/TECHNICAL.md）
-LANG_EN, LANG_FR, LANG_DE, LANG_CN, LANG_JP, LANG_TC = 1, 2, 4, 10, 11, 12
+# LOCR / DLGE 中的语言槽位：0 英文变体、1 en、2 fr、3 it、4 de、5 es、6 ru、7 mx、8 br、9 pl、10 简中、11 jp、12 繁中、13 ko、14 tr、15 uk
+LANG_EN, LANG_CN, LANG_TC = 1, 10, 12
 
 # ---------------------------------------------------------------- rpkg
 
@@ -13,14 +19,13 @@ XOR_KEY = bytes.fromhex('DC45A69CD3724CAB')
 
 
 def read_index(path):
-    """返回 rpkg 中所有资源的列表：hash, off, packed_size（LZ4 压缩后大小，0 为未压缩）, xor, type,
-    size（解包后大小）, refs（原始引用表 bytes）。"""
+    """返回 rpkg 中所有资源的列表，字段含义见文件开头；refs 为引用表 bytes。"""
     with open(path, 'rb') as f:
         hdr = f.read(0x19)
         if hdr[:4] != b'2KPR':
             raise ValueError(f'不是 RPKG v2: {path}')
         count, hash_tbl, info_tbl = struct.unpack_from('<III', hdr, 0x0D)
-        if 'patch' in os.path.basename(path).lower():  # patch 包在表前多一个删除列表
+        if 'patch' in os.path.basename(path).lower():
             n = struct.unpack('<I', f.read(4))[0]
             f.read(8 * n)
         ent = f.read(hash_tbl)
@@ -85,8 +90,12 @@ def iter_resources(rtype):
 
 # ---------------------------------------------------------------- XTEA
 
+# 32 轮，8 字节分块，明文 UTF-8 末尾补 \0。游戏更新后密钥若有变，在 exe 中搜索解密的初始 sum 0xC6EF3720
+# （字节 20 37 EF C6）定位解密函数，调用前的 lea r8, [rip+X] 指向 16 字节密钥。0x9E3779B9 多数属于哈希函数，不要找它。
+# BuildID 27382578：解密函数在文件偏移 0x81cb0，文本密钥在 0x2c45bc0，0x81b6d 处的调用指向配置密钥。
 TEXT_KEY = struct.unpack('<4I', bytes.fromhex('6133ac68a04a2b561f77f2b9e73ceb28'))     # LOCR / DLGE / RTLV
 CONFIG_KEY = struct.unpack('<4I', bytes.fromhex('f02c48719f4bdc5f9d56ce861efc0905'))   # packagedefinition / thumbs
+# 配置文件：固定头 + 明文 CRC32 + 密文
 CONFIG_MAGIC = bytes.fromhex('B7E2EA00545B6B8711BD6FE84D6AD4BF')
 DELTA, M = 0x9E3779B9, 0xFFFFFFFF
 
