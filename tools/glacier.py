@@ -10,8 +10,9 @@ import os, struct, zlib
 GAME = os.environ.get('FL_GAME_DIR', r'D:\SteamLibrary\steamapps\common\007 First Light')
 CHUNKS = [os.path.join(GAME, 'Runtime', f'chunk{i}.rpkg') for i in (0, 1)]
 
-# LOCR / DLGE 中的语言槽位：0 英文变体、1 en、2 fr、3 it、4 de、5 es、6 ru、7 mx、8 br、9 pl、10 简中、11 jp、12 繁中、13 ko、14 tr、15 uk
-LANG_EN, LANG_CN, LANG_TC = 1, 10, 12
+# LOCR / DLGE 中的语言槽位：0 英语（开发稿）、1 英语、2 法语、3 意大利语、4 德语、5 西班牙语、6 俄语、7 墨西哥西班牙语、
+# 8 巴西葡萄牙语、9 波兰语、10 简体中文、11 日语、12 繁体中文、13 韩语、14 土耳其语、15 乌克兰语
+LANG_EN, LANG_SC, LANG_TC = 1, 10, 12
 
 # ---------------------------------------------------------------- rpkg
 

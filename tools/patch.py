@@ -6,32 +6,31 @@
   python -I tools/patch.py uninstall   删除补丁，patchlevel 改回 0（与原版逐字节相同）
   python -I tools/patch.py package     build + 打包给玩家的 build/007FL-zh-Fix-<RELEASE>.zip
 """
-import os, sys, re, shutil, struct, collections
-HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, HERE)
+import os, sys, re, shutil, struct, collections, zipfile
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.dont_write_bytecode = True
 import glacier, locr, dlge, fix, check
-from glacier import LANG_EN, LANG_CN, LANG_TC
+from glacier import LANG_EN, LANG_SC, LANG_TC
 
-ROOT = os.path.normpath(os.path.join(HERE, '..'))
-BUILD = os.path.join(ROOT, 'build')
+RELEASE = 'v1.9'  # 发布版本号，发新 Release 前改
+PACKAGE = f'007FL-zh-Fix-{RELEASE}.zip'
+BUILD = os.path.join(fix.ROOT, 'build')
 RUNTIME = os.path.join(glacier.GAME, 'Runtime')
 PKGDEF = os.path.join(RUNTIME, 'packagedefinition.txt')
 PARTITION = {0: 'super', 1: 'base'}  # chunk 编号 → packagedefinition 中的分区名
 PATCH_LEVEL = 1
-SLOT = {'cn': LANG_CN, 'tc': LANG_TC}  # 语言槽位
+SLOT = {'sc': LANG_SC, 'tc': LANG_TC}  # 语言槽位
 
 
 def load_changes():
-    """{资源哈希: (类型, {(语言, 序号): {cn?, speaker?}})}：fixes.json 的更正加上批量规则，只收与原文不同的条目。"""
-    typ = {'ui': 'LOCR', 'dialogue': 'DLGE'}
+    """{资源哈希: (类型, {(语言, 序号): {text?, speaker?}})}：fixes.json 的更正加上批量规则，只收与原文不同的条目。"""
     out = {}
     for lang in fix.LANGS:
         for kind, rid, k, e, f in check.effective(lang):
             o = fix.original(kind, lang)[rid][k]
-            ch = {x: e[x] for x in ('cn', 'speaker') if x in e and e[x] != o.get(x, '')}
+            ch = {x: e[x] for x in ('text', 'speaker') if x in e and e[x] != o.get(x, '')}
             if ch:
-                out.setdefault(int(rid, 16), (typ[kind], {}))[1][lang, k] = ch
+                out.setdefault(int(rid, 16), (fix.KINDS[kind], {}))[1][lang, k] = ch
     return out
 
 
@@ -40,10 +39,10 @@ def apply_locr(data, ch):
     for (lang, k), v in ch.items():
         ents = langs[SLOT[lang]]
         i = next(i for i, (h, _) in enumerate(ents) if h == int(k, 16))
-        ents[i] = (ents[i][0], v['cn'])
+        ents[i] = (ents[i][0], v['text'])
     out = locr.build(ver, langs)
     back = locr.parse(out)[1]
-    assert all(dict(back[SLOT[lang]])[int(k, 16)] == v['cn'] for (lang, k), v in ch.items())
+    assert all(dict(back[SLOT[lang]])[int(k, 16)] == v['text'] for (lang, k), v in ch.items())
     return out
 
 
@@ -56,8 +55,8 @@ def apply_dlge(data, ch):
             if not meta:
                 raise ValueError('没有元数据，无法改说话人')
             meta = dlge.set_meta_field(meta, '{', '}', v['speaker'])
-        if 'cn' in v:  # 多段字幕按行拆回各段，时间轴不变
-            new = v['cn'].split('\n')
+        if 'text' in v:  # 多段字幕按行拆回各段，时间轴不变
+            new = v['text'].split('\n')
             if segs == [(None, '')]:  # 原来只有元数据：正文必须带时间轴，沿用英文的
                 segs = dlge.split_segments(d['elements'][int(k)]['langs'][LANG_EN]['text'])[1]
             if len(new) != len(segs):
@@ -69,7 +68,7 @@ def apply_dlge(data, ch):
     for (lang, k), v in ch.items():
         meta, segs = dlge.split_segments(d2['elements'][int(k)]['langs'][SLOT[lang]]['text'])
         body, sp = dlge.subtitle(segs), dlge.meta_field(meta, '{', '}')
-        assert body == v.get('cn', body) and sp == v.get('speaker', sp)
+        assert body == v.get('text', body) and sp == v.get('speaker', sp)
     return out
 
 
@@ -165,13 +164,8 @@ def uninstall():
     print('已把 packagedefinition 的 patchlevel 改回 0')
 
 
-RELEASE = 'v1.9'  # 发布版本号，发新 Release 前改
-PACKAGE = f'007FL-zh-Fix-{RELEASE}.zip'
-
-
 def package():
     """build + 打包给玩家：Runtime/ 下的补丁包和改好 patchlevel 的 packagedefinition.txt。"""
-    import zipfile
     made = build()
     files = {f'Runtime/{os.path.basename(p)}': open(p, 'rb').read() for p in made.values()}
     files['Runtime/packagedefinition.txt'] = with_patchlevels({PARTITION[ci]: PATCH_LEVEL for ci in made})
