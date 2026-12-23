@@ -6,7 +6,7 @@
 
 ## 安装补丁
 
-请前往 [Releases](https://github.com/JackerGamer/007FL-Localization/releases) 下载压缩包，按页面上的说明操作。Steam 验证文件完整性后补丁会失效，重新安装即可；游戏更新后请等新版补丁。
+请前往 [Releases](https://github.com/JackerGamer/007FL-Localization/releases) 下载压缩包，按页面上的说明操作。
 
 ## 勘误表
 
