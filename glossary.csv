@@ -6,6 +6,7 @@
 玩法,Takedown,击倒,擊倒,不是“处决”
 玩法,Finisher,终结技,終結技,
 玩法,Parry,招架,招架,
+玩法,Block,格挡,格擋,指防住攻击；不同于 Parry（招架）
 玩法,Charge,冲锋,衝鋒突擊,近战动作
 玩法,Grab rush,擒抱冲锋,抓攫衝刺,
 玩法,Opportunity,机会,機會,
@@ -19,16 +20,16 @@
 装置和武器,Q-Lens,Q眼镜,Q 鏡片,
 装置和武器,G2 Glasses,G2眼镜,G2 眼鏡,
 装置和武器,Dart phone,飞镖手机,飛鏢手機,
-装置和武器,Laser strap,激光带,雷射手繩,
+装置和武器,Laser strap,激光腕带,雷射手繩,
 装置和武器,Flash mine,闪光雷,閃光地雷,
 装置和武器,Smoke pod,烟雾弹,煙霧彈,
-装置和武器,Shockwave camera,冲击波摄像头,衝擊波攝影機,
+装置和武器,Shockwave camera,冲击波相机,衝擊波相機,照相机，不是监控摄像头
 装置和武器,Missile pen,导弹钢笔,飛彈筆,
 装置和武器,Resource swap,资源替换,資源切換,
 装置和武器,Service pistol,制式手枪,配槍,
 装置和武器,Osato,奥萨托,大里,
 装置和武器,Zukovsky,祖科夫斯基,祖科夫斯基,
-装置和武器,Storm burst AR,风暴突击步枪,風暴點放突擊步槍,
+装置和武器,Storm burst AR,风暴点射突击步枪,風暴點放突擊步槍,
 人物,James Bond,詹姆斯·邦德,詹姆士·龐德,
 人物,Moneypenny,钱班霓,曼妮潘妮,
 人物,Greenway,格林威,格林威,
@@ -51,7 +52,7 @@
 人物,David Somerset,大卫·萨默塞特,大衛·薩默塞特,
 人物,Roger Finch,罗杰·芬奇,羅傑·芬奇,
 人物,Caliban,卡利班,卡利班,
-人物,St. John Smythe,辛金·斯迈思,聖約翰·史邁斯,
+人物,St. John Smythe,辛金·斯迈思,辛金·史邁斯,
 人物,Wreckie,破坏王,小破壞,
 人物,recruit,学员,新人,00 计划的受训者
 人物,MI6 Handler,军情六处联络员,MI6 聯絡人,线人的 handler 译“上线”
@@ -73,10 +74,10 @@
 组织和地点,Webb Industries,韦伯工业,韋伯工業,
 组织和地点,Operations（Webb）,运营部,營運部,
 组织和地点,Robotics,机器人部门,機器人部門,韦伯工业的部门；Swarm Robotics 另译
-组织和地点,The Perch,哨塔,天眼部,
-组织和地点,THEIA,THEIA,忒伊亞,
-组织和地点,HYPERION,HYPERION,海柏利昂,
-组织和地点,Valhalla,Valhalla,瓦爾哈拉,
+组织和地点,The Perch,哨塔,天眼塔,
+组织和地点,THEIA,忒伊亚,忒伊亞,
+组织和地点,HYPERION,亥伯龙,海柏利昂,
+组织和地点,Valhalla,瓦尔哈拉,瓦爾哈拉,
 组织和地点,Scorpius,天蝎座,天蠍星,
 组织和地点,Aleph,阿列夫,阿列夫,
 组织和地点,Transworld,环球,寰宇,
@@ -91,6 +92,8 @@
 组织和地点,Utility area,设备区,設備區,不是公用区
 行动,Knightfall,骑士陨落,騎士隕落,
 行动,The garden party,花园派对,花園派對,
-行动,In at the deep end,初试水深,深入險境,
-行动,A night out,夜间出行,狂歡夜,
+行动,In at the deep end,直入深水,深入險境,
+行动,A night out,狂欢之夜,狂歡夜,
+行动,The Past Never Dies,昨日不死,往事不死,
 行动,Uninvited,不速之客,不速之客,
+行动,Time to Die,赴死之时,死亡時刻,
