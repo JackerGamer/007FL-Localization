@@ -204,6 +204,7 @@ Now back in London, Bond is called to MI6 unsure of whether to expect a medal or
 简中,界面,意思不符,LOCR 0150E1E74D041BAA / 8889C216,{ES_GadgetView} to activate Q-Lens.,{ES_GadgetView}激活Q眼镜。,{ES_GadgetView}激活Q镜片。,“Q眼镜”与 Q-Glasses 重名，应为镜片
 简中,界面,意思不符,LOCR 0150E1E74D041BAA / 99DFDA87,{ES_GadgetView} to activate Q-Lens. {Spectacle_MarkTarget} to recall Wreckie.,{ES_GadgetView}激活Q眼镜。按{Spectacle_MarkTarget}将破坏王召回,{ES_GadgetView}激活Q镜片。按{Spectacle_MarkTarget}将破坏王召回,“Q眼镜”与 Q-Glasses 重名，应为镜片
 简中,界面,意思不符,LOCR 0150E1E74D041BAA / 9B0580F4,"{ES_GadgetView} to activate the Q-Lens. <br>Use {ES_Gadget1/NoGesture}, {ES_Gadget2/NoGesture}, {ES_Gadget3/NoGesture} and {ES_Gadget4/NoGesture} to equip gadgets.",{ES_GadgetView}呼出Q眼镜并高亮可互动物体<br>使用{ES_Gadget1/NoGesture}、{ES_Gadget2/NoGesture}、{ES_Gadget3/NoGesture}和{ES_Gadget4/NoGesture}装备装置,{ES_GadgetView}呼出Q镜片并高亮可互动物体<br>使用{ES_Gadget1/NoGesture}、{ES_Gadget2/NoGesture}、{ES_Gadget3/NoGesture}和{ES_Gadget4/NoGesture}装备装置,“Q眼镜”与 Q-Glasses 重名，应为镜片
+简中,界面,意思不符,LOCR 0150E1E74D041BAA / 9CF29DF0,Push {ES_MoveBackward/NoGesture} and press {ES_Agility/NoGesture} to dismount.,长按{ES_MoveBackward/NoGesture}，并按{ES_Agility/NoGesture}以下到地面,推动{ES_MoveBackward/NoGesture}并按{ES_Agility/NoGesture}下来。,push 是推动，不是长按
 简中,界面,意思不符,LOCR 0150E1E74D041BAA / C1E2AD65,"When in Q-Lens ({ES_GadgetView/NoGesture}), with the dart phone equipped: <br>-{ES_ActivateGadget} with an enemy selected to disorient them. <br>-{ES_ActivateGadget} with no enemies selected to fire a dart at an object and lure enemies.",在装备飞镖手机的Q眼镜({ES_GadgetView/NoGesture})后：<br>-选中敌人时按{ES_ActivateGadget}使其迷惑。<br>-未选中敌人时按{ES_ActivateGadget}向目标发射飞镖以引诱敌人。,在装备飞镖手机的Q镜片（{ES_GadgetView/NoGesture}）后：<br>-选中敌人时按{ES_ActivateGadget}使其迷惑。<br>-未选中敌人时按{ES_ActivateGadget}向目标发射飞镖以引诱敌人。,半角括号改为全角；“Q眼镜”与 Q-Glasses 重名，应为镜片
 简中,界面,意思不符,LOCR 0150E1E74D041BAA / C41C210B,{ES_GadgetView} to activate the Q-Lens and view points of interest.,{ES_GadgetView}呼出Q眼镜并高亮兴趣点,{ES_GadgetView}呼出Q镜片并高亮兴趣点,“Q眼镜”与 Q-Glasses 重名，应为镜片
 简中,界面,意思不符,LOCR 0150E1E74D041BAA / C61E4B67,Q-Lens,Q眼镜,Q镜片,“Q眼镜”与 Q-Glasses 重名，应为镜片
@@ -235,6 +236,7 @@ Now back in London, Bond is called to MI6 unsure of whether to expect a medal or
 简中,界面,意思不符,LOCR 0168051CBBE7A893 / 7CACA768,Track the Q-Watch Damien took from Bond with the help of Moneypenny and Q-Lens.,在钱班霓与Q眼镜的协助下，追踪达米安从邦德那里夺走的Q博士腕表。,在钱班霓与Q镜片的协助下，追踪达米安从邦德那里夺走的Q手表。,“Q眼镜”与 Q-Glasses 重名，应为镜片；Q-Watch 统一为“Q手表”
 简中,界面,意思不符,LOCR 0168051CBBE7A893 / 7EEA1931,Track Damien using the Q-Watch with the help of Moneypenny and Q-Lens.,在钱班霓与Q眼镜的协助下，利用Q博士腕表追踪达米安。,在钱班霓与Q镜片的协助下，利用Q手表追踪达米安。,“Q眼镜”与 Q-Glasses 重名，应为镜片；Q-Watch 统一为“Q手表”
 简中,界面,意思不符,LOCR 0168051CBBE7A893 / A7AA0F85,Locate and bug the three targets that fit Caliban's M.O.,锁定并监听符合卡利班作案手法的三名目标。,找到符合卡利班作案手法的三名目标，并为其放置追踪器。,bug 在此是放置 Q 追踪器
+简中,界面,意思不符,LOCR 0168051CBBE7A893 / B31D0A4D,Find a way inside and plant the Q-Trak on Theresa Lorca.,想办法进去并把Q追踪器植入洛尔卡体内。,想办法进去，把Q追踪器放到特蕾莎·洛尔卡身上。,plant on 指放到身上，不是植入体内
 简中,界面,意思不符,LOCR 0168051CBBE7A893 / F02706AC,Pursue Damien,找到达米安,追击达米安,pursue 是“追击”，不是“找到”
 简中,界面,意思不符,LOCR 016A34D8F646BA50 / 1A4B2A88,Museum security,肯辛顿,博物馆安保区,museum security 是博物馆安保区
 简中,界面,意思不符,LOCR 016A34D8F646BA50 / CAE9864C,"Exfiltrate the security space in Kensington, taking different routes for each tier of the escalation. Make sure to balance speed and discretion, as armed forces will arrive if the timer runs down.",从肯辛顿安保区撤离，并在每个任务阶段选择不同的路线。务必兼顾速度与隐蔽，因为倒计时一旦归零，武装部队就会赶来支援。,从肯辛顿安保区撤离，并在事态升级任务的每一级选择不同的路线。务必兼顾速度与隐蔽，因为倒计时一旦归零，武装部队就会赶来支援。,tier 指事态升级的级别
@@ -2338,6 +2340,11 @@ Must've done a runner.","一号拘留室已清除
 简中,字幕,意思不符,DLGE 016660A34614B96E / 1,Really? Oh well I guess you better get on with it.,真的吗？哦，好吧，那你最好快点,先生，我想我跟您说过了，您不能待在这儿,配音与字幕不同，按配音翻译
 简中,字幕,意思不符,DLGE 016660A34614B96E / 2,Really? Oh well I guess you better get on with it.,真的吗？哦，好吧，那你最好快点,帮帮忙吧，我已经跟你说过了,配音与字幕不同，按配音翻译
 简中,字幕,意思不符,DLGE 016660A34614B96E / 3,"Whatever. Just be quick, ok?",随便了，快点，行吗？,我这儿忙得很，请你离开好吗？,配音与字幕不同，按配音翻译
+简中,字幕,意思不符,DLGE 016662FCCF2559BD / 0,"I know what you need. Silk!
+And I've got some that will melt on your shoulders,
+and a pair of leather pants that I guarantee make a statement louder than a shotgun blast.","我知道您需要什么，丝绸！
+我这儿有，能让肩线更挺括！还有保证比霰弹枪更带感的皮裤","我知道您需要什么，丝绸！
+我这儿有，披在肩上柔滑得像要化开！还有保证比霰弹枪更带感的皮裤",melt 指丝绸柔滑，不是挺括
 简中,字幕,意思不符,DLGE 0166D1ADE67A641E / 0,Machine guns armed and ready to fire.,机枪已武装，准备开火,机枪已激活，准备开火,armed 指武器已激活，不是“武装”；说话人名未翻译
 简中,字幕,意思不符,DLGE 016718BF9AA83FC3 / 0,Hmm... That thing looks scalable.,唔......那东西看上去是可伸缩的,唔……那东西看上去能爬上去,scalable 在此是“可攀爬”，不是“可伸缩”
 简中,字幕,意思不符,DLGE 016769C9B6499300 / 0,Got it. The command code is Basilisk.,找到了，指令代码是“巴西尔”,找到了，指令代码是“蛇怪”,basilisk 是蛇怪，不是人名“巴西尔”
@@ -2665,6 +2672,8 @@ It's not rocket science.","伊万卡，看着我。
 简中,字幕,意思不符,DLGE 01A95EE5428309A9 / 0,"You are a bit of an odd one, right?",你到底在鬼扯什么？滚一边去,你这人有点怪，是吧？,原译对应旧版英文
 简中,字幕,意思不符,DLGE 01A98726172BD9AC / 2,I have to plug in inside THEIA. Come on.,我得去THEIA里面插上电源，来吧,我得去忒伊亚机房接入系统，来吧,plug in 指接入系统；THEIA 未翻译
 简中,字幕,意思不符,DLGE 01A9AC769D9BC67C / 0,"No way, you're kidding.",不可能，你在开玩笑,哇，你在开玩笑吧？,配音与字幕不同，按配音翻译
+简中,字幕,意思不符,DLGE 01AA44B4D50C70BE / 0,"Yes.
+I'll do further comparison, but I'd say we're on to something here.",对，我会再做进一步比较，但我认为这其中必定有问题,对，我会再做进一步比较，但我觉得我们查到点眉目了,on to something 指查到线索
 简中,字幕,意思不符,DLGE 01AAE083BEF8A4AC / 0,That's another one clear. We're ready for the next one.,四号码头已清空，准备接下一艘,又清完一艘，可以接下一艘了,原文没有“四号码头”
 简中,字幕,意思不符,DLGE 01AAF576AD4F5D50 / 0,Hell no. Is it dangerous?,不是吧，危险吗？,当然没见过。危险吗？,Hell no 回答的是“见没见过”
 简中,字幕,意思不符,DLGE 01AB414E8E6DC776 / 0,You again?,又是你？你必须离开,又是你？,原译对应旧版英文
@@ -2771,6 +2780,11 @@ Wasn't too keen on it at first, but my lady friend over there, she digs it, if y
 简中,字幕,意思不符,DLGE 01BD8757B7235257 / 0,No shit. Have a look around.,别瞎说。四下看看吧,不会吧？四下看看吧,No shit 在此表示吃惊
 简中,字幕,意思不符,DLGE 01BD889003348362 / 0,Could have flipped Ali on my own.,阿里我一个人就能对付,阿里我一个人也能策反,flip 是让人倒戈
 简中,字幕,意思不符,DLGE 01BD8DB6AEEA3D90 / 0,"It's your lenses. They need a little time to calibrate, so you won't see anything just yet.",是你的眼镜，还需要一点时间来校准，所以你暂时看不到任何东西,是你的镜片，还需要一点时间来校准，所以你暂时看不到任何东西,lenses 指Q镜片，不是眼镜
+简中,字幕,意思不符,DLGE 01BE32A65F5DA68F / 0,"Or, maybe you want to blend in with combat gear, tracksuits and trainers? Your call.
+People out here in Aleph remember the man, not the mess so take your time, choose wisely.
+If you need it, I have it.","或者想来套作战服、运动服和跑鞋混搭？随您选择。
+在阿列夫人们记住的是男子汉而非大傻蛋，慢慢挑，我这儿应有尽有","或者换上作战服、运动服和跑鞋，混进人群里？随您选择。
+在阿列夫，人们只记得人，不记得那些乱子。慢慢挑，挑仔细，我这儿应有尽有",mess 指乱子；漏译“混进人群”
 简中,字幕,意思不符,DLGE 01BE7C359A8BD02D / 0,"Heading for the flight deck.
 There's a helicopter we can use to escape.
 But you watch yourself - there's reinforcements here.
@@ -5166,6 +5180,7 @@ You failed. Your miracle machine is broken.","当然，THEIA代表未来，只�
 你失败了，你的奇迹机器根本不可靠",“骑陨”是生造的缩写，不易看懂；THEIA 未翻译
 简中,字幕,措辞不当,DLGE 0107D9887F42E946 / 0,"Tell you what, how about you let me test it on you.
 If it fires, I pay full price?",要不这样，让我拿你在身上试一枪，要是响了，我就照原价付钱？,要不这样，让我在你身上试一枪，要是响了，我就照原价付钱？,原译语句不通
+简中,字幕,措辞不当,DLGE 0141545F9B7A6CA2 / 0,Do it somewhere else.,去别的地方去,去别的地方做,多了一个“去”
 简中,字幕,措辞不当,DLGE 014EBD0A51BFB9C6 / 0,"I knew him for 25 years. The good years... and what came after.
 Operation Knightfall changed him. He slipped into darkness.
 Never could find his way out until you came along.
@@ -5202,6 +5217,7 @@ Why? What happened between them?","呵，这可难说了。“骑陨行动”明
 但理由呢？他们之间到底有什么过节？","呵，这可难说了。“骑士陨落行动”明显是整个事件的关键
 009现在就是在报复军情六处，尤其是格林威
 但理由呢？他们之间到底有什么过节？",“骑陨”是生造的缩写，不易看懂
+简中,字幕,措辞不当,DLGE 0163C4DA8F87A24A / 0,Do it somewhere else.,去别的地方去,去别的地方做,多了一个“去”
 简中,字幕,措辞不当,DLGE 01718E6F7D9563E7 / 0,Operation Knightfall.,骑陨行动,骑士陨落行动,“骑陨”是生造的缩写，不易看懂
 简中,字幕,措辞不当,DLGE 01798AE2BD32D1A9 / 0,"They knew each other though. That much is clear.
 Something to do with an operation called Knightfall.",不过，他们认识彼此，这点我是知道的。他们在一场名为骑陨的行动中有过交集,不过，他们认识彼此，这点我是知道的。他们在一场名为骑士陨落的行动中有过交集,“骑陨”是生造的缩写，不易看懂
@@ -5891,8 +5907,11 @@ and money, of course.","或者你更喜欢香烟？
 而烟斗，或者古巴格兰，则属于我们这些天生有耐心......当然，还有钱的人","或者你更喜欢香烟？
 我个人觉得，香烟是给那些坐不住的人抽的。
 而烟斗，或者古巴格兰，则属于我们这些天生有耐心……当然，还有钱的人",省略号应为“……”
-简中,字幕,标点,DLGE 0123FF0CE8D52323 / 1,Need to keep looking. Got to find number 76.,“还得继续找得找到76号”,“还得继续找，得找到76号”,两句之间缺标点
-简中,字幕,标点,DLGE 0123FF0CE8D52323 / 2,Not that container. Come on where's number 76?,“不是那个集装箱见鬼，76号在哪儿”,“不是那个集装箱。见鬼，76号在哪儿？”,两句之间缺标点
+简中,字幕,标点,DLGE 0123FF0CE8D52323 / 0,Not that one. 76 should be around here somewhere.,“不是那个76号应该就在这附近”,不是那个。76号应该就在这附近,两句之间缺标点；多余引号
+简中,字幕,标点,DLGE 0123FF0CE8D52323 / 1,Need to keep looking. Got to find number 76.,“还得继续找得找到76号”,还得继续找，得找到76号,两句之间缺标点；多余引号
+简中,字幕,标点,DLGE 0123FF0CE8D52323 / 2,Not that container. Come on where's number 76?,“不是那个集装箱见鬼，76号在哪儿”,不是那个集装箱。见鬼，76号在哪儿？,两句之间缺标点；多余引号
+简中,字幕,标点,DLGE 0123FF0CE8D52323 / 3,Not the right one. 76 should be around here.,“不对76号应该就在这儿”,不对。76号应该就在这儿,两句之间缺标点；多余引号
+简中,字幕,标点,DLGE 0123FF0CE8D52323 / 4,"No, not that one. It's container 76.",“不，不是那个是76号集装箱”,不，不是那个，是76号集装箱,两句之间缺标点；多余引号
 简中,字幕,标点,DLGE 012402FC537B158A / 0,Almost there...,马上就......,马上就……,省略号应为“……”
 简中,字幕,标点,DLGE 01241221BCC09D6C / 0,Err... yes. Of course.,呃......是的，当然,呃……是的，当然,省略号应为“……”
 简中,字幕,标点,DLGE 012456C9F6AACCD4 / 0,Right...,好吧......,好吧……,省略号应为“……”
@@ -6083,9 +6102,9 @@ That's between me and my editor, you obnoxious--","什么？我上次评论了�
 简中,字幕,标点,DLGE 01349AE170D6A00D / 0,"Well, I'll just have to be really generous with the sanitiser. Now, where did I put it...
 Ah, right! There isn't any. Ran out a week ago.","好吧，我只能多用点消毒液
 了。我放哪儿了......啊，对了！
-没有了，一周前就用完了","好吧，我只能多用点消毒液
-了。我放哪儿了……啊，对了！
-没有了，一周前就用完了",省略号应为“……”
+没有了，一周前就用完了","好吧，我只能多用点消毒液了。
+我放哪儿了……啊，对了！
+没有了，一周前就用完了",换行拆开了词语
 简中,字幕,标点,DLGE 01350E1500BF1AF9 / 0,"An hour in bloody traffic, a room full of half-drunk bores...
 This reveal better be worth the trouble.","堵了整整一个小时，满屋子还都是喝得半醉的无聊人士......
 搞得这么麻烦，这次揭幕最好别让我失望","堵了整整一个小时，满屋子还都是喝得半醉的无聊人士……
@@ -6873,6 +6892,7 @@ You don't like it too sweet... You don't like it too complicated...","那么您�
 简中,字幕,标点,DLGE 0179DB28E3E20DD6 / 0,You need to leave... Now.,你得离开......就现在,你得离开……就现在,省略号应为“……”
 简中,字幕,标点,DLGE 0179F53A38F84A4F / 0,"Right... Well, you better get out of here.",行吧......嗯，你最好赶紧离开这儿,行吧……嗯，你最好赶紧离开这儿,省略号应为“……”
 简中,字幕,标点,DLGE 017A11D7A8C462C4 / 0,"Yes, err... Is this legal?",对，呃......这合法吗？,对，呃……这合法吗？,省略号应为“……”
+简中,字幕,标点,DLGE 017A3D6203B51A05 / 0,Getting closer. 76 should be around here somewhere.,越来越近了76号应该就在这附近,越来越近了。76号应该就在这附近,两句之间缺标点
 简中,字幕,标点,DLGE 017A5C882F978F1C / 0,Right... of course.,好吧......当然,好吧……当然,省略号应为“……”
 简中,字幕,标点,DLGE 017A60E817AAAA86 / 2,"Right... Well, you better get out of here.",行吧......嗯，你最好赶紧离开这儿,行吧……嗯，你最好赶紧离开这儿,省略号应为“……”
 简中,字幕,标点,DLGE 017A844BE428DA61 / 3,Oh look... the exit.,哦，瞧......出口到了,哦，瞧……出口到了,省略号应为“……”
@@ -8955,6 +8975,7 @@ Now back in London, Bond is called to MI6 unsure of whether to expect a medal or
 繁中,界面,意思不符,LOCR 015FCF054DF3FE72 / 21B4A19C,Use the shockwave camera 10 times.,用衝擊波攝影機 10 次。,用衝擊波相機 10 次。,camera 是照相机，不是摄影机
 繁中,界面,意思不符,LOCR 015FCF054DF3FE72 / 85CD132C,Shockwave camera expertise,衝擊波攝影機專精,衝擊波相機專精,camera 是照相机，不是摄影机
 繁中,界面,意思不符,LOCR 0168051CBBE7A893 / 14BB7966,Locate Ramon Hernandez,聯繫拉蒙・赫南德茲,找到拉蒙·赫南德茲,locate 是找到，不是联系
+繁中,界面,意思不符,LOCR 0168051CBBE7A893 / B31D0A4D,Find a way inside and plant the Q-Trak on Theresa Lorca.,想辦法進去，並把 Q 追蹤器植入蕾莎・洛爾卡身體裡,想辦法進去，把 Q 追蹤器放到特蕾莎·洛爾卡身上。,plant on 指放到身上；人名漏了“特”
 繁中,界面,意思不符,LOCR 0168051CBBE7A893 / BAAB4666,Reach Theresa Lorca,聯絡特蕾莎・洛爾卡,找到特蕾莎·洛爾卡,reach 指找到她本人，不是联络
 繁中,界面,意思不符,LOCR 016A34D8F646BA50 / 1A4B2A88,Museum security,肯辛頓,博物館保全區,museum security 是博物馆安保区
 繁中,界面,意思不符,LOCR 017019D55AFCAD6F / 7D2C1168,Take out all the guards during the run to the Perch.,在前往天眼部的途中擊倒所有警衛。,在前往天眼塔的途中擊倒所有警衛。,The Perch 是楼顶建筑，不是部门
@@ -9721,7 +9742,6 @@ Bond has returned to MI6 from his dead friends’ funeral service to be informed
 繁中,界面,措辞不当,LOCR 01AE4D67D3D72FCE / 3462DAEA,Chapter {0},第 {0} 章節,第 {0} 章,章节编号应为“第 N 章”
 繁中,界面,措辞不当,LOCR 01E396571C5A9DF8 / 4DD27408,Pet Jack,摸摸積克,摸摸傑克,“積克”是港式译法
 繁中,界面,错别字,LOCR 013A3598D3F1504A / E8595E14,<li>Eliminate 5 enemies while they are dazed</li>,<li>在消滅 5 名處於暈眩狀態的敵人</li>,<li>消滅 5 名處於暈眩狀態的敵人</li>,多了“在”字
-繁中,界面,错别字,LOCR 0168051CBBE7A893 / B31D0A4D,Find a way inside and plant the Q-Trak on Theresa Lorca.,想辦法進去，並把 Q 追蹤器植入蕾莎・洛爾卡身體裡,想辦法進去，並把 Q 追蹤器植入特蕾莎·洛爾卡身體裡,人名漏了“特”
 繁中,界面,错别字,LOCR 01943AA090EC58E6 / E960271E,Eliminate 3 opponents in the same explosion.,在一次爆炸中靈消滅3個對手,在一次爆炸中消滅 3 個對手,多了“靈”字
 繁中,界面,错别字,LOCR 019ACD7BF6EEE5FD / 90B66EF5,Fire missiles from the missile pen to blow up objects in the environment and to quickly damage enemies.,從飛彈筆發射飛彈筆來炸毀環境中的物件，或快速對敵人造成傷害。,從飛彈筆發射飛彈來炸毀環境中的物件，或快速對敵人造成傷害。,发射的是导弹，不是导弹钢笔
 繁中,界面,错别字,LOCR 01F4BF8CBAB6F264 / 52C8D359,Original Music by   THE FLIGHT<br>Lead Sound Designer   CIARÁN DEVLIN-RUSHE,原創音樂y   THE FLIGHT<br>首席音效設計師   CIARÁN DEVLIN-RUSHE,原創音樂   THE FLIGHT<br>首席音效設計師   CIARÁN DEVLIN-RUSHE,多了“y”
@@ -10950,6 +10970,8 @@ It's not rocket science.","伊凡卡，看著我
 If anyone can pull off a pair of tweed plus twos, it's him.",不愧是瑞奇「公爵」。如果要說有誰能駕馭花呢七分褲，那一定就是他了,不愧是雷吉「公爵」。如果要說有誰能駕馭花呢七分褲，那一定就是他了,Reggie 是“雷吉”，不是“瑞奇”
 繁中,字幕,意思不符,DLGE 01A95EE5428309A9 / 0,"You are a bit of an odd one, right?",你到底在鬼扯什麼？快走開。,你這人有點怪，對吧？,原译对应旧版英文
 繁中,字幕,意思不符,DLGE 01A9AC769D9BC67C / 0,"No way, you're kidding.",不會吧，說笑的吧。,哇，開玩笑的吧？,配音与字幕不同，按配音翻译
+繁中,字幕,意思不符,DLGE 01AA44B4D50C70BE / 0,"Yes.
+I'll do further comparison, but I'd say we're on to something here.",對，我會再做進一步比較，但我認為這裡有些不太對勁,對，我會再做進一步比較，但我認為我們查到一些眉目了,on to something 指查到线索
 繁中,字幕,意思不符,DLGE 01AAE083BEF8A4AC / 0,That's another one clear. We're ready for the next one.,四號碼頭淨空，準備下一個,又清完一艘，準備下一艘,原文没有“四號碼頭”
 繁中,字幕,意思不符,DLGE 01AB414E8E6DC776 / 0,You again?,又是你？...你得離開。,又是你？,原译对应旧版英文
 繁中,字幕,意思不符,DLGE 01AB414E8E6DC776 / 1,"Sir, I thought I told you, you can't be here.",欸！？你怎麼這麼快就回來了？,先生，我跟您說過了，您不能待在這裡,原译疑为旧版台词

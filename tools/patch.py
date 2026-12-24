@@ -12,7 +12,7 @@ sys.dont_write_bytecode = True
 import glacier, locr, dlge, fix, check
 from glacier import LANG_EN, LANG_SC, LANG_TC
 
-RELEASE = 'v1.10'  # 发布版本号，发新 Release 前改
+RELEASE = 'v1.11'  # 发布版本号，发新 Release 前改
 PACKAGE = f'007FL-zh-Fix-{RELEASE}.zip'
 BUILD = os.path.join(fix.ROOT, 'build')
 RUNTIME = os.path.join(glacier.GAME, 'Runtime')
