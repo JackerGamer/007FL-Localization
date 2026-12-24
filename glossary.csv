@@ -1,50 +1,69 @@
 ﻿类别,英文,简中,繁中,说明
-玩法,Agency / Instinct,特工能力,行動力,同一种资源；指军情六处时另译
+玩法,Agency / Instinct,特工能力,行動力,指技能资源，不是机构
 玩法,Bluff,虚张声势,唬弄,
 玩法,Lure,引诱,引誘,
-玩法,Focus,专注,專注,指技能时
-玩法,Takedown,击倒,擊倒,不是“处决”
+玩法,Focus,专注,專注,指技能，不是集中注意力
+玩法,Takedown,击倒,擊倒,指放倒敌人，不是处决
 玩法,Finisher,终结技,終結技,
 玩法,Parry,招架,招架,
-玩法,Block,格挡,格擋,指防住攻击；不同于 Parry（招架）
-玩法,Charge,冲锋,衝鋒突擊,近战动作
+玩法,Block,格挡,格擋,指防住攻击，不是招架
+玩法,Charge,冲锋,衝鋒突擊,指向前冲，不是蓄力
+玩法,Grab,擒抱,抓攫,指抓住敌人，不是拿取物品
 玩法,Grab rush,擒抱冲锋,抓攫衝刺,
+玩法,Sidestep,侧闪,側步閃避,
+玩法,Sprint,疾跑,疾跑,指快跑，不是加速
+玩法,Stagger,踉跄,踉蹌,指短暂站不稳，不是眩晕
 玩法,Opportunity,机会,機會,
 玩法,TacSim,战术模拟系统,戰術模擬系統,
-玩法,Escalation,事态升级,升級任務,战术模拟系统的模式
+玩法,Escalation,事态升级,升級任務,指战术模拟系统的模式
 玩法,Tier N,第N级,第 N 階,
+玩法,Operation,行动,行動,指战术模拟系统的任务类型
+玩法,Game changer,规则变化,規則調整,指战术模拟系统的规则选项
 玩法,Licence to kill,杀人执照,殺人執照,
-玩法,Hack,黑入,駭入,简中对白可用“黑进”等口语说法
+玩法,Hack,黑入,駭入,简中对白可译“黑进”
 装置和武器,Gadget,装置,裝置,
-装置和武器,Q-Watch,Q博士腕表,Q 手錶,
-装置和武器,Q-Lens,Q眼镜,Q 鏡片,
+装置和武器,Q-Watch,Q手表,Q 手錶,
+装置和武器,Q-Lens,Q镜片,Q 鏡片,指镜片，不是 Q-Glasses
+装置和武器,Q-Glasses,Q眼镜,Q 眼鏡,
+装置和武器,Q-Trak,Q追踪器,Q 追蹤器,
 装置和武器,G2 Glasses,G2眼镜,G2 眼鏡,
 装置和武器,Dart phone,飞镖手机,飛鏢手機,
 装置和武器,Laser strap,激光腕带,雷射手繩,
 装置和武器,Flash mine,闪光雷,閃光地雷,
 装置和武器,Smoke pod,烟雾弹,煙霧彈,
-装置和武器,Shockwave camera,冲击波相机,衝擊波相機,照相机，不是监控摄像头
+装置和武器,Shockwave camera,冲击波相机,衝擊波相機,指照相机，不是监控摄像头
 装置和武器,Missile pen,导弹钢笔,飛彈筆,
 装置和武器,Resource swap,资源替换,資源切換,
 装置和武器,Service pistol,制式手枪,配槍,
+装置和武器,E.S.P.,E.S.P.,E.S.P.,指制式手枪的电击附件
+装置和武器,Machine pistol,全自动手枪,全自動手槍,指手枪，不是冲锋枪
+装置和武器,Grenade,手雷,手榴彈,不含烟雾弹等特种弹
+装置和武器,12 gauge,12铅径,12 鉛徑,指霰弹枪铅径，不是 12 毫米
+装置和武器,Knight 1,骑士1型,騎士 1,
+装置和武器,Squire,侍从,侍從,指骑士的侍从，不是乡绅
+装置和武器,Knightsman & Son,奈斯曼父子公司,奈斯曼父子公司,K&S 不译
+装置和武器,Stormer,斯托默,史托莫,
+装置和武器,Stormberg,斯托姆博格,施特龍貝格,
 装置和武器,Osato,奥萨托,大里,
 装置和武器,Zukovsky,祖科夫斯基,祖科夫斯基,
 装置和武器,Storm burst AR,风暴点射突击步枪,風暴點放突擊步槍,
+装置和武器,Wraith,幽魂,幽魂,指武器皮肤和挑战名
 人物,James Bond,詹姆斯·邦德,詹姆士·龐德,
-人物,Moneypenny,钱班霓,曼妮潘妮,
-人物,Greenway,格林威,格林威,
-人物,Monroe,门罗,門羅,
-人物,Singh,辛格,辛格,
-人物,Ronson,朗森,羅森,
-人物,Masterson,马斯特森,馬斯特森,
-人物,Pike,派克,派克,
-人物,Isola,伊索拉,伊索拉,
-人物,Cressida,克蕾西达,克蕾希妲,
+人物,Eve Moneypenny,伊芙·钱班霓,伊芙·曼妮潘妮,
+人物,John Greenway,约翰·格林威,約翰·格林威,
+人物,Lennox Monroe,伦诺克斯·门罗,雷諾克斯·門羅,
+人物,Marcus Singh,马库斯·辛格,馬庫斯·辛格,
+人物,Alexandra Ronson,亚历山德拉·朗森,亞歷珊卓·羅森,
+人物,Ron Masterson,罗恩·马斯特森,羅恩·馬斯特森,
+人物,Joshua Pike,约书亚·派克,約書亞·派克,
+人物,Isola Vale,伊索拉·薇尔,伊索拉·瓦爾,
+人物,Cressida Bright,克蕾西达·布莱特,克蕾希妲·布萊特,
 人物,Damien Webb,达米安·韦伯,達米安·韋伯,
-人物,Sir Nicholas,尼古拉斯爵士,尼可拉斯爵士,
-人物,Murto,穆尔托,莫托,
+人物,Sir Nicholas Webb,尼古拉斯·韦伯爵士,尼可拉斯·韋伯爵士,
+人物,Niko Murto,尼科·穆尔托,尼科·莫托,
+人物,Tero Murto,特罗·穆尔托,泰羅·莫托,
 人物,Bawma,巴瓦马,鮑馬,
-人物,Basil,巴西尔,貝索,
+人物,Basil Winters,巴西尔·温特斯,貝索·溫特斯,
 人物,Selina Tan,塞琳娜·谭,席琳娜·譚,
 人物,Theresa Lorca,特蕾莎·洛尔卡,特蕾莎·洛爾卡,
 人物,Ellis White,埃利斯·怀特,艾利斯·懷特,
@@ -53,11 +72,23 @@
 人物,Roger Finch,罗杰·芬奇,羅傑·芬奇,
 人物,Caliban,卡利班,卡利班,
 人物,St. John Smythe,辛金·斯迈思,辛金·史邁斯,
+人物,Barkhad Ali,巴克哈德·阿里,巴克哈德·阿里,
+人物,Rhys Beckett,瑞斯·贝克特,瑞斯·貝克特,
+人物,Voorsted,沃斯泰德,沃斯泰特,
+人物,Ranier Kovac,拉尼尔·科瓦奇,拉尼爾·科瓦奇,Chief 译“主任”／“經理”
+人物,Zhang Leung,梁章,梁章,Leung 是姓
+人物,Harry Sykes,哈里·赛克斯,哈利·賽斯,
+人物,Rob Minkley,罗伯·明克利,羅伯·明克利,
+人物,Mike Chacksfield,迈克·查克斯菲尔德,麥可·查司菲德,
+人物,Robert Nash,罗伯特·纳什,羅伯特·奈許,
+人物,Cress,克蕾西,克蕾,Cressida 的昵称
 人物,Wreckie,破坏王,小破壞,
-人物,recruit,学员,新人,00 计划的受训者
-人物,MI6 Handler,军情六处联络员,MI6 聯絡人,线人的 handler 译“上线”
+人物,recruit,学员,新人,指 00 计划的受训者
+人物,MI6 Handler,军情六处联络员,MI6 聯絡人,线人的译“上线”／“上線”
+人物,Ring Master,擂台司仪,擂台司儀,指格斗场司仪，不是主办人
+人物,Safety Inspector,安全监察员,安全檢查員,
 人物,Foreign Secretary,外交大臣,外交大臣,
-敌人类型,Grunt,杂兵,混混,
+敌人类型,Grunt,杂兵,雜兵,
 敌人类型,Soldier,士兵,士兵,
 敌人类型,Armoured soldier,护甲兵,護甲兵,
 敌人类型,Leader,头目,隊長,Boss 译“首领”／“首領”
@@ -65,22 +96,44 @@
 敌人类型,Sniper,狙击手,狙擊手,
 敌人类型,Android,仿生人,人形機器人,robot 译“机器人”／“機器人”
 敌人类型,Tank,重装兵,重裝兵,
-敌人类型,Specialist,特战兵,特種兵,挑战名里译“专家”／“專家”
+敌人类型,Specialist,特战兵,特種兵,挑战名译“专家”／“專家”
 敌人类型,Watcher,监视者,監視者,
 组织和地点,MI6,军情六处,MI6,
 组织和地点,Q-Lab,Q实验室,Q 實驗室,
-组织和地点,Operations（MI6）,作战中心,行動部門,
+组织和地点,Operations（MI6）,行动中心,行動部門,
 组织和地点,Shooting range,靶场,靶場,
+组织和地点,00 programme,00计划,00 計畫,不译“项目”
+组织和地点,Q-Branch,Q部门,Q 部門,
+组织和地点,Explosion chamber,爆破室,爆炸測試室,
+组织和地点,GCHQ,政府通信总部,政府通訊總部,
+组织和地点,SAS,特种空勤团,空降特勤團,
+组织和地点,Compound,基地,建築群,指特种空勤团的营区
+组织和地点,Universal Exports,环球出口公司,環球出口公司,指军情六处的掩护公司
 组织和地点,Webb Industries,韦伯工业,韋伯工業,
 组织和地点,Operations（Webb）,运营部,營運部,
-组织和地点,Robotics,机器人部门,機器人部門,韦伯工业的部门；Swarm Robotics 另译
+组织和地点,Robotics,机器人部门,機器人部門,指部门，不是机器人技术
+组织和地点,R&D facility,研发中心,研發中心,指韦伯工业的南极设施
+组织和地点,Gate house,门房,門樓,指研发中心入口，不是门岗
+组织和地点,Command Centre,指挥中心,指揮中心,
+组织和地点,HR,人事部,人資部,
 组织和地点,The Perch,哨塔,天眼塔,
+组织和地点,Penthouse,顶层公寓,空中別墅,指韦伯的住处，不是套房
+组织和地点,Executive floor,行政楼层,行政樓層,
+组织和地点,Security office,安保办公室,警衛室,
+组织和地点,Security room,安保监控室,保全監控室,与 security office 区分
+组织和地点,Server room,服务器机房,伺服器機房,
 组织和地点,THEIA,忒伊亚,忒伊亞,
 组织和地点,HYPERION,亥伯龙,海柏利昂,
 组织和地点,Valhalla,瓦尔哈拉,瓦爾哈拉,
 组织和地点,Scorpius,天蝎座,天蠍星,
 组织和地点,Aleph,阿列夫,阿列夫,
+组织和地点,Fight pit,格斗场,格鬥場,
 组织和地点,Transworld,环球,寰宇,
+组织和地点,Riptide,激流,激流,指达米安的私人军事公司
+组织和地点,Arrowhead,箭镞,箭頭黨,指巴尔干盗匪团伙
+组织和地点,Blades Club,刀锋俱乐部,利刃俱樂部,
+组织和地点,W&A museum,W&A博物馆,工藝博物館,Works and Arts 的缩写
+组织和地点,Courtyard,庭院,庭院,指博物馆庭院，不是花园
 组织和地点,Tranquillity cave,静谧洞穴,靜心洞窟,
 组织和地点,The Pearl,珍珠酒店,珍珠度假村,
 组织和地点,Hung Villa,洪氏别墅,鴻尊別墅,
@@ -88,12 +141,13 @@
 组织和地点,Ocean View,海景酒吧,海景酒吧,
 组织和地点,Grand Carpathian,大喀尔巴阡酒店,喀爾巴阡大飯店,
 组织和地点,Emperor Villa / Suite,帝王别墅,帝王別墅,
-组织和地点,Silo,竖井,豎井,HYPERION 内
-组织和地点,Utility area,设备区,設備區,不是公用区
-行动,Knightfall,骑士陨落,騎士隕落,
-行动,The garden party,花园派对,花園派對,
-行动,In at the deep end,直入深水,深入險境,
-行动,A night out,狂欢之夜,狂歡夜,
-行动,The Past Never Dies,昨日不死,往事不死,
-行动,Uninvited,不速之客,不速之客,
-行动,Time to Die,赴死之时,死亡時刻,
+组织和地点,Silo,竖井,豎井,指亥伯龙内部的井道
+组织和地点,Utility area,设备区,設備區,指设备区域，不是公用区
+章节,In His Majesty's Secret Service,国王密使,國王密使,
+章节,A Night Out,狂欢之夜,狂歡夜,
+章节,A Matter of Considerable Delicacy,棘手之事,謹慎行事,
+章节,The Past Never Dies,昨日不死,往事不死,
+章节,Uninvited,不速之客,不速之客,
+章节,Knightfall,骑士陨落,騎士隕落,
+章节,Going Old School,回归老派,回歸老派,
+章节,Time to Die,赴死之时,死亡時刻,

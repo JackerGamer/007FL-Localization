@@ -1,7 +1,7 @@
 """登记译文修改到 text/fixes.json（字段说明见 README）。标点写法不逐条登记，由 RULES 统一套用。
 
 用法（项目根目录，繁中加 --tc）:
-  python -I tools/fix.py ui <资源> <序号> --text "新译文" --type 意思错误 --note "说明"
+  python -I tools/fix.py ui <资源> <序号> --text "新译文" --type 意思不符 --note "说明"
   python -I tools/fix.py dialogue <资源> <序号> --ok --note "说明" --tc
 """
 import os, re, json, argparse
@@ -15,7 +15,7 @@ _orig = {}
 KINDS = {'ui': 'LOCR', 'dialogue': 'DLGE'}
 
 # 错误类型，勘误表按此顺序排列
-TYPES = ['标签或按键', '意思错误', '内容遗漏', '人称性别', '不统一', '措辞不当', '音效标注', '错别字', '标点']
+TYPES = ['标签或按键', '意思不符', '内容遗漏', '人称性别', '不统一', '措辞不当', '音效标注', '错别字', '标点']
 
 # 语言代号，也是 fixes.json 的顶层分区名、原文里的字段名（说话人名为 sc_speaker、tc_speaker）
 LANGS = {'sc': '简中', 'tc': '繁中'}

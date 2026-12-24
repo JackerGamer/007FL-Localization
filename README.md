@@ -10,29 +10,26 @@
 
 ## 勘误表
 
-[errata.csv](errata.csv) 列出全部更正，每处一行，共 9,764 条：
+[errata.csv](errata.csv) 列出全部更正，每处一行，共 10,464 条。“文本类型”分界面、字幕和说话人名；各错误类型的条数和例子如下：
 
-| 语言 | 译文错误 | 标点 | 合计 |
-| --- | ---: | ---: | ---: |
-| 简中 | 3,044 | 1,990 | 5,034 |
-| 繁中 | 1,656 | 3,074 | 4,730 |
-
-“文本类型”分界面、字幕和说话人名；“错误类型”分标签或按键、意思错误、内容遗漏、人称性别、不统一、措辞不当、音效标注、错别字和标点；“说明”写更正的原因。例如：
-
-| 错误类型 | 英文原文 | 现有译文 | 建议译文 |
-| --- | --- | --- | --- |
-| 意思错误 | Since he signed with the Foreign Office. | 從他跟國防部簽約起就開始了 | 從他跟外交部簽約起就開始了 |
-| 内容遗漏 | Alright, thanks, I'm sure she's around here somewhere. | 好，沒問題 | 好，謝了，她一定就在附近 |
-| 人称性别 | Punching's no good. Block him. | 出拳不行，防住她的拳 | 出拳不行，防住他的拳 |
-| 不统一 | That's St. John Smythe, my dear. | 是辛金·史密斯，亲爱的 | 是辛金·斯迈思，亲爱的 |
-| 措辞不当 | Clubber | 泡夜总会的人 | 夜店常客 |
-| 错别字 | How do I reach you? | 怎么和你汇合？ | 怎么和你会合？ |
+| 错误类型 | 简中 | 繁中 | 例子 | 建议 |
+| --- | ---: | ---: | --- | --- |
+| 标签或按键 | 28 | 24 | Enter<br>回车键 | 进入 |
+| 意思不符 | 1,363 | 816 | Since he signed with the Foreign Office.<br>從他跟國防部簽約起就開始了 | 從他跟外交部簽約起就開始了 |
+| 内容遗漏 | 837 | 667 | Alright, thanks, I'm sure she's around here somewhere.<br>好，沒問題 | 好，謝了，她一定就在附近 |
+| 人称性别 | 10 | 2 | Punching's no good. Block him.<br>出拳不行，防住她的拳 | 出拳不行，防住他的拳 |
+| 不统一 | 908 | 475 | That's St. John Smythe, my dear.<br>是辛金·史密斯，亲爱的 | 是辛金·斯迈思，亲爱的 |
+| 措辞不当 | 184 | 7 | Clubber<br>泡夜总会的人 | 夜店常客 |
+| 音效标注 | 30 | 7 | [Earpiece chatter]<br>（耳机噪音） | [耳机噪音] |
+| 错别字 | 75 | 7 | How do I reach you?<br>怎么和你汇合？ | 怎么和你会合？ |
+| 标点 | 1,978 | 3,046 | Is that...!?<br>那是......！？ | 那是……？！ |
+| 合计 | 5,413 | 5,051 | | |
 
 `LOCR <资源> / <hash>` 是界面文本，`DLGE <资源> / <序号>` 是字幕和说话人名。文件由 `report.py` 生成，不要手改。
 
 ### 范围和来源
 
-翻译依据、译法和标点见[风格指南](STYLE_GUIDE.md)，译名见[术语表](glossary.csv)。
+翻译依据、规则和标点见[风格指南](STYLE_GUIDE.md)，译名见[术语表](glossary.csv)。
 
 - 约 200 句配音与英文字幕不同，已按配音翻译；配音内容由语音识别得出。
 - 繁中主要改了与简中相同的错误、检查规则发现的问题和不统一的译名。
@@ -65,7 +62,7 @@
 改动用 `fix.py` 登记到 [text/fixes.json](text/fixes.json)；标点写法由脚本自动统一，不用登记：
 
 ```powershell
-python -I tools/fix.py dialogue 011BD9B549AE1B87 0 --text "你根本就不该在这儿！" --type 意思错误 --note "原译与原文无关"
+python -I tools/fix.py dialogue 011BD9B549AE1B87 0 --text "你根本就不该在这儿！" --type 意思不符 --note "原译与原文无关"
 ```
 
 ```powershell
