@@ -37,7 +37,7 @@ def collect():
                     typ, note = g['type'], g['note']
                 else:  # 只差批量规则
                     hits, t = [], o[field]
-                    for n, pat, rep in fix.BULK[lang]:  # 依次套用，后一条规则可能因前一条才生效
+                    for n, pat, rep in fix.rules(lang, kind, rid):  # 依次套用，后一条规则可能因前一条才生效
                         new = pat.sub(rep, t)
                         if new != t:
                             hits.append(n)

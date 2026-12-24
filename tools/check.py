@@ -42,9 +42,9 @@ def effective(lang='sc', fixes=None):
         for rid, items in fix.original(kind, lang).items():
             for k, v in items.items():
                 f = fx.get(rid, {}).get(k)
-                e = dict(v, text=fix.normalize(f['text'] if f and 'text' in f else v['text'], lang))
+                e = dict(v, text=fix.normalize(f['text'] if f and 'text' in f else v['text'], lang, kind, rid))
                 if 'speaker' in v:
-                    e['speaker'] = fix.normalize(f['speaker'] if f and 'speaker' in f else v['speaker'], lang)
+                    e['speaker'] = fix.normalize(f['speaker'] if f and 'speaker' in f else v['speaker'], lang, kind, rid)
                 yield kind, rid, k, e, f
 
 

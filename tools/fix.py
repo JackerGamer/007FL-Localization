@@ -1,4 +1,4 @@
-"""登记译文修改到 text/fixes.json（字段说明见 README）。标点写法不逐条登记，由 RULES 统一套用。
+"""登记译文修改到 text/fixes.json（字段说明见 README）。RULES 能自动统一的标点和空格不用登记。
 
 用法（项目根目录，繁中加 --tc）:
   python -I tools/fix.py ui <资源> <序号> --text "新译文" --type 意思不符 --note "说明"
@@ -23,22 +23,39 @@ LANGS = {'sc': '简中', 'tc': '繁中'}
 # 批量规则（也用于说话人名），简中按 GB/T 15834-2011，繁中参照台湾《重訂標點符號手冊》
 FULL = '，。、；：！？…（）《》「」『』“”'
 CJK = '㐀-鿿'
-RULES = [  # (说明, 模式, 替换, 适用语言)；说明写进勘误表
-    ('省略号应为“……”', r'\.{2,}|。{2,}|…+', '……', ('sc', 'tc')),
-    ('“！？”应为“？！”', '！？', '？！', ('sc', 'tc')),
-    ('有多余空格', rf'[ \u3000]+(?=[{FULL}])|(?<=[{FULL}])[ \u3000]+', '', ('sc', 'tc')),
-    ('间隔号应为“·”', rf'(?<=[A-Z{CJK}])[・‧•．](?=[{CJK}])', '·', ('sc', 'tc')),
-    ('破折号应为“——”', r'─+|–{2,}', '——', ('tc',)),  # 只有繁中混用制表符“──”；数字范围的“–”不动
+WIDE = str.maketrans(',.?!:;', '，。？！：；')
+SUBTITLE = lambda kind, rid: kind == 'dialogue'
+NOT_SPACED = lambda kind, rid: rid not in ('01179467BC0E9F2F', '01F4BF8CBAB6F264')  # 法律条款、制作人员名单除外
+RULES = [  # (说明, 模式, 替换, 适用语言, 适用范围)；说明写进勘误表，范围为 None 时不限
+    ('半角标点改为全角', rf'(?<=[{CJK}])(?:[,?!:;]|\.(?![\w.]))|[,?!:;](?=[{CJK}])', lambda m: m[0].translate(WIDE),
+     ('sc', 'tc'), SUBTITLE),  # 界面里有用半角逗号分隔的月份、星期列表
+    ('半角括号改为全角', rf'\(([^()]*[{CJK}][^()]*)\)', r'（\1）', ('sc', 'tc'), None),
+    ('半角引号改为中文引号', rf'(?<!=)"([^"<>]*[{CJK}][^"<>]*)"', r'“\1”', ('sc',), None),
+    ('半角引号改为中文引号', rf'(?<!=)"([^"<>]*[{CJK}][^"<>]*)"', r'「\1」', ('tc',), None),
+    ('省略号应为“……”', r'\.{2,}|。{2,}|…+', '……', ('sc', 'tc'), None),
+    ('“！？”应为“？！”', '！？', '？！', ('sc', 'tc'), None),
+    ('有多余空格', rf'[ \u3000]+(?=[{FULL}])|(?<=[{FULL}])[ \u3000]+', '', ('sc', 'tc'), None),
+    ('间隔号应为“·”', rf'(?<=[A-Z{CJK}])[・‧•．](?=[{CJK}])', '·', ('sc', 'tc'), None),
+    ('破折号应为“——”', r'─+|–{2,}', '——', ('tc',), None),  # 只有繁中混用制表符“──”；数字范围的“–”不动
+    ('句末有多余句号', '。$', '', ('sc',), SUBTITLE),
+    ('中文与英文、数字之间有多余空格',  # 第一组照原样保留：游戏名、网址
+     rf'(007 初露锋芒| ?(?:https?://|[a-z]+\.)[\w./]+ ?)|(?<=[{CJK}]) (?=[A-Za-z0-9])|(?<=[A-Za-z0-9%]) (?=[{CJK}])', r'\1',
+     ('sc',), NOT_SPACED),
     ('中文与英文、数字之间缺空格',  # “他X的”等代替脏字的 X 除外
-     rf'(?<=[{CJK}])(?!X(?![A-Za-z0-9]))(?=[A-Za-z0-9])|(?<=[A-Za-z0-9%])(?<![{CJK}]X)(?=[{CJK}])', ' ', ('tc',))]
-BULK = {lang: [(n, re.compile(p), rep) for n, p, rep, langs in RULES if lang in langs] for lang in LANGS}
+     rf'(?<=[{CJK}])(?!X(?![A-Za-z0-9]))(?=[A-Za-z0-9])|(?<=[A-Za-z0-9%])(?<![{CJK}]X)(?=[{CJK}])', ' ', ('tc',), None)]
+RULES = [(n, re.compile(p), *rest) for n, p, *rest in RULES]
 
 
-def normalize(text, lang='sc'):
+def rules(lang, kind, rid):
+    """适用于某条文本的批量规则 [(说明, 模式, 替换), ...]。"""
+    return [(n, pat, rep) for n, pat, rep, langs, where in RULES if lang in langs and (where is None or where(kind, rid))]
+
+
+def normalize(text, lang, kind, rid):
     old = None
     while text != old:  # 规则互相影响（如“... ...”），套到不再变化
         old = text
-        for _, pat, rep in BULK[lang]:
+        for _, pat, rep in rules(lang, kind, rid):
             text = pat.sub(rep, text)
     return text
 
@@ -76,16 +93,17 @@ def save(fx):
 
 def add(fx, kind, rid, key, text=None, speaker=None, ok=False, note='', type=None, lang='sc'):
     o = original(kind, lang)[rid][key]
+    norm = lambda t: normalize(t, lang, kind, rid)
     e = {}
     ref = o['text'] or o['en']  # 原译为空时按英文分段，时间轴也用英文的
     if text is not None and kind == 'dialogue' and text.count('\n') != ref.count('\n'):
         raise ValueError(f'{kind} {rid} {key}: 多段字幕要逐段改，各段用换行分隔，段数须与原文一致'
                          f'（原文 {ref.count(chr(10)) + 1} 段）')
-    if text is not None and normalize(text, lang) != normalize(o['text'], lang):  # 只差批量规则的不用登记
-        e['text'] = normalize(text, lang)
+    if text is not None and norm(text) != norm(o['text']):  # 只差批量规则的不用登记
+        e['text'] = norm(text)
         e['was'] = o['text']
-    if speaker is not None and normalize(speaker, lang) != normalize(o.get('speaker', ''), lang):
-        e['speaker'] = normalize(speaker, lang)
+    if speaker is not None and norm(speaker) != norm(o.get('speaker', '')):
+        e['speaker'] = norm(speaker)
         e['was_speaker'] = o.get('speaker')
     if e:
         if type not in TYPES or not note:
